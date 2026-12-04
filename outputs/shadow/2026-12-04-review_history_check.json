@@ -1,0 +1,180 @@
+{
+ "label": "SHADOW: history's odds for the chair's own calls (volatility units); never moves the numbers",
+ "price_at_call": 138.81,
+ "weekly_vol_52w_pct": 6.55,
+ "calls": [
+  {
+   "window": "next_2_weeks",
+   "weeks": 2,
+   "history": {
+    "up": 33.3,
+    "range": 43.9,
+    "down": 22.8
+   },
+   "history_band90": {
+    "up": [
+     30.4,
+     36.3
+    ],
+    "down": [
+     20.3,
+     25.5
+    ]
+   },
+   "chair": {
+    "up": 31,
+    "range": 31,
+    "down": 38
+   },
+   "n_eff": 700
+  },
+  {
+   "window": "this_quarter",
+   "weeks": 4,
+   "history": {
+    "up": 29.1,
+    "range": 56.2,
+    "down": 14.7
+   },
+   "history_band90": {
+    "up": [
+     25.3,
+     33.3
+    ],
+    "down": [
+     11.8,
+     18.0
+    ]
+   },
+   "chair": {
+    "up": 25,
+    "range": 46,
+    "down": 29
+   },
+   "n_eff": 350
+  },
+  {
+   "window": "next_quarter",
+   "weeks": 17,
+   "history": {
+    "up": 53.1,
+    "range": 26.0,
+    "down": 20.9
+   },
+   "history_band90": {
+    "up": [
+     44.1,
+     62.0
+    ],
+    "down": [
+     14.5,
+     29.1
+    ]
+   },
+   "chair": {
+    "up": 40,
+    "range": 27,
+    "down": 33
+   },
+   "n_eff": 81
+  }
+ ],
+ "ladder_touch_odds": [
+  {
+   "order": "D0",
+   "type": "dip",
+   "level": 129.0,
+   "touch_1w_pct": 20.3,
+   "touch_1w_band90": [
+    18.6,
+    22.2
+   ],
+   "touch_4w_pct": 46.6,
+   "touch_4w_band90": [
+    42.3,
+    51.0
+   ]
+  },
+  {
+   "order": "D1",
+   "type": "dip",
+   "level": 115.0,
+   "touch_1w_pct": 1.8,
+   "touch_1w_band90": [
+    1.3,
+    2.5
+   ],
+   "touch_4w_pct": 13.0,
+   "touch_4w_band90": [
+    10.3,
+    16.3
+   ]
+  },
+  {
+   "order": "D2",
+   "type": "dip",
+   "level": 101.0,
+   "touch_1w_pct": 0.4,
+   "touch_1w_band90": [
+    0.2,
+    0.7
+   ],
+   "touch_4w_pct": 3.4,
+   "touch_4w_band90": [
+    2.2,
+    5.4
+   ]
+  },
+  {
+   "order": "D3",
+   "type": "dip",
+   "level": 90.5,
+   "touch_1w_pct": 0.1,
+   "touch_1w_band90": [
+    0.0,
+    0.4
+   ],
+   "touch_4w_pct": 2.1,
+   "touch_4w_band90": [
+    1.1,
+    3.7
+   ]
+  },
+  {
+   "order": "C1",
+   "type": "confirmation",
+   "level": 141.34,
+   "touch_1w_pct": 74.8,
+   "touch_1w_band90": [
+    72.8,
+    76.7
+   ],
+   "touch_4w_pct": 89.1,
+   "touch_4w_band90": [
+    86.1,
+    91.6
+   ]
+  },
+  {
+   "order": "C2",
+   "type": "confirmation",
+   "level": 180.42,
+   "touch_1w_pct": 0.5,
+   "touch_1w_band90": [
+    0.3,
+    0.9
+   ],
+   "touch_4w_pct": 6.7,
+   "touch_4w_band90": [
+    4.8,
+    9.3
+   ]
+  }
+ ],
+ "flags": [
+  "next_2_weeks down: chair 38 vs history 22.8 (gap > 10): question for the next run",
+  "this_quarter down: chair 29 vs history 14.7 (gap > 10): question for the next run",
+  "next_quarter up: chair 40 vs history 53.1 (gap > 10): question for the next run",
+  "next_quarter down: chair 33 vs history 20.9 (gap > 10): question for the next run"
+ ]
+}

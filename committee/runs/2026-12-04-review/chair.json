@@ -1,0 +1,796 @@
+{
+ "agent": "chair",
+ "run_id": "2026-12-04-review",
+ "as_of": "2026-12-04",
+ "price_at_call": 138.81,
+ "label": "uncalibrated expert judgment",
+ "view": "The NT 10-Q filed after the 2026-12-04 close is a company document. It discloses material weaknesses in internal control (tone at the top, unreported relationships, related-party information flow, hotline escalation) and non-reliance on the prior ICFR and disclosure-controls conclusions. It does not restate the financial statements, change the auditor or disclose any SEC/DOJ/Wells matter. On the rule text TB5 FIRES today (chair ruling; owner confirms). TB3 stays fired, so buying is paused twice over. Counting the governance group once, the 2w view leans down, 31/31/38. Most of that comes from the 10-Q binary due about 2026-12-09. The quarters are closer to two-sided, 25/46/29 and 40/27/33, because the 124.50-127.09 confluence sits on the quarter down line. Strategic Hold; tactical Wait. Reduce is available because thesis breaks have fired, but it is not the stance unless the financial statements themselves are put in doubt.",
+ "probabilities": {
+  "defs": "2w +/-5%, quarters +/-10%, vs price_at_call 138.81 (Fri 2026-12-04 regular-session close; post-close run, after the ~21:47 UTC NT 10-Q). next_2_weeks: up = close > 145.75, down = close < 131.87, range between; measured at the last close on or before 2026-12-18 (Fri). this_quarter: last close of 2026-12-31; next_quarter: last close of 2027-03-31; up = close > 152.69, down = close < 124.93, range between. up + range + down = 100.",
+  "next_2_weeks": {
+   "up": 31,
+   "range": 31,
+   "down": 38
+  },
+  "this_quarter": {
+   "up": 25,
+   "range": 46,
+   "down": 29
+  },
+  "next_quarter": {
+   "up": 40,
+   "range": 27,
+   "down": 33
+  }
+ },
+ "confidence": 30,
+ "member_table_order": "up/range/down",
+ "member_table": [
+  {
+   "agent": "technical",
+   "conf": 30,
+   "next_2_weeks": [
+    29,
+    32,
+    39
+   ],
+   "this_quarter": [
+    24,
+    48,
+    28
+   ],
+   "next_quarter": [
+    38,
+    31,
+    31
+   ]
+  },
+  {
+   "agent": "fundamentals",
+   "conf": 30,
+   "next_2_weeks": [
+    30,
+    28,
+    42
+   ],
+   "this_quarter": [
+    30,
+    32,
+    38
+   ],
+   "next_quarter": [
+    40,
+    23,
+    37
+   ]
+  },
+  {
+   "agent": "macro",
+   "conf": 30,
+   "next_2_weeks": [
+    30,
+    32,
+    38
+   ],
+   "this_quarter": [
+    26,
+    40,
+    34
+   ],
+   "next_quarter": [
+    40,
+    25,
+    35
+   ]
+  },
+  {
+   "agent": "narrative",
+   "conf": 45,
+   "next_2_weeks": [
+    29,
+    32,
+    39
+   ],
+   "this_quarter": [
+    28,
+    40,
+    32
+   ],
+   "next_quarter": [
+    42,
+    24,
+    34
+   ]
+  },
+  {
+   "agent": "relative_strength",
+   "conf": 40,
+   "next_2_weeks": [
+    27,
+    30,
+    43
+   ],
+   "this_quarter": [
+    22,
+    40,
+    38
+   ],
+   "next_quarter": [
+    36,
+    26,
+    38
+   ]
+  },
+  {
+   "agent": "sentiment",
+   "conf": 28,
+   "next_2_weeks": [
+    28,
+    30,
+    42
+   ],
+   "this_quarter": [
+    24,
+    42,
+    34
+   ],
+   "next_quarter": [
+    38,
+    27,
+    35
+   ]
+  },
+  {
+   "agent": "red_team",
+   "conf": 35,
+   "next_2_weeks": [
+    32,
+    30,
+    38
+   ],
+   "this_quarter": [
+    26,
+    46,
+    28
+   ],
+   "next_quarter": [
+    41,
+    27,
+    32
+   ]
+  },
+  {
+   "agent": "base_rates (outside view)",
+   "conf": null,
+   "next_2_weeks": [
+    33,
+    44,
+    23
+   ],
+   "this_quarter": [
+    38,
+    43,
+    19
+   ],
+   "next_quarter": [
+    49,
+    31,
+    20
+   ]
+  },
+  {
+   "agent": "chair (ruled, not averaged)",
+   "conf": 30,
+   "next_2_weeks": [
+    31,
+    31,
+    38
+   ],
+   "this_quarter": [
+    25,
+    46,
+    29
+   ],
+   "next_quarter": [
+    40,
+    27,
+    33
+   ]
+  },
+  {
+   "agent": "chair 2026-11-24 (at 165.05, lines 173.30/156.80 and 181.56/148.55; unscored until 2026-12-08)",
+   "conf": 32,
+   "next_2_weeks": [
+    35,
+    32,
+    33
+   ],
+   "this_quarter": [
+    37,
+    33,
+    30
+   ],
+   "next_quarter": [
+    46,
+    24,
+    30
+   ]
+  }
+ ],
+ "decision": {
+  "strategic": {
+   "stance": "Hold",
+   "reason": "Demand and numbers are intact (Q3 revenue $115.84B +103%, $130B Q4 guide, 0/4 hyperscalers cutting capex). The material weaknesses are in the control environment, and the company states they did not misstate the financial statements. TB3 and TB5 pause all buying, so Accumulate is off. Reduce is not the stance unless the statements themselves are put in doubt."
+  },
+  "tactical": {
+   "stance": "Wait",
+   "reason": "Buying is paused (TB3, TB5). Inside the 2w window: the 10-Q extended deadline (about 2026-12-09), FOMC 2026-12-09 (hike expected) and CPI 2026-12-10. The first regular session after the NT 10-Q is Monday 2026-12-07. Wait for the document, not the price."
+  },
+  "reduce_available": true,
+  "reduce_note": "Committee ruling, not personal advice, and not an order. Price 138.81 is 18.8% below the owner's blended cost of 171.00, so Reduce is available only because a thesis break has fired: TB3 (provisional, kept by the owner 2026-11-24) and TB5 (chair ruling today, owner to confirm). Available is not recommended. The committee's stance is Hold. The disclosed weaknesses concern governance and disclosure controls, not the reported numbers, and at 138.81 a Reduce would sell on a controls finding the company says did not touch the statements (fundamentals). The stance moves to a Reduce review if the 10-Q misses the extended deadline, if Nvidia restates or files an Item 4.02 non-reliance on the financial statements, if the auditor resigns, or if a Wells notice or enforcement action is disclosed. The 171.00 cost and the 243.37 ATH are not levels for any stance (anchoring)."
+ },
+ "tb_rulings": {
+  "TB1": {
+   "status": "NOT FIRED (watch rising)",
+   "evidence": "Rule: a government finding, charge, settlement or company admission. The NT 10-Q says the board investigation 'is reviewing whether there have been violations of export control rules' and that Nvidia is 're-evaluating certain shipments of controlled products in Taiwan'. That is a review, not an admission. At Senate Banking Huang said he does 'not believe' Megaspeed diverted chips; no charge, referral or settlement is reported. CBS VSTECS: no one accused (noise). Fire probability (narrative, accepted): about 5% by 2026-12-18 and about 20% by 2027-03-31. A voluntary self-disclosure in the 10-Q would count as a company admission."
+  },
+  "TB2": {
+   "status": "CLEARED 2026-11-24 (owner confirmed), RE-ARMED; not re-fired",
+   "evidence": "Huang remains CEO. The board investigation is ongoing with no findings, and its scope has widened (employee relationships; Puri and a former Super Micro sales leader). The NT 10-Q's own 'tone at the top' and 'failed to report relationships' language builds a documented record. Signals for a re-fire: Teter's account reportedly conflicts with Huang's (Moolenaar); Ricketts called for board subpoenas; the class action is running; Polymarket's exit-by-2027-12-31 odds rose 19 points to 42% (crowd market, near noise under lesson 2). Against: Trump on 2026-12-04, 'I saw nothing criminal' (high-leverage signal); the board reinstated him knowing of additional affairs; no official action names him. Re-fire probability (narrative, accepted): about 4% by 2026-12-18 and about 15% by 2027-03-31. No structural lock either way (lesson 3)."
+  },
+  "TB3": {
+   "status": "FIRED (provisional on materiality), KEEP; documents do not yet allow an immaterial ruling",
+   "evidence": "Owner focus item 3. The clear test needs documents: BIS licence grants for the large SG/MY operators, or a company quantification of at-risk revenue. Neither exists. No BIS grant or denial is reported. The 10-Q, the planned vehicle for the quantification, is not filed. The NT 10-Q gives no number. What is available leans toward materiality: the FT reports AI-server shipments to MY/SG/TH/ID halted (unverified by Reuters, no company comment), and lenders are reviewing SEA data-centre loans (Aolani stopped; Bridge Data Centres $6.6B under review). Context that limits size: the Q4 guide of $130B already assumes zero China data-center compute, and last quarter's China Hopper was $2.4B. Proposal: keep TB3; re-decide when the 10-Q is read (about 2026-12-09) and again at the licence deadline (about 2027-02-17). Clear probability (narrative): about 10% by 2026-12-18, about 30% by 2027-03-31. Until TB5 clears, an immaterial ruling would not restart buying. The owner could pre-commit a materiality threshold before reading the 10-Q (owner's number; the committee proposes none)."
+  },
+  "TB4": {
+   "status": "NOT FIRED, NOT ON WATCH",
+   "evidence": "hyperscaler_capex: 0 of 4 falling (run-rate vs TTM MSFT +15.9%, GOOGL +28.5%, AMZN +43.6%, META +30.0%; proxy_flag false). The page is stale (carried from 2026-11-24), but no hyperscaler has reported since 2026-11-15, and news_governance shows no capex guidance cut. The 12-04 'Nvidia, OpenAI fuel fresh AI jitters' headline is sentiment, not guidance. Next test: late-Jan 2027 reports. Fire probability (narrative): about 1% / 8%."
+  },
+  "TB5": {
+   "status": "FIRED 2026-12-04 by chair ruling (material-weakness limb), owner to confirm",
+   "evidence": "Owner focus item 2. Rule text: 'a restatement or non-reliance statement; a material weakness in internal control; an auditor resignation or qualified opinion; a missed 10-Q/10-K deadline (including a missed 12b-25 extended deadline); or a disclosed Wells notice or SEC enforcement action'. The NT 10-Q (Form 12b-25, filed 2026-12-04, signed by CFO Kress, read in full) states material weaknesses: 'NVIDIA did not design and maintain an effective control environment'; senior management 'failed to set an appropriate tone at the top'; relationships not reported under the Code of Conduct; relationship information not passed to financial-reporting and Disclosure Committee staff (related-party disclosures may be required); hotline outcomes not escalated. That meets the material-weakness limb on an official document, so it is not a press report (clarification 3). Clarification 1 exempts only the permitted extension itself, not what the filing discloses. The non-reliance limb is also met on a plain reading: non-reliance on the FY26 ICFR conclusion, PwC's FY26 ICFR report and the FY26/Q1/Q2 FY27 disclosure-controls conclusions, determined 2026-12-03. It is NOT an Item 4.02 non-reliance on the financial statements, so the firing rests on the material-weakness limb. Limbs NOT met: restatement (the filing states no misstatement of previously issued statements); auditor resignation (PwC remains); Wells or enforcement (none mentioned; the reported SEC examination is still unconfirmed, so clarification 2 does not apply); missed extended deadline (pending, about 2026-12-09). All seven members read it the same way. Reversal (lesson 1): about 3% that the firing is undone (only if the company withdraws the material-weakness conclusion); about 10% that remediation is reported by 2027-03-31 (narrative; relative_strength 15%). An adverse ICFR opinion in the FY27 10-K is likely if the weakness is not fixed by fiscal year-end. TB5 has no clear test in config. Proposed for the owner (see ladder_proposals P5). Effect: all buying paused (already paused by TB3), and ladder trigger D fires (a thesis-break status change within 7 days)."
+  }
+ },
+ "owner_focus_rulings": {
+  "1_q3_10q_status": "The NT 10-Q was found and read in full (accession 0001045810-26-000095). The Q3 FY27 10-Q is NOT filed: the 2026-12-04 deadline was missed under a 12b-25 notice, and the company states it intends to file within the extension (about 2026-12-09). Intent is not a decision (lesson 3). Because the 10-Q does not exist, four things cannot be read this run: legal proceedings (any SEC/DOJ matter), the guarantee footnote ($118B / $105B OpenAI Ohio / $0 paid stays a 2026-11-17 release figure), Item 4 (controls, including the remediation plan) and China/SEA revenue at risk. sec_filings is partial: the EDGAR index and Form 4 list were unreachable, and 8-Ks were checked by search only (none after the 2026-11-23 reinstatement 8-K). Miss risk at the extended deadline: narrative 35%, red team 20%. Ruled at about 30%, because the open reviews (Taiwan shipments, post-hearing disclosures, the unconcluded investigation) can delay the filing again, while the material-weakness determination is already made and the financials are stated as unchanged.",
+  "2_tb5": "FIRED by chair ruling on the material-weakness limb; owner confirms. See tb_rulings.TB5.",
+  "3_tb3": "KEEP (fired, provisional). The documents available do not let the owner rule it immaterial: no licence grants and no company quantification. Re-decide on the 10-Q (about 2026-12-09) and at the licence deadline (about 2027-02-17).",
+  "4_congressional_sessions": "2026-12-01 House (closed-door, Huang): he said Alice Huang had 'unmonitored access' to his phone and computer at least once in China; Mast reports Huang admitted 'a lesson learned' on smuggling. 2026-12-02 (Teter): Moolenaar says his account reportedly conflicted with Huang's. 2026-12-03 Senate Banking (about 3 hours): Huang said computers 'are being smuggled with our chips in it' but does 'not believe' Megaspeed diverted; he learned of the Commerce probe 'sometime in 2024'; he did not disclose the relationship despite a security clearance (on attorneys' advice); 'I should have been more careful'. Warren alleged lying and Shanghai data-centre sightings; Ricketts called for board subpoenas. No referral or perjury action is reported. Ruling: no credible account from the sessions that Nvidia, the company, knew of diversion. The legislators' statements are low-leverage (lesson 2), and the high-leverage signal (Trump 2026-12-04) points to Huang staying. The market agreed: Senate day -0.8% (150.57), while the 10-Q report day was -7.81%. Two follow-ons are live: the NT 10-Q says Nvidia is re-evaluating its disclosures 'following recent hearings' and re-evaluating Taiwan shipments, so the sessions may yet produce a company document. Lutnick appears before Senate Banking on 2026-12-17 (reported). The sessions leg of activation condition 2 is met provisionally (chair; owner records it). Counted once inside the governance group.",
+  "5_ladder_activation_gates": "NOT met. G cannot be set. Conditions 3, 4, 5, 6 and 11 fail, and condition 5 cannot pass by its own text while a material weakness exists. Details under ladder_audit_gates; proposals only."
+ },
+ "rulings": [
+  "Never averaged. Outside view: 2w 33/44/23 (n=261); this_quarter 38/43/19 (7w sample for a 19-trading-day window); next_quarter 49/31/20 (n=250). Chair moves: 2w up -2, range -13, down +15; this_quarter up -13, range +3, down +10; next_quarter up -9, range -4, down +13.",
+  "Evidence tabulated and netted once (lesson 5). (a) Governance/reporting group: NT 10-Q, hearings, Polymarket, class action, CBS VSTECS, SEC report, Semafor. All six lanes and the red team used it; macro says outright that +7 of its 2w down is this tail. Counted ONCE, through narrative's branch model (the lane that owns it). (b) Price momentum: MA STRONG_SELL on 1W/1D/4H, lower weekly high 159.98, close at the bottom of the weekly range, MACD, Stoch, and the NVDA/SOX new low as relative momentum. Used by technical, sentiment and relative_strength: ONE group, no tested edge, net about zero, because the same tape sits 1.1% above the weekly EMA200 and 8-10% above the 124.50-127.09 confluence. (c) Volatility: ATR 11.56 (8.3%). Used by all lanes: ONE range adjustment. (d) Analyst targets and estimates: ONE group, all stale (before the cutoff), zero weight. (e) Conditional base rates (weekly RSI <= 36, n=13/15) have no tested edge and get zero weight; the 2w-drop conditional does not apply (two_week_change_pct +10.6).",
+  "2w ruling 31/31/38. Range: one ATR adjustment. The 131.87-145.75 band is about 1.2 daily ATRs wide, so range falls to 31. The ATR still includes the 11-23 +31% day, which is why the cut stops short of relative_strength's 30. Governance group, once, through narrative's branches: filed by the extended deadline -> about 40/35/25; missed -> about 10/25/65. Narrative puts the miss at 35% and red team at 20%; ruled about 30%, which gives about 31/32/37. Macro adds about 1 to down: a 25bp hike is consensus for 2026-12-09 with CPI at 3.7 and real 10y at 2.91, but the hike is largely expected and HY OAS 3.48 / NFCI -0.407 are calm. Down 38 is close to the 41.6% touch rate for 131.87 by 2026-12-18. That is an event premium, stated as such (red team).",
+  "this_quarter ruling 25/46/29 (red team 26/46/28 and technical 24/48/28 favoured over fundamentals 38, relative_strength 38, macro 34, sentiment 34 and narrative 32 down). Red team's coherence test is accepted: a 2026-12-31 close below 124.93 must first touch it, and the touch rate by 12-31 is only 28.7% (reach engine, unconditional). The 124.50-127.09 confluence (low 124.50, log fib 0.786 124.98, 200W SMA 125.38, gap bottom 125.53, fib 0.5 127.09) sits on the line and held on closes on 11-20. I allow down slightly above touch (29 vs 28.7) only for the event regime (8.3% ATR plus the 10-Q binary). The five higher down figures give no argument for close-below exceeding touch, and they carry the governance group five more times. Up 25 vs a touch rate of 42.3% for 152.69: the 141.18-146.10 gap, 148.80 and the 149.30-156.67 congestion sit overhead in a hiking-Fed month. Range is raised because only 19 trading days remain and by then the 10-Q is resolved.",
+  "next_quarter ruling 40/27/33. The window holds the late-Feb Q4 print (binary: range cut), the FY27 10-K with the auditor's ICFR opinion (likely adverse unless remediated: down raised), the TB3 licence deadline (about 2027-02-17) and probably the investigation's conclusion. Up stays the largest bucket because of the base-rate skew, intact demand (0/4 capex falling) and a stock under 10x forward on either reading of the stale fwd_pe (7.06 vs about 9.3). Cheapness sizes a rebound; it does not set the direction (red team). Touch rates by 2027-03-31: 152.69 at 77.7%, 124.93 at 50.9%. Close probabilities sit below both.",
+  "Price already partly reflects the filing: the late filing was reported by Semafor about three hours before the close, and the one post-filing print is WSJ's -1% after hours (not a regular-session price; not used as a level). Friday was mostly a sector day (SOX -6.4, AMD -8.01, AVGO -7.82; NVDA lagged SOX by about 1.4 points). The week was stock-specific (NVDA -7.76% vs SOX +1.91% on weekly closes; NVDA/SOX at a new low of 14.83). Net: the material-weakness content itself is new, so I keep a down tilt, but not the +19 to +20 of fundamentals, sentiment and relative_strength.",
+  "Macro is a moderate headwind and the one non-governance down input accepted: real 10y 2.91, US10Y 5.016, consensus hike to 4.25 with CPI 3.7, NFP -6K (stagflation mix), and equal-weight beating cap-weight (RSP 1m -0.81 vs SPY -4.58). Offsets: ISM 55.4, HY OAS 3.48, NFCI -0.407, S5TH 60.35, VIX 21.66 down from 35.9. About 1 point of 2w down and 2 of this_quarter down.",
+  "Fundamentals (stance and data): accepted that the E carries an ICFR asterisk and that Reduce on a controls-only finding would sell the cheapness. Rejected: the 2w down of 42, which counts the governance group a second time. Correction: fundamentals says the NT 10-Q was 'not fully read'; the slice records it as read in full (sec_filings.source). Only the EDGAR index and Form 4s were missed. fwd_pe 7.06 vs about 9.3 is unresolved; neither is used as a level.",
+  "Relative strength: the new NVDA/SOX low (14.8262, below 14.93) is real and resets the D1 relative gate (activation condition 11). As a forecast input it is momentum persistence with no tested edge, so it counts once inside the momentum group, not as +20 on 2w down.",
+  "Sentiment: accepted. No climax this week (Friday volume 1.7x the 60-day average, close 1.7% off the low, no long lower wick), and retail is not washed out (AAII bull 42.7 vs a 37.5 average, data from before the Thu/Fri drop). That argues against a quick V. It is offset by the proximity of the confluence. Zero net on direction; it supports the range-heavy quarter.",
+  "n=1 patterns get zero weight in either direction: the 11-23 '+31% in a day' snap-back (four pre-mortems), 'governance discounts snap back then the trend resumes', and 'trust selling comes in waves'.",
+  "Data errors for the orchestrator (no weight): (1) ladder_triggers is stale. last_completed_week is 2026-11-23 although the week of 2026-11-30 closed at 138.81; B.weeks_old should be 2 and last_weekly_close 138.81; D.tb_changes should list TB5 once the owner records it. Re-run before the memo. (2) structure.volume_spike_ratio_mon 1.7 is Friday's ratio. (3) The D0 sma200w anchor shows 124.86; the live 1W SMA200 is 125.38 (re-check at G per its anchor rule). (4) The established drawdown low for trigger B and the cycle rule is fixed at the engine value 124.50 (low week 2026-11-16), not sentiment's 125.53 close. (5) scorecard last_close is 2026-12-03 (the performance review's E1).",
+  "Expected-path rule: last run's path was invalidated at checkpoint 1, three sessions after the call. Redrawn below; per the 24 Nov rule this redraws the path, not the ladder.",
+  "Rule L: every price trigger was run through `engines reach` at 138.81 and all are reachable (26.1-54.1%). 141.34 by 2027-03-31 is 95.1% ('expected') and sits on the Expected list. 171.00 (owner cost) is excluded as an anchor, not a trigger. Ladder levels unreachable this quarter (D2 101 by 12-31: 2.4%; D3 90.5 by 12-31: 0.6%) appear only in the Ladder Audit.",
+  "Pre-mortem: it is March 2027 and this was badly wrong. Most likely reason: the 10-Q landed on about 12-09 with controls-only findings, the -1% after hours was the true verdict, and NVDA refilled 141-146 and ran into the print. My 2w down 38 then repeated an over-weighting of the governance tail. The opposite miss: the 10-Q names a formal SEC investigation or touches revenue recognition on the guaranteed OpenAI deals, the 125 confluence fails in December, and the touch-rate argument understated an event regime."
+ ],
+ "coverage_note": "9/14 required pages ok (3 stale, 2 failed, 0 missing; 1 deferred); event_cutoff_utc 2026-12-04T21:47Z (NT 10-Q). Every page was read after the cutoff (22:30-22:50 UTC). Stale/partial: sec_filings (the NT 10-Q was read in full, but the EDGAR index and Form 4 list were unreachable and 8-Ks were checked by search only; the 10-Q itself does not exist yet), tv_fundamentals (Q3 figures carried; estimates and targets not re-read; MCP quota exhausted) and hyperscaler_capex (carried, but no new quarter exists). These are not treated as current for estimates or targets. Failed: tv_chart_owner (no owner oscillators or drawn trendlines; fib anchors and swing labels are fixed carried levels, usable as levels only) and sentiment_cnn_fg (cached Feb 12 page; unknown, not neutral). Deferred: options_positioning, so it is unknown how much of the 10-Q binary is hedged. Price-sensitive pages (technicals 1W/1D/4H, nvda_ohlcv, tv_relative, tv_purple_list, news_governance) were read after the event and reflect the 12-04 regular-session close. No regular session has traded the NT 10-Q yet; the -1% after-hours print is not a price. The memo may be delivered as a post-close read of 2026-12-04, labelled as such. Once Monday 2026-12-07 trades, every price page is stale, and the memo must not be delivered as current after that open until they are re-read. sec_filings must be re-read in full (the 10-Q when filed, legal proceedings, guarantee footnote, Item 4, any 8-K 4.01/4.02/5.02) before any TB3/TB5 re-decision or gate test. Confidence 30 (32 last run): core price and macro pages are current, but the document that decides the main binary does not exist yet.",
+ "cycle_placement": {
+  "stage": "Depression",
+  "since": "2026-12-04",
+  "basis": "One step from the provisional 'Capitulation: reversal week forming' (since 2026-11-16), with a stated reason (rule 2). The relief test failed: the 2026-11-27 weekly close of 150.49 was below 156.93, which under the 11-24 addendum kept Capitulation. Then the week of 2026-11-30 made a lower high (159.98 < 171.50) and closed at 138.81, the bottom of its range, after a trust-damaging company filing. This is a post-climax grind above an untested floor. It is NOT 'Depression: new low' and NOT a bottom call. Trigger B has not fired (weekly close 138.81 vs the engine drawdown low 124.50, which is 2 weeks old and established from the week of 2026-12-14). Trigger C has not fired (-20.7% vs the 100W SMA 175.05, 0 of 2 closes). Red team's tensions are recorded: this week had no climax (volume 1.7x, AAII bull 42.7), so the label presumes the 11-16/11-20 flush was the capitulation; 'Capitulation (retest)' was equally defensible. The drawdown low is fixed at 124.50 (engine). The label moves no probability. Next: 'Depression: new low' on a weekly close below 124.50 once established. 'Relief rally' only on a reversal week closing above 146.10 after holding 124.50. 'Hope' only on trigger C, and only if rule 3 then allows it.",
+  "agrees_with_probabilities": {
+   "value": true,
+   "note": "Pre-Hope label next to this_quarter down 29 and 2w down 38 > up 31; rule 3 is not in play, and a no-bottom label fits a down-tilted 2w."
+  },
+  "proposal_from": "sentiment (Depression, since 2026-12-04); red team check: acceptable, no contradiction"
+ },
+ "triggers": [
+  {
+   "text": "Filing absorbed: a daily close above 141.18 (Friday high, bottom of the 141.18-146.10 down gap) by 2026-12-09 before any daily close below 136.51. 2w toward 34/31/35 (red team check 2, technical trap clock on 140.76).",
+   "level": 141.18,
+   "by": "2026-12-09",
+   "reach": {
+    "level": 141.18,
+    "by": "2026-12-09",
+    "trading_days": 3,
+    "move_needed_pct": 1.7,
+    "freq_pct": 54.1,
+    "n": 1271,
+    "verdict": "reachable"
+   }
+  },
+  {
+   "text": "Filing not priced: a daily close below 136.51 (Friday low, top of the 125.53-136.51 gap) by 2026-12-09 before any close above 141.18, then not reclaimed within 1-3 closes. 2w down toward 42.",
+   "level": 136.51,
+   "by": "2026-12-09",
+   "reach": {
+    "level": 136.51,
+    "by": "2026-12-09",
+    "trading_days": 3,
+    "move_needed_pct": -1.7,
+    "freq_pct": 47.3,
+    "n": 1271,
+    "verdict": "reachable"
+   }
+  },
+  {
+   "text": "Down gap filled: a daily close above 146.10 by 2026-12-18 (the 2w up line 145.75 sits inside the gap). 2w up bucket in the money; this_quarter toward 32/45/23 (technical, red team, sentiment).",
+   "level": 146.1,
+   "by": "2026-12-18",
+   "reach": {
+    "level": 146.1,
+    "by": "2026-12-18",
+    "trading_days": 10,
+    "move_needed_pct": 5.3,
+    "freq_pct": 50.2,
+    "n": 1264,
+    "verdict": "reachable"
+   }
+  },
+  {
+   "text": "Early breakdown: a daily close below 131.87 by 2026-12-11, not reclaimed within 1-3 closes. 2w down toward 48; this_quarter down toward 34 (red team, technical).",
+   "level": 131.87,
+   "by": "2026-12-11",
+   "reach": {
+    "level": 131.87,
+    "by": "2026-12-11",
+    "trading_days": 5,
+    "move_needed_pct": -5.0,
+    "freq_pct": 27.6,
+    "n": 1269,
+    "verdict": "reachable"
+   }
+  },
+  {
+   "text": "Confluence fails: a daily close below 125.53 (gap bottom; 200W SMA 125.38, low 124.50, fib 0.5 127.09 around it) by 2026-12-31, not reclaimed within 1-3 closes. this_quarter down toward 40; next_quarter down toward 38 (technical, narrative).",
+   "level": 125.53,
+   "by": "2026-12-31",
+   "reach": {
+    "level": 125.53,
+    "by": "2026-12-31",
+    "trading_days": 19,
+    "move_needed_pct": -9.6,
+    "freq_pct": 30.6,
+    "n": 1255,
+    "verdict": "reachable"
+   }
+  },
+  {
+   "text": "Lower-high read cancelled: a daily close above 159.98 (the 11-30 week high, under fib 0.65 161.97) by 2026-12-31. this_quarter up toward 40 (technical).",
+   "level": 159.98,
+   "by": "2026-12-31",
+   "reach": {
+    "level": 159.98,
+    "by": "2026-12-31",
+    "trading_days": 19,
+    "move_needed_pct": 15.3,
+    "freq_pct": 26.1,
+    "n": 1255,
+    "verdict": "reachable"
+   }
+  },
+  {
+   "text": "Structure break (ladder trigger B, 'Depression: new low'): a weekly close below 124.50 by 2027-03-31; the low is established (4+ weeks old) from the week of 2026-12-14. next_quarter down +8 and a ladder review opens.",
+   "level": 124.5,
+   "by": "2027-03-31",
+   "reach": {
+    "level": 124.5,
+    "by": "2027-03-31",
+    "trading_days": 83,
+    "move_needed_pct": -10.3,
+    "freq_pct": 50.0,
+    "n": 1191,
+    "verdict": "reachable"
+   }
+  },
+  {
+   "text": "Weekly-trend repair: a daily close above 175.05 (100W SMA) by 2027-03-31; next_quarter up toward 50. Two weekly closes above it = trigger C (Hope confirmed only if rule 3 allows).",
+   "level": 175.05,
+   "by": "2027-03-31",
+   "reach": {
+    "level": 175.05,
+    "by": "2027-03-31",
+    "trading_days": 83,
+    "move_needed_pct": 26.1,
+    "freq_pct": 45.5,
+    "n": 1191,
+    "verdict": "reachable"
+   }
+  },
+  {
+   "text": "10-Q clean (outcome of the extended deadline, about 2026-12-09): filed in time; no restatement and no Item 4.02 non-reliance on the financial statements; PwC unchanged; no SEC/DOJ subpoena, Wells notice or enforcement action; guarantee footnote consistent with $118B and $0 paid. 2w toward 34/32/34; next_quarter up toward 44. TB5 stays FIRED on the material-weakness limb.",
+   "by": "2026-12-09",
+   "reach": {
+    "verdict": "event"
+   }
+  },
+  {
+   "text": "10-Q bad (outcome): extended deadline missed, or a restatement / Item 4.02 non-reliance on the financial statements, or an auditor resignation, or a disclosed Wells notice or enforcement action. 2w down toward 50-60; this_quarter down toward 38-45; Reduce moves from 'available' to the stance under review (fundamentals' 'statements unreliable' condition). A company-confirmed formal SEC investigation or subpoena alone = owner escalation review (TB5 clarification 2), next_quarter down +5.",
+   "by": "2026-12-09",
+   "reach": {
+    "verdict": "event"
+   }
+  },
+  {
+   "text": "TB3 documents: the 10-Q (or another company document) quantifies SEA/China revenue at risk, or BIS grants licences to the large Singapore/Malaysia operators -> owner can rule materiality; denials or a large company estimate confirm TB3.",
+   "by": "2027-02-17",
+   "reach": {
+    "verdict": "event"
+   }
+  },
+  {
+   "text": "TB1: a company voluntary self-disclosure or admission on the Taiwan shipments (the NT 10-Q says they are being re-evaluated), or a DOJ/BIS charge or settlement naming Nvidia -> TB1 FIRED; next_quarter down +5.",
+   "by": "2027-03-31",
+   "reach": {
+    "verdict": "event"
+   }
+  },
+  {
+   "text": "TB2 re-fire: board investigation (Wachtell) concludes with findings of wrongdoing or of misleading the board and Huang steps down or is removed, or an official action naming him is followed by departure (8-K Item 5.02). next_quarter down toward 45 (narrative). A White House or Commerce reversal of support is the leading indicator.",
+   "by": "2027-03-31",
+   "reach": {
+    "verdict": "event"
+   }
+  },
+  {
+   "text": "NVDA/SOX weekly closes 2026-12-11 and 2026-12-18 both back above 14.93: the 14.83 low was a trap; 2w down -8 (relative_strength). A further new low with SOX flat or up keeps the stock-specific discount. Ratio, not price: no reach test.",
+   "by": "2026-12-18",
+   "reach": {
+    "verdict": "event"
+   }
+  },
+  {
+   "text": "Macro: FOMC 2026-12-09 holds at 4.0 (consensus 4.25 hike) -> about 5 points 2w down to up (macro); CPI 2026-12-10 core at 3.0 or more or headline at 3.8 or more -> about +5 down on both quarters; VIX close above 30 or HY OAS above 3.76 before 2026-12-18 -> risk-off is systemic again.",
+   "by": "2026-12-18",
+   "reach": {
+    "verdict": "event"
+   }
+  },
+  {
+   "text": "TB4: two or more of MSFT/GOOGL/AMZN/META guide capex down in the late-Jan 2027 reports -> TB4 FIRED; next_quarter down +10.",
+   "by": "2027-03-31",
+   "reach": {
+    "verdict": "event"
+   }
+  },
+  {
+   "text": "Q4 FY27 (late Feb 2027, date not confirmed): revenue below $126.1B (guide floor) or gross margin below 71% -> next_quarter up -10; activation condition 10 pauses every tranche.",
+   "by": "2027-03-31",
+   "reach": {
+    "verdict": "event"
+   }
+  },
+  {
+   "text": "Options page read (owner decision, paid data): heavy put buying into 12-04 and an implied move above 10% into about 12-09 -> 2w down -4 (hedged and priced); light hedging -> +4 (red team).",
+   "by": "2026-12-09",
+   "reach": {
+    "verdict": "event"
+   }
+  }
+ ],
+ "what_would_change_my_mind": [
+  "Filing absorbed: a daily close above 141.18 (Friday high, bottom of the 141.18-146.10 down gap) by 2026-12-09 before any daily close below 136.51. 2w toward 34/31/35 (red team check 2, technical trap clock on 140.76).",
+  "Filing not priced: a daily close below 136.51 (Friday low, top of the 125.53-136.51 gap) by 2026-12-09 before any close above 141.18, then not reclaimed within 1-3 closes. 2w down toward 42.",
+  "Down gap filled: a daily close above 146.10 by 2026-12-18 (the 2w up line 145.75 sits inside the gap). 2w up bucket in the money; this_quarter toward 32/45/23 (technical, red team, sentiment).",
+  "Early breakdown: a daily close below 131.87 by 2026-12-11, not reclaimed within 1-3 closes. 2w down toward 48; this_quarter down toward 34 (red team, technical).",
+  "Confluence fails: a daily close below 125.53 (gap bottom; 200W SMA 125.38, low 124.50, fib 0.5 127.09 around it) by 2026-12-31, not reclaimed within 1-3 closes. this_quarter down toward 40; next_quarter down toward 38 (technical, narrative).",
+  "Lower-high read cancelled: a daily close above 159.98 (the 11-30 week high, under fib 0.65 161.97) by 2026-12-31. this_quarter up toward 40 (technical).",
+  "Structure break (ladder trigger B, 'Depression: new low'): a weekly close below 124.50 by 2027-03-31; the low is established (4+ weeks old) from the week of 2026-12-14. next_quarter down +8 and a ladder review opens.",
+  "Weekly-trend repair: a daily close above 175.05 (100W SMA) by 2027-03-31; next_quarter up toward 50. Two weekly closes above it = trigger C (Hope confirmed only if rule 3 allows).",
+  "10-Q clean (outcome of the extended deadline, about 2026-12-09): filed in time; no restatement and no Item 4.02 non-reliance on the financial statements; PwC unchanged; no SEC/DOJ subpoena, Wells notice or enforcement action; guarantee footnote consistent with $118B and $0 paid. 2w toward 34/32/34; next_quarter up toward 44. TB5 stays FIRED on the material-weakness limb.",
+  "10-Q bad (outcome): extended deadline missed, or a restatement / Item 4.02 non-reliance on the financial statements, or an auditor resignation, or a disclosed Wells notice or enforcement action. 2w down toward 50-60; this_quarter down toward 38-45; Reduce moves from 'available' to the stance under review (fundamentals' 'statements unreliable' condition). A company-confirmed formal SEC investigation or subpoena alone = owner escalation review (TB5 clarification 2), next_quarter down +5.",
+  "TB3 documents: the 10-Q (or another company document) quantifies SEA/China revenue at risk, or BIS grants licences to the large Singapore/Malaysia operators -> owner can rule materiality; denials or a large company estimate confirm TB3.",
+  "TB1: a company voluntary self-disclosure or admission on the Taiwan shipments (the NT 10-Q says they are being re-evaluated), or a DOJ/BIS charge or settlement naming Nvidia -> TB1 FIRED; next_quarter down +5.",
+  "TB2 re-fire: board investigation (Wachtell) concludes with findings of wrongdoing or of misleading the board and Huang steps down or is removed, or an official action naming him is followed by departure (8-K Item 5.02). next_quarter down toward 45 (narrative). A White House or Commerce reversal of support is the leading indicator.",
+  "NVDA/SOX weekly closes 2026-12-11 and 2026-12-18 both back above 14.93: the 14.83 low was a trap; 2w down -8 (relative_strength). A further new low with SOX flat or up keeps the stock-specific discount. Ratio, not price: no reach test.",
+  "Macro: FOMC 2026-12-09 holds at 4.0 (consensus 4.25 hike) -> about 5 points 2w down to up (macro); CPI 2026-12-10 core at 3.0 or more or headline at 3.8 or more -> about +5 down on both quarters; VIX close above 30 or HY OAS above 3.76 before 2026-12-18 -> risk-off is systemic again.",
+  "TB4: two or more of MSFT/GOOGL/AMZN/META guide capex down in the late-Jan 2027 reports -> TB4 FIRED; next_quarter down +10.",
+  "Q4 FY27 (late Feb 2027, date not confirmed): revenue below $126.1B (guide floor) or gross margin below 71% -> next_quarter up -10; activation condition 10 pauses every tranche.",
+  "Options page read (owner decision, paid data): heavy put buying into 12-04 and an implied move above 10% into about 12-09 -> 2w down -4 (hedged and priced); light hedging -> +4 (red team)."
+ ],
+ "expected": [
+  {
+   "text": "12b-25 extended deadline for the Q3 FY27 10-Q, about 2026-12-09 (5 calendar days after 2026-12-04).",
+   "effect": "The date is certain; its outcome is the main 2w binary, already priced through narrative's branches (about 30% miss ruled). Outcome triggers above."
+  },
+  {
+   "text": "First regular session after the NT 10-Q: Monday 2026-12-07. One-day moves of 5% or more either way happen on about 5% of days (ge_+5 5.5, le_-5 5.03).",
+   "effect": "None by itself. The 140.76 trap clock (close #1 of 3 on 12-04) resolves 12-07 to 12-09; only the 141.18 / 136.51 outcome moves the numbers."
+  },
+  {
+   "text": "FOMC 2026-12-09 (consensus 4.25, a +25bp hike); CPI 2026-12-10 (fcst 3.7, core 2.9); PPI 2026-12-15; retail sales 2026-12-16; core PCE / GDP Q3 final 2026-12-23.",
+   "effect": "Hike largely priced; part of the 1-2 point macro down adjustment. Only surprises (hold; core 3.0+) move it."
+  },
+  {
+   "text": "Lutnick (Commerce) before Senate Banking 2026-12-17 (reported); BIS in-transit savings clause 2026-12-21; BIS foundry/OSAT deadline 2026-12-31; US-China truce expiry 2027-01-10; BIS comment deadline 2027-01-19; remote-access licence deadline about 2027-02-17.",
+   "effect": "Dates inside the governance/export group (counted once). Commerce is a high-leverage voice (lesson 2): its content, not the date, is a TB1/TB3 signal."
+  },
+  {
+   "text": "Weekly closes 2026-12-11 and 2026-12-18; 2w scoring close 2026-12-18. The engine's 2-week resolution date for this run is 2026-12-18.",
+   "effect": "None by themselves; outcomes are triggers."
+  },
+  {
+   "text": "A touch of 141.34 (C1 zone bottom) by 2027-03-31: reach 95.1% (expected).",
+   "effect": "No effect on probabilities or the ladder. C1 counts only after G with a fresh qualifying close above 145.71; a touch from below is not the retest the plan describes."
+  },
+  {
+   "text": "Late-Feb 2027 Q4 FY27 results (date not confirmed) with a 3-trading-day blackout; FY27 10-K with the auditor's ICFR opinion.",
+   "effect": "Both inside next_quarter: part of its range cut (-4) and down raise. An adverse ICFR opinion is partly expected; outcomes are triggers."
+  },
+  {
+   "text": "Late-Jan 2027 hyperscaler reports (MSFT/GOOGL/AMZN/META).",
+   "effect": "The only TB4 test before 2027-03-31; no effect until guidance is read."
+  }
+ ],
+ "last_run_checkpoints_rescored": [
+  {
+   "n": 1,
+   "window": "2026-11-24 to 2026-11-27",
+   "status": "invalidated",
+   "note": "11-24 close 155.38 < 156.93; two consecutive closes below 156.80 (155.38, 149.30); 11-27 weekly close 150.49 <= 156.93 (performance review section 4)."
+  },
+  {
+   "n": 2,
+   "window": "2026-11-24 to 2026-12-04",
+   "status": "invalidated",
+   "note": "NT 10-Q 2026-12-04 discloses material weaknesses and non-reliance on prior ICFR/disclosure-controls conclusions; this meets the invalidate leg. Sessions leg: no credible Nvidia-knew account (owner_focus_rulings 4)."
+  },
+  {
+   "n": 3,
+   "window": "2026-11-27 to 2026-12-08",
+   "status": "invalidated",
+   "note": "NVDA/SOX 14.83 on the 12-04 weekly close, below 15.5, while SOX rose 1.91%. That is worse than the 'SOX flat' leg. A 12-08 close at or above 156.80 would need about +13% in two sessions."
+  },
+  {
+   "n": 4,
+   "window": "2026-12-09 to 2026-12-15",
+   "status": "stale",
+   "note": "Pre-empted: its line (every close above 148.55) was already crossed on 12-04 (138.81), before the window opened. Marked stale, not invalidated (performance review P2 definition)."
+  },
+  {
+   "n": 5,
+   "window": "2026-12-16 to 2026-12-31",
+   "status": "stale",
+   "note": "Path already broken; a 12-31 close above 181.56 needs about +30.8%. Redrawn below."
+  }
+ ],
+ "expected_path": {
+  "hypothesis": "Controls-only resolution, range-bound quarter. The 10-Q is filed by the extended deadline (about 2026-12-09) without restatement, Item 4.02 or enforcement. TB5 stays fired on the material-weakness limb, so buying stays paused. Price holds the 124.50-127.09 confluence through FOMC/CPI without reclaiming the 148.80-156.67 congestion, and the 2026-12-31 close lands between 124.93 and 152.69 (this_quarter range). This is the most likely of the three close branches: 46 vs 29 down and 25 up. Redrawn because last run's path was invalidated at checkpoint 1.",
+  "probability": 46,
+  "checkpoints": [
+   {
+    "n": 1,
+    "window": "2026-12-07 to 2026-12-09",
+    "confirm": "Every daily close above 131.87, and the 140.76 break resolved within its 1-3 close trap clock (either way).",
+    "invalidate": "A daily close below 125.53 (gap bottom / 200W SMA area) in the window.",
+    "status": "pending"
+   },
+   {
+    "n": 2,
+    "window": "2026-12-04 to about 2026-12-09 (12b-25 extended deadline)",
+    "confirm": "Q3 FY27 10-Q filed in time with no restatement, no Item 4.02 non-reliance on the financial statements, PwC unchanged, and no Wells notice or enforcement action disclosed.",
+    "invalidate": "Extended deadline missed, a restatement or Item 4.02, an auditor resignation, or a Wells notice/enforcement action disclosed.",
+    "status": "pending"
+   },
+   {
+    "n": 3,
+    "window": "2026-12-09 to 2026-12-11",
+    "confirm": "FOMC (2026-12-09) and CPI (2026-12-10) pass with every daily close above 124.93.",
+    "invalidate": "A daily close below 124.93 not reclaimed within 1-3 closes.",
+    "status": "pending"
+   },
+   {
+    "n": 4,
+    "window": "2026-12-14 to 2026-12-18",
+    "confirm": "Weekly close 2026-12-18 between 124.93 and 152.69, and NVDA/SOX weekly close not below 14.83.",
+    "invalidate": "Weekly close below 124.50 (trigger B; the low is established from this week).",
+    "status": "pending"
+   },
+   {
+    "n": 5,
+    "window": "2026-12-21 to 2026-12-31",
+    "confirm": "2026-12-31 close between 124.93 and 152.69.",
+    "invalidate": "2026-12-31 close above 152.69 (up branch) or below 124.93 (down branch).",
+    "status": "pending"
+   }
+  ],
+  "branches": {
+   "up": "25: clean 10-Q, the filing treated as known, and a sector rebound; 141.18-146.10 fills (146.10 by 12-18: 50.2%), 148.80 and 150.57 are cleared, and the 12-31 close is above 152.69 (touch 42.3% by 12-31).",
+   "down": "29: missed extended deadline, Item 4.02/restatement, a formal SEC matter or Wells notice, or a TB2/TB1 event; 136.51 then the 124.50-127.09 confluence give way (125.53 by 12-31: 30.6%) and the 12-31 close is below 124.93 (touch 28.7%)."
+  }
+ },
+ "ladder_audit_gates": {
+  "summary": "Activation conditions NOT met; G stays null. Nothing is eligible. Proposals only; no order is to be placed or executed.",
+  "conditions": [
+   {
+    "n": 1,
+    "status": "met",
+    "note": "Levels, weights and a $10,000 new-money budget approved 2026-11-22 (revised 2026-11-24). The text still says 'budget_usd is null' (stale wording; owner's edit)."
+   },
+   {
+    "n": 2,
+    "status": "met provisionally",
+    "note": "TB2 cleared and confirmed by the owner 2026-11-24; permanent CEO in place (reinstated); no charge or admission naming Nvidia; no credible Nvidia-knew account from the 12-01 to 12-03 sessions (owner_focus_rulings 4). The owner records it."
+   },
+   {
+    "n": 3,
+    "status": "NOT met",
+    "note": "TB3 fired; no licence grants, no company quantification."
+   },
+   {
+    "n": 4,
+    "status": "NOT met",
+    "note": "TB1 and TB4 not fired; TB5 FIRED 2026-12-04 (chair ruling, owner to confirm)."
+   },
+   {
+    "n": 5,
+    "status": "NOT met, and cannot be met by the 10-Q alone",
+    "note": "The 10-Q is not filed. The gate requires 'no restatement, non-reliance, material weakness...', and a material weakness and ICFR non-reliance are now disclosed. By its own text the gate stays shut until remediation is disclosed (see proposal P6)."
+   },
+   {
+    "n": 6,
+    "status": "NOT met",
+    "note": "sec_filings partial this run; the technicals and tv_relative are ok but go stale at the 12-07 open."
+   },
+   {
+    "n": 7,
+    "status": "NOT met",
+    "note": "G not set; it requires 1-6 to hold."
+   },
+   {
+    "n": 8,
+    "status": "in force",
+    "note": "Pacing cap before FOMC/CPI 2026-12-09/10; moot before G."
+   },
+   {
+    "n": 9,
+    "status": "not active",
+    "note": "Blackout is 3 trading days before the late-Feb print (date not confirmed)."
+   },
+   {
+    "n": 10,
+    "status": "not triggered",
+    "note": "guarantees_paid $0; Q4 revenue not yet reported; next-FY growth forecast 75% (stale read)."
+   },
+   {
+    "n": 11,
+    "status": "NOT met",
+    "note": "NVDA/SOX made a new low at 14.8262 (below 14.93) on the 2026-12-04 weekly close; the two-week clock restarts."
+   },
+   {
+    "n": 12,
+    "status": "met",
+    "note": "All six orders typed dip/confirmation."
+   }
+  ]
+ },
+ "ladder_triggers_ruling": {
+  "A": "Not fired. D0 sma200w live 125.38 vs mid 127 = -1.28%; D1 anchor (200W 125.38 minus ATR 11.56 = 113.82) vs mid 113 = +0.73%. D3's 'drift >2%' flag concerns fixed swing anchors (90.69 / 86.62), not a dynamic anchor, so A does not apply.",
+  "B": "Not fired. Weekly close 138.81 vs drawdown low 124.50 (2 weeks old; established from the week of 2026-12-14).",
+  "C": "Not fired. 100W SMA 175.05; 0 of 2 closes above.",
+  "D": "FIRES on TB5's status change (WATCH -> FIRED, 2026-12-04), once the owner records it. Shock leg not evaluated by the engine for the 12-04 bar: a -7.81% day lies between the le_-5 (5.03% of days) and le_-10 (0.24%) frequencies. Re-run the engine for the completed 11-30 week.",
+  "memo_line": "Ladder: trigger D (TB5 status change) - review opened; chair proposes no level change; buying paused"
+ },
+ "ladder_proposals": [
+  "PROPOSAL ONLY: never applied by the committee; owner approval required; no order is to be placed, suggested for execution or edited.",
+  "P1 (trigger D review: hold levels). Under the 24 Nov rule a level changes only when what it is tied to changes. No anchor moved more than 2% (A not fired), and the path breaking redraws the path, not the ladder. Keep D0-D3, C1, C2, the weights (total 7.5) and the re-anchor rule. No resting orders exist (G null), so condition 4's 'withdraw resting dip orders' has nothing to act on.",
+  "P2 (ladder fit at 138.81; audit only). D0 125-129: -8.5% from price; reach 129 is 41.9% by 2026-12-31 and 60.5% by 2027-03-31. It is the best-anchored row and shares its level with the quarter down line 124.93; judge the two separately (red team). D1 111-115: -18.6%; 12.3% / 32.0%; weak ATR-derived anchor. D2 97-101: 2.4% by 12-31 (unreachable this quarter) and 19.2% by 3-31. D3 86.5-90.5: 0.6% and 7.8%. C1 141.34-145.71: +3.4%; 83.7% by 12-31, 95.1% by 3-31 (expected). C2 180.42-186: +32.0%; 6.0% and 40.6%. Cumulative if filled through D0: average 127.00, 159.59 including holdings; through D3: 103.68 and 125.10. Holdings 30 sh @ 171.00 = $5,130 (pre-ladder fill), -18.8%. filled_orders empty; dropped rows L1-L4 and N1 stay in the history. Nothing touched intraday 12-04 (low 136.51 > 129; high 141.18 < 141.34).",
+  "P3 (C1 semantics; answered by the existing rule, no change). Technical and red team asked how C1 behaves with price below it. The trigger already says 'a close at or below 145.71 first, then a close above it', made after G, then a retest buy-limit 141.34-145.71 for 8 weeks. Price below C1 is the first half of that sequence and counts only after G. A touch from below is not a buy.",
+  "P4 (TB5 confirmation). Owner to confirm TB5 FIRED (material-weakness limb), with the record noting that it is not a restatement, not an Item 4.02, PwC is unchanged and no SEC/Wells matter is disclosed.",
+  "P5 (TB5 clear test; owner to adopt or amend; narrative's draft). TB5 clears only on documents: the Q3 10-Q filed within the extension and the FY27 10-K filed on time; the material weaknesses disclosed as remediated; and an auditor ICFR opinion without an adverse finding. No restatement, Item 4.02, auditor change or Wells/enforcement in between. Never on price. Re-fire on any of the rule's limbs.",
+  "P6 (activation condition 5 now unpassable; owner choice). As written, the accounting gate needs 'no ... material weakness', so it cannot pass until remediation is disclosed (realistically the FY27 10-K or later). Option A (chair's suggestion, consistent with TB5's text): leave it as is and accept that the ladder stays dormant until TB5 clears. Option B: narrow it to 'the 10-Q filed in time, no restatement/Item 4.02, auditor unchanged, no SEC enforcement or Wells' while TB5 still pauses buying. That changes nothing until TB5 clears, so it adds no value now. Decide before the 10-Q is read so the test is pre-committed.",
+  "P7 (TB3 sequencing). Keep TB3; re-decide on the 10-Q (about 2026-12-09) and at about 2027-02-17. If the owner wants a materiality test, he sets its threshold before reading the 10-Q.",
+  "P8 (data; orchestrator, not config edits by the committee). Re-run ladder_triggers for the completed week of 2026-11-30, and add TB5 to D.tb_changes once recorded. Update the D0 sma200w anchor reading (124.86 vs live 125.38) at G per its anchor rule. Fix the drawdown low at 124.50 for B and the cycle rule. Fix structure.volume_spike_ratio_mon labelling.",
+  "P9 (holdings). The 30 sh @ 171.00 stay a pre-ladder fill. No ladder row is set by distance from 171; averaging down to fix cost stays excluded by holdings_treatment. Reduce availability is a separate ruling (decision.reduce_note)."
+ ],
+ "evidence": [
+  {
+   "ref": "sec_filings.values.nt_10q",
+   "point": "NT 10-Q 2026-12-04: material weaknesses (control environment, tone at the top, unreported relationships, related-party information flow, hotline escalation); non-reliance on FY26 ICFR, PwC's ICFR report, and FY26/Q1/Q2 FY27 disclosure-controls conclusions; no misstatement of the statements; PwC remains; no SEC/DOJ/Wells; intends to file by about 2026-12-09."
+  },
+  {
+   "ref": "thesis_breaks.TB5",
+   "point": "Rule lists 'a material weakness in internal control' as a limb; clarification 1 exempts only the permitted extension; clarification 3 (press report = WATCH) does not apply to a company filing."
+  },
+  {
+   "ref": "news_governance",
+   "point": "12-01 to 12-03 sessions: no admission that Nvidia knew of diversion; Warren/Ricketts low-leverage; Trump 12-04 'nothing criminal'; Polymarket exit odds 42%; class action, Katyal retained; FT SEA shipment halt unverified; no BIS licence decision."
+  },
+  {
+   "ref": "base_rates",
+   "point": "Outside view 33/44/23, 38/43/19, 49/31/20; chair moves stated in rulings."
+  },
+  {
+   "ref": "reachability / engines reach",
+   "point": "131.87 by 12-18 41.6%; 145.75 by 12-18 52.1%; 124.93 by 12-31 28.7%; 152.69 by 12-31 42.3%; 124.93 by 3-31 50.9%; 152.69 by 3-31 77.7%."
+  },
+  {
+   "ref": "structure",
+   "point": "ATR 11.56 (8.3%); drawdown -43.0%; 100W SMA -20.7%; 200W SMA +10.7%; 2w change +10.6%; open gaps 125.53-136.51, 141.18-146.10, 179.92-185.22."
+  },
+  {
+   "ref": "tv_relative",
+   "point": "12-04: NVDA -7.81 vs SOX -6.4, AMD -8.01, AVGO -7.82 (sector day). Week: NVDA -7.76% vs SOX +1.91% (stock-specific); NVDA/SOX 14.8262, a new low."
+  },
+  {
+   "ref": "tv_purple_list",
+   "point": "FOMC consensus 4.25 (hike) on 12-09; CPI 3.7; real 10y 2.91; HY OAS 3.48; NFCI -0.407; ISM 55.4; VIX 21.66; NFP -6K."
+  },
+  {
+   "ref": "hyperscaler_capex",
+   "point": "0 of 4 falling; TB4 not fired, not on watch."
+  },
+  {
+   "ref": "tv_fundamentals",
+   "point": "Q3 revenue $115.84B (+103%), Q4 guide $130B (zero China DC), guarantees $118B ($0 paid) vs cash $53.5B; estimates/targets stale."
+  },
+  {
+   "ref": "coverage",
+   "point": "9/14 ok; sec_filings, tv_fundamentals, hyperscaler_capex partial; tv_chart_owner and CNN F&G failed; options deferred."
+  },
+  {
+   "ref": "outputs/scorecard.json",
+   "point": "16 resolved, all trial, one independent outcome; no member weights (below the minimum); label stays 'uncalibrated expert judgment'."
+  }
+ ],
+ "key_levels": [
+  {
+   "level": 175.05,
+   "why": "100W SMA; trigger C line. 45.5% by 2027-03-31.",
+   "ref": "pages.tv_technicals_1w.sma100"
+  },
+  {
+   "level": 159.98,
+   "why": "11-30 weekly high (lower high under fib 0.65 161.97). 26.1% by 12-31.",
+   "ref": "snapshot.nvda_week_high"
+  },
+  {
+   "level": 152.69,
+   "why": "Quarter up line. 42.3% by 12-31, 77.7% by 3-31.",
+   "ref": "probabilities.defs"
+  },
+  {
+   "level": 146.1,
+   "why": "Top of the 12-04 down gap; 2w up line 145.75 inside it. 50.2% by 12-18.",
+   "ref": "structure.gap_zones_open"
+  },
+  {
+   "level": 141.18,
+   "why": "Friday high / gap bottom; first test of absorption. 54.1% by 12-09.",
+   "ref": "snapshot.today_high"
+  },
+  {
+   "level": 137.28,
+   "why": "Weekly EMA200; the weekly close held 1.1% above it.",
+   "ref": "pages.tv_technicals_1w.ema200"
+  },
+  {
+   "level": 136.51,
+   "why": "Friday low / top of the 125.53-136.51 gap. 47.3% by 12-09.",
+   "ref": "snapshot.today_low"
+  },
+  {
+   "level": 131.87,
+   "why": "2w down line. 27.6% by 12-11, 41.6% by 12-18.",
+   "ref": "probabilities.defs"
+  },
+  {
+   "level": 125.38,
+   "why": "200W SMA inside the 124.50-127.09 confluence (with 125.53 gap bottom, 124.98 log fib 0.786, 127.09 fib 0.5).",
+   "ref": "pages.tv_technicals_1w.sma200"
+  },
+  {
+   "level": 124.93,
+   "why": "Quarter down line. 28.7% by 12-31, 50.9% by 3-31.",
+   "ref": "probabilities.defs"
+  },
+  {
+   "level": 124.5,
+   "why": "Engine drawdown low; trigger B and 'Depression: new low' on a weekly close below it once established (week of 12-14).",
+   "ref": "ladder_triggers.details.B_structure_break.drawdown_low"
+  }
+ ],
+ "notes_for_chair": []
+}

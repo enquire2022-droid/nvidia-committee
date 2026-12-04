@@ -1,0 +1,2 @@
+{"week": "2026-11-23", "order": "D0", "anchor": "sma200w", "value": 125.38, "zone_mid": 127.0, "drift_pct": -1.28}
+{"week": "2026-11-23", "order": "D1", "anchor": "anchor_rule", "value": 113.82, "zone_mid": 113.0, "drift_pct": 0.73}

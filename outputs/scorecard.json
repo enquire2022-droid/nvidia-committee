@@ -1,10 +1,67 @@
 {
- "built_utc": "2026-11-24T07:43:08+00:00",
- "last_close": "2026-11-23",
- "n_forecasts": 72,
- "n_resolved": 0,
- "n_pending": 72,
- "by_agent": {},
+ "built_utc": "2026-12-04T22:34:17+00:00",
+ "last_close": "2026-12-03",
+ "n_forecasts": 96,
+ "n_resolved": 16,
+ "n_pending": 80,
+ "by_agent": {
+  "chair": {
+   "n": 2,
+   "mean_brier": 0.6246,
+   "mean_brier_base": 0.9109,
+   "skill": 0.314,
+   "weight_proposal_eligible": false
+  },
+  "fundamentals": {
+   "n": 2,
+   "mean_brier": 0.6772,
+   "mean_brier_base": 0.9109,
+   "skill": 0.257,
+   "weight_proposal_eligible": false
+  },
+  "macro": {
+   "n": 2,
+   "mean_brier": 0.6645,
+   "mean_brier_base": 0.9109,
+   "skill": 0.271,
+   "weight_proposal_eligible": false
+  },
+  "narrative": {
+   "n": 2,
+   "mean_brier": 0.598,
+   "mean_brier_base": 0.9109,
+   "skill": 0.344,
+   "weight_proposal_eligible": false
+  },
+  "red_team": {
+   "n": 2,
+   "mean_brier": 0.6452,
+   "mean_brier_base": 0.9109,
+   "skill": 0.292,
+   "weight_proposal_eligible": false
+  },
+  "relative_strength": {
+   "n": 2,
+   "mean_brier": 0.6646,
+   "mean_brier_base": 0.9109,
+   "skill": 0.27,
+   "weight_proposal_eligible": false
+  },
+  "sentiment": {
+   "n": 2,
+   "mean_brier": 0.5596,
+   "mean_brier_base": 0.9109,
+   "skill": 0.386,
+   "weight_proposal_eligible": false
+  },
+  "technical": {
+   "n": 2,
+   "mean_brier": 0.5968,
+   "mean_brier_base": 0.9109,
+   "skill": 0.345,
+   "weight_proposal_eligible": false
+  }
+ },
  "calibration_note": "uncalibrated: fewer than 20 resolved forecasts",
  "min_n_for_weights": 10
 }
