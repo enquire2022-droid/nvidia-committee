@@ -1,0 +1,136 @@
+{
+  "agent": "narrative",
+  "run_id": "2026-12-07-review",
+  "as_of": "2026-12-07",
+  "price_at_call": 131.12,
+  "view": "Today's -5.5% intraday drop is mostly the semiconductor sector plus a delayed reaction to Friday's NT 10-Q. NVDA is -5.54% against SOX -4.29%, so only about 1.3 points are Nvidia-specific. No new company document has been filed since 2026-12-04. The 2-week story still turns on one binary document: whether the Q3 10-Q is filed by Wed 2026-12-09, and whether its legal-proceedings, Taiwan-shipment and SEA revenue-at-risk sections are clean. Huang's closed-door House Intelligence appearance on 12-10 is the second catalyst, but testimony has not moved price so far. The price is now 5.5% lower, so the bucket lines have moved down with it: a return to Friday's 138.81 close would already count as 2w up. That makes my 2w view close to balanced (34/31/35). I stay down-tilted versus the base rate on both quarters because TB3 is fired and TB5 met its fire criteria (chair-fired 12-04, not yet owner-confirmed).",
+  "probabilities": {
+    "defs": "2w +/-5%, quarters +/-10%, vs price_at_call 131.12 (intraday TradingView price 2026-12-07 16:57 UTC; today's bar open). next_2_weeks: up = close > 137.68, down = close < 124.56, range between; measured at the last close on or before 2026-12-21. this_quarter: last close of 2026-12-31; next_quarter: last close of 2027-03-31; up = close > 144.23, down = close < 118.01, range between. up + range + down = 100.",
+    "next_2_weeks": {
+      "up": 34,
+      "range": 31,
+      "down": 35
+    },
+    "this_quarter": {
+      "up": 26,
+      "range": 45,
+      "down": 29
+    },
+    "next_quarter": {
+      "up": 44,
+      "range": 24,
+      "down": 32
+    }
+  },
+  "confidence": 42,
+  "evidence": [
+    {
+      "ref": "tv_relative",
+      "point": "Attribution of today's move (intraday, partial page): NVDA -5.54%, SOX -4.29%, SPX -0.85%, Nasdaq -1.2%. Peers per a web report: MU about -9%, AMD about -6%, TSM -5.4%, AVGO nearly -4%, semi ETF -4.7%. Nvidia-specific underperformance today is only about 1.3 points. Over the prior week it was about 10 points (NVDA -7.76% vs SOX +1.91%), and over one month NVDA is -31.79% vs SOX -10.71% (as of 12-04). So most of the governance discount was already in the price before today. Today is mainly sector beta on top of a Friday after-hours reaction that was only about -1%."
+    },
+    {
+      "ref": "structure",
+      "point": "Shape of today's bar (unconfirmed until the 21:00 UTC close). It gapped down -6.6% and touched -8.8% (low 126.54), then recovered 3.6% from the low. Volume so far is 0.9x the 60-day average. The reinstatement gap is now filled down to 126.54, with only 125.53-126.54 still open, and a new down gap has opened at 132.46-136.51. ATR is 8.8% of price, wider than the +/-5% band, which keeps the range bucket below its base rate. The 200W SMA is about 125.96 (derived: 131.12 / 1.041 from dist_to_sma200w_pct 4.1). Trap clock (lesson 4): today's low is not a confirmed level on one open bar."
+    },
+    {
+      "ref": "news_governance",
+      "point": "TB5 / 10-Q binary. The 12b-25 extended deadline is Wed 2026-12-09, and no 10-Q, 8-K or Form 4 has been found since 2026-12-04 (EDGAR was not fetched directly; search only). The company 'intends to file within the extension', but intent is not a decision (lesson 3). I estimate about 68% that the 10-Q is filed by the deadline, up slightly from 65% on 12-04 because two more days passed with no 8-K or second delay signal. Against filing on time: the Taiwan controlled-shipment review is still open and Taiwan is now cooperating with US authorities, which raises the chance the legal and risk-factor wording needs more time. A missed extended deadline is a separate TB5 limb and would probably bring a Nasdaq deficiency notice. I put about 45% on the 10-Q confirming a formal SEC or DOJ inquiry, which would mean an owner escalation review, not an automatic fire."
+    },
+    {
+      "ref": "news_governance",
+      "point": "TB1 (NOT FIRED). Fire probability is about 6% by 2026-12-21 (was 5%) and about 20% by 2027-03-31 (unchanged). Up: Taiwan's economy ministry says it is cooperating with US authorities on suspected illegal AI-server transshipment to China, and Nvidia is re-evaluating controlled-product shipments in Taiwan. The most likely 2-week route to TB1 is a company admission or voluntary self-disclosure in the 10-Q. Down: a US official (Blanche) told CBS that Nvidia 'up to this point today is a good corporate citizen'. Under lesson 2 a senior official's statement is a high-leverage signal against a near-term charge against the company. It is a statement, not a document, and it fires or clears nothing."
+    },
+    {
+      "ref": "news_governance",
+      "point": "TB2 (CLEARED, re-armed). Re-fire probability is about 4% by 2026-12-21 and about 15% by 2027-03-31, both unchanged. Huang's closed-door House Intelligence appearance on 2026-12-10 is a scheduled event (Expected). What matters is the outcome: a referral, a public statement of false testimony, or a demand naming him. For a re-fire: the NT 10-Q's 'tone at the top' language, the widened board investigation (Puri / Super Micro), and Alpert's question whether the disclosures reconcile with Huang's testimony (snippet only, low leverage). Against: Trump on 12-04 said he saw 'nothing criminal' and nothing that would make Huang leave, and today's Blanche remark points the same way. Both are high-leverage signals. No charge or official action names Huang. The reinstatement itself has a reversal probability, so the board removing him again by 2027-03-31 is part of the 15%."
+    },
+    {
+      "ref": "news_governance",
+      "point": "TB3 (FIRED, provisional on materiality). Probability of clearing on documents is about 10% by 2026-12-21 (only if the 10-Q quantifies SEA/China revenue at risk as small) and about 30% by 2027-03-31 (licence deadline about 2027-02-17). Probability that the 10-Q confirms materiality is about 30%. No BIS licence decision has been found, and the FT-reported halt of shipments to MY/SG/TH/ID (2026-11-26) has no reported end. Taiwan's cooperation is enforcement of existing rules, not a new restriction, so it does not change TB3 itself. It belongs to TB1."
+    },
+    {
+      "ref": "hyperscaler_capex",
+      "point": "TB4 (NOT FIRED, NOT ON WATCH). 0 of 4 are falling (run-rate vs TTM: MSFT +15.9%, GOOGL +28.5%, AMZN +43.6%, META +30.0%; read 2026-11-24). The page is stale, but no hyperscaler has reported since 2026-11-15, and no capex guidance cut appears in news_governance. Fire probability is about 1% by 2026-12-21 and about 8% by 2027-03-31, when the late-January reports carry guidance. The selling in memory and semis today (MU about -9%) is a sentiment signal, not a guidance cut."
+    },
+    {
+      "ref": "tv_fundamentals",
+      "point": "Analyst group, counted once and treated as noise for the governance story. Citi cut its price target to $190 from $240 on 12-07, citing governance and possible export restrictions. That is still about 45% above 131.12, and the average target on the stale page is 242.79. Wedbush was still bullish on 12-04. Targets follow price here and do not lead it. The fundamentals context is unchanged and stale (Q3 revenue $115.84B, +103%; Q4 guide $130B; guarantees $118B, of which $105B is OpenAI Ohio, $0 paid). The 10-Q's related-party and guarantee footnotes are the documents that matter, since the NT 10-Q said related-party disclosures may be required."
+    },
+    {
+      "ref": "base_rates.next_2_weeks",
+      "point": "Outside view (n=261) is 33/44/23. I moved to 34/31/35 (up +1, range -13, down +12). Branch model: if the 10-Q is filed by 12-09 (about 68%), roughly 45/33/22, because filling today's gap to 136.51 is most of the way to the 137.68 up line. If it is missed (about 32%), roughly 12/25/63. That mix gives about 34/31/35. Range sits below the base rate because ATR is 8.8% of price. The conditional base rates do not apply: the 2-week change is -12.9%, not a drop of 15% or more, and none has a tested edge. Against the 12-04 chair (31/31/38 at 138.81), up rises mainly because the lines moved down 5.5% with price while the binary is unchanged."
+    },
+    {
+      "ref": "base_rates.this_quarter_approx_7w",
+      "point": "Outside view (n=256) is 38/43/19. I moved to 26/45/29 (up -12, range +2, down +10). There are only about 17 sessions to 2026-12-31. The up line, 144.23, sits inside the 141.18-146.10 down gap and needs a clean 10-Q plus a sector rebound. The down line, 118.01, is about 6% below the 200W SMA (about 125.96) and needs a missed 10-Q, an enforcement disclosure, a TB1 admission or a TB2 re-fire. Range is the most likely bucket for a controls-only outcome."
+    },
+    {
+      "ref": "base_rates.next_quarter_13w",
+      "point": "Outside view (n=250) is 49/31/20. I moved to 44/24/32 (up -5, range -7, down +12). Q1 2027 holds the late-Feb Q4 print, the FY27 10-K with its ICFR opinion, the TB3 licence deadline (about 2027-02-17) and probably the board investigation's conclusion. Each of these documents can clear the overhang, so up stays the largest bucket. How markets usually price these shocks: a key-person shock reverses fast when its premise reverses (as on the 11-23 reinstatement day). A control-weakness discount fades slowly as filings arrive on time, not in one gap. A regulatory charge reprices in steps, at the charge and again at the settlement. I put about 10% on the material weaknesses being reported remediated by 2027-03-31, so an adverse ICFR opinion in the FY27 10-K is likely and the TB5 overhang will probably outlast this quarter."
+    },
+    {
+      "ref": "coverage",
+      "point": "Coverage is 8/14 ok, 6 stale, 0 failed, 1 deferred, with no event cutoff set. sec_filings is stale: EDGAR was not fetched directly and 8-K/Form 4 status comes from search, so a filing made today could be missed. tv_fundamentals, hyperscaler_capex and tv_relative are partial, and peer moves come from a web report. Options positioning is deferred, so I cannot see how much of the 12-09 binary is hedged. Today's bar is open, so every intraday level is provisional. These gaps cap my confidence at 42, down from 45."
+    }
+  ],
+  "key_levels": [
+    {
+      "level": 137.68,
+      "why": "2w up line (+5%). It sits just above today's down gap of 132.46-136.51 and below Friday's 138.81 close. A clean 10-Q that fills the gap gets close to it.",
+      "ref": "snapshot.gap_zones_open"
+    },
+    {
+      "level": 136.51,
+      "why": "Friday's low and the top of today's down gap. A daily close above it would mean today's sell-off has been absorbed.",
+      "ref": "snapshot.gap_zones_open"
+    },
+    {
+      "level": 126.54,
+      "why": "Today's intraday low, after the reinstatement gap filled down to here. It is unconfirmed until the close, and the trap clock applies.",
+      "ref": "snapshot.today_low"
+    },
+    {
+      "level": 125.53,
+      "why": "Bottom of the reinstatement gap, near the 200W SMA (about 125.96 derived). This is the deepest structural support in my slice and sits just above the 2w down line.",
+      "ref": "structure.dist_to_sma200w_pct"
+    },
+    {
+      "level": 124.56,
+      "why": "2w down line (-5%). A missed 10-Q deadline or an enforcement disclosure is the most likely route below it.",
+      "ref": "base_rates.next_2_weeks"
+    },
+    {
+      "level": 144.23,
+      "why": "Quarter up line (+10%). It sits inside the 141.18-146.10 down gap.",
+      "ref": "snapshot.gap_zones_open"
+    },
+    {
+      "level": 118.01,
+      "why": "Quarter down line (-10%), about 6% below the 200W SMA. Reaching it needs a second document shock, not just sector beta.",
+      "ref": "structure.dist_to_sma200w_pct"
+    }
+  ],
+  "what_would_change_my_mind": [
+    "10-Q outcome by the 2026-12-09 extended deadline. Filed, with SEA/China revenue at risk quantified and no SEC/DOJ enforcement disclosed: 2w moves toward 42/32/26 and this_quarter up toward 32. Not filed: 2w down toward 60, this_quarter down toward 50, and TB5's missed-deadline limb is added.",
+    "10-Q legal-proceedings section confirms a formal SEC investigation or subpoena: owner escalation review, next_quarter down +5. A disclosed Wells notice or enforcement action: down +10 on both quarters.",
+    "Company admission or voluntary self-disclosure on the Taiwan controlled-product shipments, in the 10-Q or an 8-K, or a DOJ/BIS charge or settlement: TB1 FIRED, next_quarter down to about 40.",
+    "Outcome of Huang's House Intelligence appearance (2026-12-10): a committee referral to DOJ or a public finding of inconsistent testimony would raise TB2 re-fire to about 25% by 2027-03-31 and next_quarter down +5. No referral and no leak by 2026-12-14 means no change.",
+    "Daily close above 136.51 (+4.1%; 2w +5% reach 52.1%) by 2026-12-21: today's drop is absorbed, so cut 2w down to about 28.",
+    "Daily close below 125.53 (-4.3%; 2w -5% reach 41.6%) that holds for 1-3 closes (trap clock): this_quarter down to 35 or more.",
+    "8-K Item 4.01 (auditor change), 4.02 (financial-statement non-reliance) or 5.02 (Huang departure): down +10 or more on both quarters.",
+    "Two or more of MSFT/GOOGL/AMZN/META guide capex down in the late-January 2027 reports (TB4): next_quarter down +10."
+  ],
+  "notes_for_chair": [
+    "TB status from my lane (probability of a change by 2026-12-21 / by 2027-03-31): TB1 NOT FIRED, fire ~6% / ~20%. TB2 CLEARED and re-armed, re-fire ~4% / ~15%. TB3 FIRED provisional, clear ~10% / ~30%, materiality confirmed by the 10-Q ~30%. TB4 NOT FIRED and not on watch, ~1% / ~8%. TB5 FIRED by the 2026-12-04 chair and NOT owner-confirmed. The slice's thesis_breaks still shows TB5 as WATCH (config/thesis_breaks.json was not updated), so please record the discrepancy and do not treat WATCH as current. Reversal probability for TB5 is about 3% (only if the material-weakness conclusion is withdrawn). Remediation reported by 2027-03-31 is about 10%. A missed 12-09 deadline would add a second TB5 limb (about 32%).",
+    "Buying is paused by TB3, and also by TB5 once the owner confirms. Today's low of 126.54 traded through the owner's approved $127 reserve level (owner_plan_note) and the old D0 zone of 125-129. The committee places and suggests no orders. If the owner has a live limit order with his broker, that is outside the committee and the thesis-break pause still applies under his own plan. I suggest the chair flag this so the owner can check, without recommending any action. Ladder trigger D (thesis-break status change within 7 days) still applies via the 12-04 TB5 change.",
+    "TB5 still has no clear test in config. I repeat the 12-04 suggestion for the owner to decide: 10-Q and 10-K filed on time, material weaknesses reported as remediated, and a clean auditor ICFR opinion. This is a proposal, not a rule change.",
+    "Count governance once (lesson 5). The NT 10-Q, the 12-09 deadline, the House Intelligence appearance, Taiwan's cooperation, the Blanche remark, Alpert's comment and Citi's governance-driven cut all belong to one evidence group. The 10-Q (when filed) and any 8-K are the only official documents in it. The Blanche remark is the one new high-leverage political signal, and it points away from a near-term charge.",
+    "Noise vs signal, next 2 weeks. Signal: whether the 10-Q is filed by 12-09, and its legal-proceedings, Item 4 remediation, related-party/guarantee and SEA/China revenue-at-risk sections; any 8-K (4.01, 4.02, 5.02); a Nasdaq deficiency notice; a House Intelligence referral, as opposed to its closed-door session; DOJ/BIS or Taiwanese prosecutors naming Nvidia; statements from the White House, DOJ or Commerce. Noise: price-target changes (Citi), individual legislators' statements, commentators (Alpert), Polymarket, class-action procedure, premarket and after-hours prints, and today's sector beta.",
+    "Noise vs signal, next 2 quarters. Signal: the board-investigation conclusion and any change in Huang's role; the FY27 10-K ICFR opinion; the late-February Q4 print and guide; BIS licence outcomes near about 2027-02-17; hyperscaler capex guidance in late January; any SEC Wells notice or enforcement action; the outcome of the Taiwan/US transshipment case. Noise: hearing theatre without referrals and low-leverage political commentary.",
+    "Cross-domain. Today's semis-wide drop (MU about -9%, AMD about -6%) belongs to macro and relative strength; the cause is not in my slice. Technical owns the 126.54 low and the 132.46-136.51 gap on the close. Fundamentals should read the 10-Q's guarantee and related-party notes when it is filed.",
+    "Expected (scheduled, not triggers): the 10-Q extended deadline on 2026-12-09, Huang's House Intelligence appearance on 2026-12-10, the AAII release on 2026-12-10, and the late-February Q4 print (date not confirmed). Only their outcomes move my numbers.",
+    "Pre-mortem: if this is badly wrong three months from now, the likeliest reason is that the 10-Q was filed cleanly on 12-09, today's -5.5% marked the capitulation low near the 200W SMA, and the sector rebounded, so 2w up and quarter up were underweighted. That would repeat the 11-15 error of overweighting the governance tail. The opposite miss is a missed filing or a House Intelligence referral that compounds a TB2 re-fire, which my 32% and 15% may understate.",
+    "Recommendation (narrative lane): treat 12-09 as the decisive document. Keep buying paused under TB3/TB5 regardless of price, including at the $127 reserve level. Re-run the committee after the 10-Q is read, not before. No orders.",
+    "Memory: none used."
+  ]
+}

@@ -1,9 +1,9 @@
 {
- "built_utc": "2026-12-04T22:34:17+00:00",
- "last_close": "2026-12-03",
- "n_forecasts": 96,
+ "built_utc": "2026-12-07T16:59:13+00:00",
+ "last_close": "2026-12-04",
+ "n_forecasts": 120,
  "n_resolved": 16,
- "n_pending": 80,
+ "n_pending": 104,
  "by_agent": {
   "chair": {
    "n": 2,

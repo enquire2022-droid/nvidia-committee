@@ -1,0 +1,219 @@
+{
+ "agent": "red_team",
+ "run_id": "2026-12-07-review",
+ "as_of": "2026-12-07",
+ "price_at_call": 131.12,
+ "view": "The consensus (2w down 36.8 > up 31.8, this-quarter down 30) asks for more than the evidence carries. It counts the 12-09 10-Q binary in all six lanes. One lane adds +16 down on an untested relative-momentum signal. And it treats a close below the 124.50-127.09 confluence as nearly as likely as touching it, while the upside gets the normal close-vs-touch discount. I tilt modestly the other way: 2w 35/32/33, this quarter 27/50/23. My 12-04 lean against the governance tail has been wrong so far (intraday), so I keep the shift to 3-7 points and do not call a bottom.",
+ "probabilities": {
+  "defs": "2w +/-5%, quarters +/-10%, vs price_at_call 131.12 (intraday live price, 16:57 UTC Mon 2026-12-07). next_2_weeks: up = close > 137.68, down = close < 124.56, range between, measured at the last close on or before 2026-12-21. this_quarter: last close of 2026-12-31; next_quarter: last close of 2027-03-31; up = close > 144.23, down = close < 118.01, range between. up + range + down = 100.",
+  "next_2_weeks": {
+   "up": 35,
+   "range": 32,
+   "down": 33
+  },
+  "this_quarter": {
+   "up": 27,
+   "range": 50,
+   "down": 23
+  },
+  "next_quarter": {
+   "up": 43,
+   "range": 26,
+   "down": 31
+  }
+ },
+ "confidence": 30,
+ "consensus": {
+  "line": "Mean of six: 2w 31.8/31.3/36.8, this quarter 25.5/44.5/30.0, next quarter 40.3/25.5/34.2. In all six lanes 2w down is above up and this-quarter down is above up. Next-quarter up is the largest bucket by about 6 points. Confidence runs 27-42. Every lane that gives a tactical stance says Wait, and five of the six name the 12-09 10-Q as the main 2w driver.",
+  "members": {
+   "technical": "30/34/36, 20/55/25, 38/29/33 (conf 30)",
+   "fundamentals": "33/29/38, 31/37/32, 43/22/35 (conf 28)",
+   "macro": "31/33/36, 27/42/31, 41/25/34 (conf 28)",
+   "narrative": "34/31/35, 26/45/29, 44/24/32 (conf 42)",
+   "relative_strength": "30/31/39, 24/41/35, 38/25/37 (conf 36)",
+   "sentiment": "33/30/37, 25/47/28, 38/28/34 (conf 27)"
+  }
+ },
+ "opposite_case": [
+  {
+   "ref": "reachability.windows.2w / engine reach 124.56 and 137.68 by 2026-12-21",
+   "point": "COHERENCE TEST (2w). To close below a line, price has to touch it first. Unconditionally, 124.56 is touched by 12-21 in 41.6% of windows and 137.68 in 52.1%. In the base rate the close/touch ratio is about 0.55 on the down side (23/41.6) and 0.63 on the up side (33/52.1). The consensus up (31.8) keeps the normal ratio (0.61). The consensus down (36.8) implies 0.88: almost every touch of 124.56 ends as a close below it on 12-21. That might be fair in a featureless chart. Here 124.56 sits on the strongest confluence on the chart: the 124.50 drawdown low, the 125.53 gap bottom, the 125.93 200W SMA, the 124.98 log 0.786 and the 127.09 fib 0.5. That confluence held on closes in November and held again intraday today (low 126.54). No member argues why a touch of the floor should convert to a close below it at 1.6x the base ratio."
+  },
+  {
+   "ref": "engine reach 118.01 by 2026-12-31 (27.9%) / members' this_quarter down",
+   "point": "COHERENCE TEST (quarter). A 12-31 close below 118.01 needs a touch first: 27.9% of windows (n=1256). Relative strength (35), fundamentals (32) and macro (31) put the close-below probability ABOVE the touch rate, and the mean (30.0) is above it too. Only technical (25) and sentiment (28) stay at or under it. Vol is above its long-run level, which lifts both touch rates, not only the down side. I put this-quarter down at 23, about 0.8x touch, which already carries a fat governance tail."
+  },
+  {
+   "ref": "tv_relative / relative.beta_vs_sox_59w",
+   "point": "Today is mostly a sector move. NVDA is -5.54% vs SOX -4.29%, MU about -9% and AMD about -6%, with SPX at -0.85%. That leaves 1.25 points raw, or about 2.6 beta-adjusted, NVDA-specific. The governance discount had already been taken: 1M NVDA -31.79% vs SOX -10.71%, and last week NVDA -7.76% vs SOX +1.91%. Part of Monday's gap is the sector repricing, not new information about the 10-Q. Caveat: peer figures come from a web report, not quotes (tv_relative partial)."
+  },
+  {
+   "ref": "sec_filings.nt_10q",
+   "point": "The document the consensus fears is already public and partly benign. The NT 10-Q states that the material weaknesses 'did not result in a misstatement' of prior financial statements. No SEC/DOJ matter, subpoena or Wells notice is named. PwC remains auditor. The company says it intends to file within the extension. TB5 already met its fire criteria on 12-04 (material weakness and non-reliance), so a filed 10-Q adds no new TB5 limb, while a miss does. The asymmetry matters for price, not for buying: buying is paused either way."
+  },
+  {
+   "ref": "tv_fundamentals / hyperscaler_capex",
+   "point": "Fundamental floor (one group, counted once). Q3 revenue was $115.84B (+103% YoY), with a Q4 guide of $130B against $124.8B consensus. Fundamentals derives about 6.7-8.8x forward and 16.4x TTM at 131.12. 0/4 hyperscalers show falling capex. This does not set the 2w path. It does mean a clean 10-Q has room to re-rate, as the +31.48% day on 11-23 showed when a governance premise reversed (lessons-log 2026-11-24)."
+  },
+  {
+   "ref": "news_governance (Blanche / CBS)",
+   "point": "High-leverage political signal (lesson 2): a US official told CBS that 'NVIDIA up to this point today is a good corporate citizen.' With Trump's 'nothing criminal' (12-04), that points away from a near-term TB1 charge. Not an official document, so it clears nothing, but no lane except narrative weighs it."
+  },
+  {
+   "ref": "tv_purple_list (hy_oas, nfci, s5th)",
+   "point": "No systemic stress: HY OAS 3.48, NFCI -0.41, S5TH 60.27% above the 200d, VIX 23.66 (well below 35.9 on 11-22). A down outcome on a 2w close needs the stock-specific binary to go wrong. Macro alone does not get there, and macro itself attributes about +6 of its down to the 10-Q, not to macro."
+  }
+ ],
+ "hunt": [
+  {
+   "ref": "news_governance / sec_filings (10-Q binary)",
+   "point": "DOUBLE COUNTING, governance group (again). The 12-09 10-Q / TB5 tail raises 2w down in all six lanes. Macro says outright that about +6 of its +13 is the 10-Q. Fundamentals (+15 down) and sentiment (+14) name it as their main reason. Technical's +13 includes 'the 10-Q extended deadline'. Narrative is the only lane that models it properly: a branch mix (68% filed -> 45/33/22, 32% missed -> 12/25/63) that gives 34/31/35. Under the shared rules this group should move the chair once, by the narrative lane's amount. Averaging six lanes that each add it moves the chair roughly six times."
+  },
+  {
+   "ref": "base_rates.next_2_weeks (relative_strength) / agents/_shared_rules.md 'Signals must be tested'",
+   "point": "UNTESTED SIGNAL MOVING NUMBERS. Relative strength raises 2w down by +16 (the largest shift in the committee) because 'the relative trend is still making lows', and states in its own text that persistence of relative momentum 'has no tested edge'. Rules: only an EDGE verdict may move probabilities; untested signals follow the same rule. It is also price momentum (NVDA/SOX lower lows), which overlaps the technical lane's lower-low structure, so it is counted twice as well as untested. Its 2w down should fall to about its governance-plus-range share (about +10), and the chair should net the momentum group once."
+  },
+  {
+   "ref": "structure.atr_daily_pct / snapshot.gap_note / lessons-log 2026-11-24",
+   "point": "INFLATED VOL INPUT. Every lane cuts range by 10-15 because ATR14 is 8.8% of price. The 14-session window still includes the 11-23 reinstatement day, with a true range of at least 39.52 (prior close at or below the 125.53 gap bottom, close 165.05; derived). Without it, ATR would be roughly 1-3 points lower (Wilder smoothing, approximate), about 7-8% of price. That is still above the 5% band, so the range cut is right in direction, but about -8 fits better than -13 to -15. The extra range taken out went almost entirely to down, not up."
+  },
+  {
+   "ref": "news_governance (narrative 68% filed estimate)",
+   "point": "UNANCHORED KEY INPUT. The 2w consensus rests on one point estimate: the probability that the 10-Q is filed by 12-09 (narrative 68%, others implicit). No base rate for 12b-25 filers meeting the extended deadline is in the slice. The branch payoffs (45/33/22 vs 12/25/63) are also judgments. The chair should treat the 2w down as sensitive: each 10 points of miss probability moves the 2w down by about 4."
+  },
+  {
+   "ref": "options_positioning (deferred) / sec_filings (partial) / tv_relative (partial) / sentiment_cnn_fg (stale)",
+   "point": "UNREAD PAGES THE CONSENSUS DEPENDS ON. (1) Options are deferred. The implied move into 12-09, put skew on today's flush and dealer gamma near 125/130 are exactly what would tell capitulation from a dead-cat bounce, and the lanes used trailing ATR instead. (2) sec_filings is search-only (EDGAR not fetched), so a 10-Q or 8-K filed today could be missed. (3) The 'about 75-80% sector' attribution rests on a web report from about 10:47 ET, not quotes. (4) CNN F&G is dated 12-02. These are unknowns, not neutral. They lower everyone's confidence, mine included, and they do not justify a skew in either direction."
+  },
+  {
+   "ref": "committee/runs/2026-12-04-review (members' prior calls)",
+   "point": "ANCHORING TO THE LAST RUN. On 12-04 the members' 2w down averaged about 40 against a line at 131.87. Now the reference is 5.5% lower and the down line sits on the floor (124.56), yet 2w down has fallen only about 3-4 points (to 36.8). A fresh read at a new reference price should ask why the probability of a further 5% close-below is almost unchanged after the 5.5% has already happened. Two members (technical, sentiment) did argue that the line now sits on the floor; the others mostly carried their skew."
+  },
+  {
+   "ref": "snapshot.owner_plan_note / ladder_audit.orders D0",
+   "point": "ANCHORING TO THE LADDER. Today's low traded through D0 (125-129) and the owner's $127 reserve level. That pulls attention toward a 'buy zone hit, act now' frame. Sentiment and technical name this correctly, and buying is paused (TB3 FIRED; TB5 per the 12-04 chair). The red team agrees: nothing here argues for a fill. The confluence argument above is about the probability of a close below the floor, not about buying."
+  },
+  {
+   "ref": "tv_fundamentals.analyst_changes_2026_12_07",
+   "point": "ANALYST TARGETS. Handled correctly this run: fundamentals and narrative both count Citi's $190 as one analyst-group item that repeats the governance reasoning. No lane uses '+44.9% to target' as evidence for up. No issue."
+  },
+  {
+   "ref": "base_rates.conditional_* / weekly_rsi",
+   "point": "SMALL SAMPLES. Handled correctly: every lane declines to move on RSI<=36 (n=15/13) or the 2w-drop<=-15% conditional (n=6/4, 13w 100% up from 4 overlapping windows), and none calls the forming-bar RSI 31.74 oversold. Keep it that way at the 12-11 close: if the 2w drop reaches -15% (12-11 close at or below about 127.92), the n=4 '100% up' figure will be tempting, and it is still not evidence."
+  },
+  {
+   "ref": "base_rates.next_quarter_13w / tv_fundamentals.next_earnings",
+   "point": "EARNINGS. The late-Feb Q4 FY27 print (date unconfirmed) sits only inside next_quarter, and every lane treats it as a binary that keeps both tails above 30. Correct. The new risk of false predictability is the 10-Q: narrative's branch model is the right form, but its payoffs are guesses (see above). The 2w and this-quarter buckets resolve before the print."
+  }
+ ],
+ "cycle_check": {
+  "proposal": "Depression (keep; since 2026-12-04), alternative 'Capitulation (retest)' rejected",
+  "rule_3_probabilities": "NO CONTRADICTION. Rule 3 binds only Hope or later. Depression is pre-Hope and sits next to sentiment's 2w down 37 > up 33 and this-quarter down 28, the consensus 2w down 36.8 > up 31.8 and this-quarter down 30.0, and my own 2w down 33 < up 35. My numbers lean slightly up on 2w, but rule 3 only forbids a bottom-is-in label next to bearish numbers, not the reverse. A no-bottom label next to a near-balanced 2w is consistent.",
+  "structure_lines": "NO CONTRADICTION in the label itself. B not fired: today's intraday low 126.54 is above the 124.50 drawdown low, there is no completed weekly close below it, and the low is not established (4+ weeks from the week of 2026-11-16, so from the 12-18 weekly close). C not fired: -25.1% to the 100W SMA (175.0), 0 of 2 closes. An intraday run cannot move the label under rule 2.",
+  "contradiction_named": "SENTIMENT'S 'RELIEF RALLY' LINE WAS LOWERED. The 12-04 chair set 'Relief rally only on a reversal week closing above 146.10 after holding 124.50'. Sentiment now proposes the one-step move on a weekly close above 136.51, calling 146.10 only 'the fuller version'. A 12-11 weekly close at 136.51-138.80 would be a DOWN week (below the 138.81 prior weekly close), still under the weekly EMA200 137.21 and below the open 141.18-146.10 gap. Labelling a lower weekly close a 'relief rally' conflicts with the structure lines. Moving the line down because price fell is redrawing the line to fit the path. Recommendation: keep 146.10 as recorded by the chair. At most, accept a weekly close above 138.81 (an up week) with 124.50 held as a 'reversal week forming' note, not a label change.",
+  "naming": "Sentiment and technical both say a 12-11 weekly close below 124.50 is still 'bottoming' (low not yet established), and trigger B can fire only from the 12-18 close. Agreed. The chair should state that a 12-11 close below 124.50 leaves the label 'Depression', not 'Depression: new low', so the label does not move on a technicality."
+ },
+ "hindsight_audit": [
+  {
+   "ref": "committee/runs/2026-12-04-review/red_team.json",
+   "point": "SELF-SCORE (not final scoring; resolves 2026-12-18). On 12-04 I gave 2w 32/30/38 at 138.81 (down < 131.87). My check 2 said that a close below 136.51 first, followed by a close below 131.87 by 12-11, would favour the consensus reading ('the filing was not priced'). Intraday at 131.12, both are on track, so on present evidence the consensus read the NT 10-Q better than I did. This is the second run in a row in which the red team leaned against the governance tail and price went with the consensus (see 11-24). That is why my shift this run is only 3-4 points on 2w, and I argue from close/touch coherence and the double count, not from 'it is priced'."
+  },
+  {
+   "ref": "playbooks/lessons-log.md",
+   "point": "Lessons-log candidate (for the chair and owner, not adopted): while a dated company document is pending inside the 2w window, the red team's double-counting critique should argue for netting the shared item once, not for a smaller tail. The size of the tail belongs to the lane that models it (narrative)."
+  }
+ ],
+ "evidence": [
+  {
+   "ref": "base_rates.next_2_weeks",
+   "point": "Outside view 33/44/23 (n=261). Mine is 35/32/33: up +2, range -12, down +10. Range -12 (not -14): ATR is above the band even without the 11-23 outlier. Down +10: the 10-Q binary, netted once with narrative's structure but at a 75/25 filed/missed split (my judgment: the company states intent, the weaknesses are already disclosed without misstatement, and two sessions have passed with no second-delay signal), plus FOMC/CPI. Up +2: 137.68 sits below Friday's 138.81 close, so filling today's gap to 136.51 is most of the way there. Branch check: 0.75 x 44/34/22 + 0.25 x 12/25/63 = 36/32/32; I add 1 to down for macro (hike consensus with NFP -6K)."
+  },
+  {
+   "ref": "base_rates.this_quarter_approx_7w",
+   "point": "Base 38/43/19 over 7 weeks; about 18 sessions remain, so range goes up to 50. Down 23 (+4): touch of 118.01 by 12-31 is 27.9%, and 23 is about 0.8x that, which carries the 10-Q tail. Up 27 (-11): touch of 144.23 by 12-31 is 40.9%, and the line sits inside the 141.18-146.10 gap with two stacked gaps overhead."
+  },
+  {
+   "ref": "base_rates.next_quarter_13w",
+   "point": "Base 49/31/20; mine 43/26/31 (up -6, range -5, down +11). Touch rates by 3-31: 144.23 77.3%, 118.01 50.8%. The window holds the late-Feb print (binary), the FY27 10-K with its ICFR opinion (adverse is likely unless the weakness is remediated by year-end, per fundamentals), the TB3 licence deadline around 2027-02-17 and probably the board-investigation outcome. Each can clear or deepen the overhang. I keep up as the largest bucket, as five of six members do."
+  },
+  {
+   "ref": "structure / pages.tv_chart_owner",
+   "point": "Today's bar is OPEN. The gap was -6.6% and the low -8.8%, at 126.54, with +3.6% off the low by 16:57 UTC and volume 0.9x the 60d average so far. Price is 77% up the day's range. None of this is a signal until 21:00 UTC (lessons-log 2026-11-11). Weekly WaveTrend is RED and the teal arrow is on the forming bar. No tested edge, no probability moved."
+  },
+  {
+   "ref": "coverage",
+   "point": "8/14 ok, 6 stale/partial, options deferred, intraday price on an open bar. My confidence (30) is capped by the same gaps as the members'. The red-team point is about coherence and netting, not new information."
+  }
+ ],
+ "ladder_critique": [
+  "Information only. The committee audits and never changes the ladder. Buying is paused under TB3 (FIRED provisional) and TB5 (FIRED by the 2026-12-04 chair, owner not yet confirmed). Today's touch of D0 (125-129) is a touch, not a fill. Record a fill only if the owner reports one.",
+  "TRIGGER D DISCREPANCY. ladder_triggers.fired is empty and D_shock_or_thesis_break.tb_changes is empty because config/thesis_breaks.json still shows TB5 as WATCH. If the chair's 12-04 TB5 ruling stands, that is a thesis-break status change within 7 days, and trigger D has fired: a ladder review opens. Under the 24 Nov rule, the review does not move levels because the path failed. The chair should state which TB5 status the memo uses and say so on the 'Ladder:' line.",
+  "STALE ANCHOR. D0's sma200w anchor in config is 124.86 (11-24). The live 200W SMA is 125.93 (12-07, forming bar), and the 11-30 engine row reads 125.93 with drift -0.84% vs mid. That is within 2%, so trigger A has not fired, but the stored anchor should be shown as stale in the audit.",
+  "DOUBLE FUNDING. The owner's approved 80/20 plan (not in config/ladder.json) has reserve limits at $127 and $100. They coincide with D0 (125-129) and D2 (97-101) of the Nov 22 ladder, which is still in config. If both stay live, the same levels are funded twice. The owner should say which plan is of record; the chair should not reconcile them itself."
+ ],
+ "key_levels": [
+  {
+   "level": 146.1,
+   "why": "Top of the 141.18-146.10 gap. The 12-04 chair's 'Relief rally' line (weekly close above it after holding 124.50); keep it there.",
+   "ref": "structure.gap_zones_open"
+  },
+  {
+   "level": 138.81,
+   "why": "Prior weekly close. A 12-11 weekly close above it is the minimum for any 'reversal week' language; below it the week is down.",
+   "ref": "snapshot.nvda_prev_week_close"
+  },
+  {
+   "level": 136.51,
+   "why": "Friday low, top of today's 132.46-136.51 gap. A daily close above it by 12-09 (19.7% reach) makes today's gap-down a trap and favours the red-team 2w numbers.",
+   "ref": "structure.gap_zones_open"
+  },
+  {
+   "level": 127.09,
+   "why": "Fib 0.5, pierced intraday only. A 21:00 UTC close below it is close #1 of a break (trap clock).",
+   "ref": "fib_check.computed.level_0.5"
+  },
+  {
+   "level": 124.5,
+   "why": "Drawdown low, the floor of the confluence (125.93 200W SMA, 125.53 gap bottom, 124.98 log 0.786). The 2w down line (124.56) sits on it. A daily close below it not reclaimed in 1-3 closes favours the consensus. 39.8% touch by 12-18.",
+   "ref": "ladder_triggers.details.B_structure_break.drawdown_low"
+  },
+  {
+   "level": 118.01,
+   "why": "This-quarter down line. Touch reach is 27.9% by 12-31, the ceiling for any coherent close-below probability.",
+   "ref": "reachability.windows.6w / engine reach"
+  }
+ ],
+ "checks": [
+  {
+   "n": 1,
+   "check": "The 10-Q outcome. If it is filed within the extension with no restatement, no Item 4.02 non-reliance on the financial statements and no SEC/DOJ/Wells matter named, the red-team numbers are favoured: 2w down should fall toward 25-28, below both mine and the consensus. If it is missed (TB5's second limb), restates, or names a formal SEC investigation, the consensus is favoured, and I would move 2w to about 25/27/48 and this-quarter down to about 33.",
+   "level_or_date": "10-Q extended deadline Wed 2026-12-09"
+  },
+  {
+   "n": 2,
+   "check": "Which side of today's range closes first. A daily close above 136.51 (gap filled; 19.7% reach by 12-09) before any daily close below 124.50 means the floor converted the touch into a rejection, which is the red-team reading. A daily close below 124.50 first that is not reclaimed within 1-3 closes (39.8% touch by 12-18) means the consensus close/touch ratio was right. Run the trap clock before calling either.",
+   "level_or_date": "136.51 vs 124.50, daily closes 2026-12-07 to 2026-12-18"
+  },
+  {
+   "n": 3,
+   "check": "Relative strength's untested persistence call. NVDA/SOX at the 2026-12-11 weekly close. Above 14.8262 (the 12-04 close) means today's new ratio low was a sector-driven trap, and RS's +16 down was overreach. A lower weekly ratio while SOX holds means the stock-specific bleed is still running, which supports the consensus quarter down.",
+   "level_or_date": "NVDA/SOX 14.8262, weekly close 2026-12-11"
+  }
+ ],
+ "what_would_change_my_mind": [
+  "Expected (not triggers): today's 21:00 UTC close, the 10-Q extended deadline and FOMC on 12-09, CPI and Huang's House Intelligence session on 12-10, and the 12-11/12-18 weekly closes. Only their outcomes move my numbers.",
+  "10-Q not filed by 2026-12-09, or filed with a restatement or a named SEC/DOJ matter: 2w to about 25/27/48, this-quarter down to about 33. I would then concede the consensus skew.",
+  "A daily close below 124.50 by 2026-12-18 (39.8% touch) not reclaimed within 1-3 closes: this-quarter down to about 30 and next-quarter down to about 36.",
+  "Today's 21:00 UTC close below 127.09 (fib 0.5): 2w down +4, because the floor failed on the first close test.",
+  "A daily close above 136.51 by 2026-12-09 (19.7% reach): 2w to about 40/32/28."
+ ],
+ "notes_for_chair": [
+  "Net the governance group once. Take narrative's branch mix as the single 10-Q adjustment and do not average it in six times. If you use the average of six, you double-count by construction.",
+  "Discount relative strength's +16 on 2w down: by its own text it rests on an untested signal, and it overlaps the technical lane's momentum group.",
+  "Coherence: check each lane's close-below against touch-by-date (124.56 by 12-21: 41.6%; 118.01 by 12-31: 27.9%). Three lanes put this-quarter down above the touch rate.",
+  "Cycle placement: Depression is acceptable with no rule-3 contradiction. Keep the Relief-rally line at a weekly close above 146.10 after holding 124.50 (your 12-04 record), not sentiment's 136.51, which could label a down week a relief rally.",
+  "TB5 and trigger D: config shows TB5 WATCH and your 12-04 ruling says FIRED (owner not yet confirmed). Say which applies. If FIRED, ladder trigger D has fired (thesis-break change within 7 days) even though ladder_triggers.fired is empty. Buying is paused either way (TB3).",
+  "The owner's 80/20 $127 reserve level traded intraday. No order is suggested. Ask the owner whether he holds any live order with his broker and which plan (80/20 or the Nov 22 ladder) is of record, because $127/$100 duplicate D0/D2.",
+  "Pre-mortem (red team): if this is badly wrong by 12-21, the likeliest reason is that the 10-Q was missed or came with a named SEC matter, and the floor broke on the first close test. That would make my close/touch argument a fair-weather one, and the third run in a row in which leaning against the governance tail was wrong."
+ ]
+}
