@@ -1,0 +1,511 @@
+{
+ "part1_events": [
+  {
+   "event": "NVDA-2002 (TB5-type: SEC/US Attorney accounting probe, restatement, non-reliance)",
+   "facts": "2002-02-14 internal investigation announced; 2002-04-29 restatement + non-reliance (NT 10-K); 2003-09-11 SEC cease-and-desist ends the investigation",
+   "docs_note": "2002-04-29 and 2002-05-22 from filings; later quarterly report dates approximate (mid-Feb/May/Aug/Nov)",
+   "start": "2002-02-14",
+   "results": {
+    "A buy-through": {
+     "+52w": {
+      "value": 3068,
+      "invested": 8000,
+      "n": 6,
+      "avg_cost": 0.28
+     },
+     "+104w": {
+      "value": 5760,
+      "invested": 8000,
+      "n": 6,
+      "avg_cost": 0.28
+     },
+     "worst_loss_pct_of_core": -75.7,
+     "buy_dates": [
+      "2002-02-19",
+      "2002-03-18",
+      "2002-04-15",
+      "2002-05-13",
+      "2002-06-10",
+      "2002-07-08"
+     ]
+    },
+    "C proposed (next document date)": {
+     "+52w": {
+      "value": 5068,
+      "invested": 8000,
+      "n": 6,
+      "avg_cost": 0.17
+     },
+     "+104w": {
+      "value": 9513,
+      "invested": 8000,
+      "n": 6,
+      "avg_cost": 0.17
+     },
+     "worst_loss_pct_of_core": -59.9,
+     "buy_dates": [
+      "2002-04-29",
+      "2002-04-29",
+      "2002-04-29",
+      "2002-05-28",
+      "2002-08-19",
+      "2002-08-19"
+     ]
+    },
+    "C2 proposed + severe-limb full pause": {
+     "+52w": {
+      "value": 6173,
+      "invested": 8000,
+      "n": 6,
+      "avg_cost": 0.14
+     },
+     "+104w": {
+      "value": 11588,
+      "invested": 8000,
+      "n": 6,
+      "avg_cost": 0.14
+     },
+     "worst_loss_pct_of_core": -51.2,
+     "buy_dates": [
+      "2002-05-28",
+      "2002-06-24",
+      "2002-07-22",
+      "2002-05-28",
+      "2002-08-19",
+      "2002-08-19"
+     ]
+    },
+    "B current: loose: restated 10-K/10-Q back on schedule (2002-05-22 Q1 results)": {
+     "+52w": {
+      "value": 7854,
+      "invested": 8000,
+      "n": 6,
+      "avg_cost": 0.11
+     },
+     "+104w": {
+      "value": 14744,
+      "invested": 8000,
+      "n": 6,
+      "avg_cost": 0.11
+     },
+     "worst_loss_pct_of_core": -35.6,
+     "buy_dates": [
+      "2002-05-28",
+      "2002-06-24",
+      "2002-07-22",
+      "2002-08-19",
+      "2002-09-16",
+      "2002-10-14"
+     ]
+    },
+    "B current: strict: SEC matter concluded 2003-09-11": {
+     "+52w": {
+      "value": 8000,
+      "invested": 0,
+      "n": 0,
+      "avg_cost": null
+     },
+     "+104w": {
+      "value": 9372,
+      "invested": 8000,
+      "n": 6,
+      "avg_cost": 0.17
+     },
+     "worst_loss_pct_of_core": -2.7,
+     "buy_dates": [
+      "2003-09-15",
+      "2003-10-13",
+      "2003-11-10",
+      "2003-12-08",
+      "2004-01-05",
+      "2004-02-02"
+     ]
+    }
+   }
+  },
+  {
+   "event": "SMCI-2024 (TB5-type: missed 10-K deadline, auditor resigned, material weaknesses)",
+   "facts": "2024-08-28 10-K deadline missed; 2024-10-30 EY resigns; 2025-02-25 10-K filed with BDO adverse ICFR opinion; material weaknesses still unremediated as of 2026-03-31",
+   "docs_note": "quarterly report dates approximate except 2025-02-25",
+   "start": "2024-08-28",
+   "results": {
+    "A buy-through": {
+     "+52w": {
+      "value": 9724,
+      "invested": 8000,
+      "n": 6,
+      "avg_cost": 33.24
+     },
+     "+104w": {
+      "value": 9527,
+      "invested": 8000,
+      "n": 6,
+      "avg_cost": 33.24
+     },
+     "worst_loss_pct_of_core": -38.2,
+     "buy_dates": [
+      "2024-09-03",
+      "2024-09-30",
+      "2024-10-28",
+      "2024-11-25",
+      "2024-12-23",
+      "2025-01-21"
+     ]
+    },
+    "C proposed (next document date)": {
+     "+52w": {
+      "value": 11583,
+      "invested": 8000,
+      "n": 6,
+      "avg_cost": 27.91
+     },
+     "+104w": {
+      "value": 11347,
+      "invested": 8000,
+      "n": 6,
+      "avg_cost": 27.91
+     },
+     "worst_loss_pct_of_core": -26.4,
+     "buy_dates": [
+      "2024-11-11",
+      "2024-11-11",
+      "2024-11-11",
+      "2025-02-18",
+      "2025-02-18",
+      "2025-02-18"
+     ]
+    },
+    "C2 proposed + severe-limb full pause": {
+     "+52w": {
+      "value": 8282,
+      "invested": 8000,
+      "n": 6,
+      "avg_cost": 39.03
+     },
+     "+104w": {
+      "value": 8114,
+      "invested": 8000,
+      "n": 6,
+      "avg_cost": 39.03
+     },
+     "worst_loss_pct_of_core": -47.4,
+     "buy_dates": [
+      "2025-03-03",
+      "2025-03-31",
+      "2025-04-28",
+      "2025-05-27",
+      "2025-06-23",
+      "2025-07-21"
+     ]
+    },
+    "B current: loose: delinquent 10-K filed 2025-02-25": {
+     "+52w": {
+      "value": 8282,
+      "invested": 8000,
+      "n": 6,
+      "avg_cost": 39.03
+     },
+     "+104w": {
+      "value": 8114,
+      "invested": 8000,
+      "n": 6,
+      "avg_cost": 39.03
+     },
+     "worst_loss_pct_of_core": -47.4,
+     "buy_dates": [
+      "2025-03-03",
+      "2025-03-31",
+      "2025-04-28",
+      "2025-05-27",
+      "2025-06-23",
+      "2025-07-21"
+     ]
+    },
+    "B current: strict (your TB5 clear test): weaknesses remediated - never in the data (to 2026-12)": {
+     "+52w": {
+      "value": 8000,
+      "invested": 0,
+      "n": 0,
+      "avg_cost": null
+     },
+     "+104w": {
+      "value": 8000,
+      "invested": 0,
+      "n": 0,
+      "avg_cost": null
+     },
+     "worst_loss_pct_of_core": 0.0,
+     "buy_dates": []
+    }
+   }
+  },
+  {
+   "event": "NVDA-2025 (TB3-type: H20 licence requirement, $5.5B charge)",
+   "facts": "2025-04-15 8-K: H20 needs a licence, ~$5.5B charge (quantified the same day); 2025-08-08 BIS starts issuing H20 licences",
+   "docs_note": "NVDA earnings dates (approximate to the day)",
+   "start": "2025-04-15",
+   "results": {
+    "A buy-through": {
+     "+52w": {
+      "value": 11258,
+      "invested": 8000,
+      "n": 6,
+      "avg_cost": 147.99
+     },
+     "+104w*": {
+      "value": 7504,
+      "invested": 8000,
+      "n": 6,
+      "avg_cost": 147.99
+     },
+     "worst_loss_pct_of_core": -15.2,
+     "buy_dates": [
+      "2025-04-21",
+      "2025-05-19",
+      "2025-06-16",
+      "2025-07-14",
+      "2025-08-11",
+      "2025-09-08"
+     ]
+    },
+    "C proposed (next document date)": {
+     "+52w": {
+      "value": 10476,
+      "invested": 8000,
+      "n": 6,
+      "avg_cost": 159.05
+     },
+     "+104w*": {
+      "value": 6982,
+      "invested": 8000,
+      "n": 6,
+      "avg_cost": 159.05
+     },
+     "worst_loss_pct_of_core": -21.1,
+     "buy_dates": [
+      "2025-06-02",
+      "2025-06-02",
+      "2025-09-02",
+      "2025-09-02",
+      "2025-09-02",
+      "2025-11-24"
+     ]
+    },
+    "B current: quantification clear (same day)": {
+     "+52w": {
+      "value": 11258,
+      "invested": 8000,
+      "n": 6,
+      "avg_cost": 147.99
+     },
+     "+104w*": {
+      "value": 7504,
+      "invested": 8000,
+      "n": 6,
+      "avg_cost": 147.99
+     },
+     "worst_loss_pct_of_core": -15.2,
+     "buy_dates": [
+      "2025-04-21",
+      "2025-05-19",
+      "2025-06-16",
+      "2025-07-14",
+      "2025-08-11",
+      "2025-09-08"
+     ]
+    },
+    "B current: licence clear 2025-08-08": {
+     "+52w": {
+      "value": 9085,
+      "invested": 8000,
+      "n": 6,
+      "avg_cost": 183.39
+     },
+     "+104w*": {
+      "value": 6055,
+      "invested": 8000,
+      "n": 6,
+      "avg_cost": 183.39
+     },
+     "worst_loss_pct_of_core": -31.5,
+     "buy_dates": [
+      "2025-08-11",
+      "2025-09-08",
+      "2025-10-06",
+      "2025-11-03",
+      "2025-12-01",
+      "2025-12-29"
+     ]
+    }
+   }
+  },
+  {
+   "event": "NVDA-2022 (TB3-type: A100/H100 China licence requirement)",
+   "facts": "2022-08-31 8-K: licence needed for A100/H100 to China, ~$400M at risk (quantified the same day); no broad licence grant followed (company redesigned products)",
+   "docs_note": "NVDA earnings dates (approximate to the day)",
+   "start": "2022-08-31",
+   "results": {
+    "A buy-through": {
+     "+52w": {
+      "value": 24290,
+      "invested": 8000,
+      "n": 6,
+      "avg_cost": 15.01
+     },
+     "+104w": {
+      "value": 54808,
+      "invested": 8000,
+      "n": 6,
+      "avg_cost": 15.01
+     },
+     "worst_loss_pct_of_core": -4.8,
+     "buy_dates": [
+      "2022-09-06",
+      "2022-10-03",
+      "2022-10-31",
+      "2022-11-28",
+      "2022-12-27",
+      "2023-01-23"
+     ]
+    },
+    "C proposed (next document date)": {
+     "+52w": {
+      "value": 18834,
+      "invested": 8000,
+      "n": 6,
+      "avg_cost": 19.36
+     },
+     "+104w": {
+      "value": 42498,
+      "invested": 8000,
+      "n": 6,
+      "avg_cost": 19.36
+     },
+     "worst_loss_pct_of_core": -5.1,
+     "buy_dates": [
+      "2022-11-21",
+      "2022-11-21",
+      "2022-11-21",
+      "2023-02-27",
+      "2023-02-27",
+      "2023-02-27"
+     ]
+    },
+    "B current: quantification clear (same day)": {
+     "+52w": {
+      "value": 24290,
+      "invested": 8000,
+      "n": 6,
+      "avg_cost": 15.01
+     },
+     "+104w": {
+      "value": 54808,
+      "invested": 8000,
+      "n": 6,
+      "avg_cost": 15.01
+     },
+     "worst_loss_pct_of_core": -4.8,
+     "buy_dates": [
+      "2022-09-06",
+      "2022-10-03",
+      "2022-10-31",
+      "2022-11-28",
+      "2022-12-27",
+      "2023-01-23"
+     ]
+    },
+    "B current: no licence clear: assume 12 months": {
+     "+52w": {
+      "value": 8000,
+      "invested": 1333,
+      "n": 1,
+      "avg_cost": 45.57
+     },
+     "+104w": {
+      "value": 16998,
+      "invested": 8000,
+      "n": 6,
+      "avg_cost": 48.4
+     },
+     "worst_loss_pct_of_core": -3.8,
+     "buy_dates": [
+      "2023-09-05",
+      "2023-10-02",
+      "2023-10-30",
+      "2023-11-27",
+      "2023-12-26",
+      "2024-01-22"
+     ]
+    }
+   }
+  }
+ ],
+ "part2_all_history": {
+  "all_starts": {
+   "n_starts": 1351,
+   "A_median_value": 12616,
+   "C_q": {
+    "median_value": 12242,
+    "median_diff_vs_A": -377,
+    "pct_starts_beating_A": 33.3,
+    "worst_diff": -18377,
+    "best_diff": 11095
+   },
+   "B26": {
+    "median_value": 11937,
+    "median_diff_vs_A": -1797,
+    "pct_starts_beating_A": 27.4,
+    "worst_diff": -45000,
+    "best_diff": 13059
+   },
+   "B52": {
+    "median_value": 10857,
+    "median_diff_vs_A": -3299,
+    "pct_starts_beating_A": 26.0,
+    "worst_diff": -62799,
+    "best_diff": 12221
+   },
+   "B78": {
+    "median_value": 8938,
+    "median_diff_vs_A": -3842,
+    "pct_starts_beating_A": 24.4,
+    "worst_diff": -60001,
+    "best_diff": 11203
+   }
+  },
+  "starts_in_30pct_drawdown": {
+   "n_starts": 744,
+   "A_median_value": 12689,
+   "C_q": {
+    "median_value": 12320,
+    "median_diff_vs_A": -346,
+    "pct_starts_beating_A": 35.1,
+    "worst_diff": -12809,
+    "best_diff": 10063
+   },
+   "B26": {
+    "median_value": 11908,
+    "median_diff_vs_A": -1863,
+    "pct_starts_beating_A": 25.4,
+    "worst_diff": -36477,
+    "best_diff": 11736
+   },
+   "B52": {
+    "median_value": 10845,
+    "median_diff_vs_A": -3137,
+    "pct_starts_beating_A": 21.1,
+    "worst_diff": -47797,
+    "best_diff": 11135
+   },
+   "B78": {
+    "median_value": 8948,
+    "median_diff_vs_A": -3724,
+    "pct_starts_beating_A": 15.6,
+    "worst_diff": -59249,
+    "best_diff": 6413
+   }
+  },
+  "sample": "NVDA weekly closes 1999-01-18 to 2026-11-30, outcome measured 104 weeks after the start",
+  "note": "C_q = each tranche waits for the next date on a 13-week grid (a quarterly report); B26/B52/B78 = whole core paused 6/12/18 months"
+ }
+}
