@@ -1,46 +1,53 @@
 {
-  "_status": "APPROVED by owner 2026-11-12; TB5 added and owner rulings recorded 2026-11-24 (owner: 'approved as recommended'). Any FIRED break pauses all buying until reviewed with the owner.",
-  "breaks": [
-    {
-      "id": "TB1",
-      "rule": "Export-control violations by Nvidia confirmed (government finding, charge, settlement or company admission)",
-      "status": "NOT FIRED",
-      "as_of": "2026-11-24",
-      "changed_on": null
-    },
-    {
-      "id": "TB2",
-      "rule": "CEO departs under legal or regulatory pressure",
-      "status": "CLEARED 2026-11-24 (owner confirmed): premise reversed - board reinstated Huang as President, CEO and director effective immediately (8-K, event date 2026-11-22, Item 5.02, read 2026-11-24). RE-ARMED.",
-      "refire_test": "Fires again if the independent board investigation concludes with findings of legal or regulatory wrongdoing or of misleading the board and Huang steps down or is removed, or an official action names him personally and he departs.",
-      "history": "FIRED by chair ruling 2026-11-12 (never owner-confirmed); whether that firing was right is recorded as undecidable.",
-      "changed_on": "2026-11-24"
-    },
-    {
-      "id": "TB3",
-      "rule": "New export restrictions enacted that materially cut Nvidia's addressable market",
-      "status": "FIRED (provisional on materiality) - kept by owner 2026-11-24",
-      "clear_test": "Owner rules it immaterial only on documents: BIS licence grants for the large Singapore/Malaysia operators, or a company quantification of at-risk revenue (e.g. in the Q3 10-Q). Never on price or political goodwill. Re-decide when the 10-Q is read; licence deadline about 2027-02-17.",
-      "changed_on": "2026-11-22"
-    },
-    {
-      "id": "TB4",
-      "rule": "Hyperscaler AI capex cuts (two or more of the top four guide capex down)",
-      "status": "NOT FIRED, NOT ON WATCH",
-      "as_of": "2026-11-24",
-      "changed_on": null
-    },
-    {
-      "id": "TB5",
-      "rule": "Financial-reporting integrity failure: a restatement or non-reliance statement; a material weakness in internal control; an auditor resignation or qualified opinion; a missed 10-Q/10-K deadline (including a missed 12b-25 extended deadline); or a disclosed Wells notice or SEC enforcement action against Nvidia",
-      "adopted": "owner 2026-11-24 (before the Q3 10-Q deadline, about 2026-12-04)",
-      "status": "WATCH (SEC inquiry reported, unconfirmed by the company; Q3 10-Q not yet filed)",
-      "clarifications": [
-        "A permitted 12b-25 extension does NOT fire TB5; missing the extended deadline does.",
-        "A company-confirmed formal SEC investigation or subpoena (without Wells notice/enforcement action) triggers an escalation review with the owner, not an automatic fire.",
-        "A press report alone is WATCH."
-      ],
-      "changed_on": "2026-11-24"
-    }
-  ]
+ "_status": "APPROVED by owner 2026-11-12; TB5 added and owner rulings recorded 2026-11-24 (owner: 'approved as recommended'). Any FIRED break pauses all buying until reviewed with the owner.",
+ "breaks": [
+  {
+   "id": "TB1",
+   "rule": "Export-control violations by Nvidia confirmed (government finding, charge, settlement or company admission)",
+   "status": "NOT FIRED",
+   "as_of": "2026-11-24",
+   "changed_on": null
+  },
+  {
+   "id": "TB2",
+   "rule": "CEO departs under legal or regulatory pressure",
+   "status": "CLEARED 2026-11-24 (owner confirmed): premise reversed - board reinstated Huang as President, CEO and director effective immediately (8-K, event date 2026-11-22, Item 5.02, read 2026-11-24). RE-ARMED.",
+   "refire_test": "Fires again if the independent board investigation concludes with findings of legal or regulatory wrongdoing or of misleading the board and Huang steps down or is removed, or an official action names him personally and he departs.",
+   "history": "FIRED by chair ruling 2026-11-12 (never owner-confirmed); whether that firing was right is recorded as undecidable.",
+   "changed_on": "2026-11-24"
+  },
+  {
+   "id": "TB3",
+   "rule": "New export restrictions enacted that materially cut Nvidia's addressable market",
+   "status": "FIRED (provisional on materiality) - kept by owner 2026-11-24",
+   "clear_test": "Owner rules it immaterial only on documents: BIS licence grants for the large Singapore/Malaysia operators, or a company quantification of at-risk revenue (e.g. in the Q3 10-Q). Never on price or political goodwill. Re-decide when the 10-Q is read; licence deadline about 2027-02-17.",
+   "changed_on": "2026-11-22"
+  },
+  {
+   "id": "TB4",
+   "rule": "Hyperscaler AI capex cuts (two or more of the top four guide capex down)",
+   "status": "NOT FIRED, NOT ON WATCH",
+   "as_of": "2026-11-24",
+   "changed_on": null
+  },
+  {
+   "id": "TB5",
+   "rule": "Financial-reporting integrity failure: a restatement or non-reliance statement; a material weakness in internal control; an auditor resignation or qualified opinion; a missed 10-Q/10-K deadline (including a missed 12b-25 extended deadline); or a disclosed Wells notice or SEC enforcement action against Nvidia",
+   "adopted": "owner 2026-11-24 (before the Q3 10-Q deadline, about 2026-12-04)",
+   "status": "FIRED (owner-confirmed 2026-12-08): material-weakness limb of the NT 10-Q (filed 2026-12-04); chair ruling 2026-12-04, upheld 2026-12-07. Severe limbs (missed extended deadline, restatement/Item 4.02, auditor change, Wells/enforcement) NOT met as of 2026-12-08.",
+   "clarifications": [
+    "A permitted 12b-25 extension does NOT fire TB5; missing the extended deadline does.",
+    "A company-confirmed formal SEC investigation or subpoena (without Wells notice/enforcement action) triggers an escalation review with the owner, not an automatic fire.",
+    "A press report alone is WATCH."
+   ],
+   "changed_on": "2026-12-08",
+   "history": "Prior status: WATCH (SEC inquiry reported, unconfirmed by the company; Q3 10-Q not yet filed)",
+   "class_under_C2": "paperwork while only the material-weakness limb is met; severe if any severe limb is met",
+   "clear_test": "10-Q and 10-K filed on time, material weaknesses disclosed as remediated, an auditor ICFR opinion without an adverse finding, and no restatement, Item 4.02, auditor change or Wells/enforcement in between; never on price."
+  }
+ ],
+ "core_pause_rule_C2": {
+  "approved": "owner 2026-12-08 (stress-tested: research/core_pause_stress.py)",
+  "rule": "Core buys: TB1, TB2 or TB4 fired -> full pause until cleared. TB3, or TB5 on the control-weakness wording only -> each monthly core buy waits for the next company filing date (10-Q, 10-K or results), then executes. A severe TB5 limb (missed extended deadline, restatement or non-reliance on the financial statements, auditor resignation, formal SEC/Wells action) -> full pause until filings are current again; paused buys then resume monthly. Reserve limits and the $171.50 alert stay paused under any fired break."
+ }
 }

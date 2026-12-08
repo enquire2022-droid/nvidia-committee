@@ -277,5 +277,55 @@
   "note": "No sell/hold recommendation here (separate ruling). The ladder does not try to average down to 171; dip weights are set by anchor quality and reach, not by distance from the owner's cost.",
   "budget_rule_owner": "Owner chose NEW MONEY: ladder budget L = $10,000; existing $5,130 not deducted."
  },
- "gate_opening_date_G": null
+ "gate_opening_date_G": null,
+ "owner_plan_80_20": {
+  "approved": "owner 2026-11-29/30; plan of record from 2026-12-08 (owner)",
+  "budget_usd": 10000,
+  "core": {
+   "usd_total": 8000,
+   "tranches": 6,
+   "months": [
+    "2026-12",
+    "2027-01",
+    "2027-02",
+    "2027-03",
+    "2027-04",
+    "2027-05"
+   ],
+   "when": "first weekly close of the month",
+   "pause_rule": "C2 (config/thesis_breaks.json)"
+  },
+  "reserve": [
+   {
+    "id": "R127",
+    "limit": 127,
+    "usd": 500,
+    "anchor": "fib 0.5 = 127.09 (wick 10.81->243.37)"
+   },
+   {
+    "id": "R100",
+    "limit": 100,
+    "usd": 667,
+    "anchor": "fib 0.382 = 99.65 / swing 97.40"
+   },
+   {
+    "id": "R87",
+    "limit": 87,
+    "usd": 833,
+    "anchor": "Apr 2025 swing low 86.62",
+    "changed": "owner 2026-12-08: replaces R61 ($61, -75% from peak, 0% reach by 2027-03-31); stress-tested: $87 = -63%, reached in 4 of 10 NVDA drawdowns since 1999; 17.6% reach by 2027-05-31"
+   }
+  ],
+  "alerts": [
+   {
+    "id": "A171.5",
+    "rule": "weekly close back above 171.50 -> 1/3 of the remaining reserve at the next open"
+   },
+   {
+    "id": "v3",
+    "rule": "v3 bottom confirmed (3 of 7) -> the rest of the reserve"
+   }
+  ],
+  "status": "Nothing placed (owner, 2026-12-07). Code rework so the fact sheet audits this plan (USD sizing + core rows) is scheduled after the 2026-12-12 run; until then config 'orders' still holds the Nov 22 ladder for the engines."
+ }
 }
