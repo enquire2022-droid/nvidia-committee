@@ -279,53 +279,48 @@
  },
  "gate_opening_date_G": null,
  "owner_plan_80_20": {
-  "approved": "owner 2026-11-29/30; plan of record from 2026-12-08 (owner)",
+  "source": "owner's NVDA Ladder sheet (https://claude.ai/artifact/KEUtC8Z6dtTbuRqiZvWh2B), plan of 29 Nov 2026; plan of record from 2026-12-08 (owner)",
   "budget_usd": 10000,
   "core": {
    "usd_total": 8000,
-   "tranches": 6,
-   "months": [
-    "2026-12",
-    "2027-01",
-    "2027-02",
-    "2027-03",
-    "2027-04",
-    "2027-05"
+   "tranches": [
+    1333,
+    1333,
+    1333,
+    1333,
+    1333,
+    1335
    ],
-   "when": "first weekly close of the month",
-   "pause_rule": "C2 (config/thesis_breaks.json)"
+   "start": "month 1 after the gate opens: v3 confirmed (3 of 7, with G1 or G2, held 2 weeks) AND thesis-break rules",
+   "months_2_6": "monthly unless the uptrend stop is hit (2 weekly closes below the 20W average, or a close 8%+ below the 26W peak)",
+   "pause_rule": "C2 (config/thesis_breaks.json, owner 2026-12-08)"
   },
   "reserve": [
    {
-    "id": "R127",
+    "id": "R1",
     "limit": 127,
-    "usd": 500,
-    "anchor": "fib 0.5 = 127.09 (wick 10.81->243.37)"
+    "usd": 857,
+    "anchor": "Fib 50% = 127.09"
    },
    {
-    "id": "R100",
+    "id": "R2",
     "limit": 100,
-    "usd": 667,
-    "anchor": "fib 0.382 = 99.65 / swing 97.40"
-   },
-   {
-    "id": "R87",
-    "limit": 87,
-    "usd": 833,
-    "anchor": "Apr 2025 swing low 86.62",
-    "changed": "owner 2026-12-08: replaces R61 ($61, -75% from peak, 0% reach by 2027-03-31); stress-tested: $87 = -63%, reached in 4 of 10 NVDA drawdowns since 1999; 17.6% reach by 2027-05-31"
+    "usd": 1143,
+    "anchor": "Fib 61.8% = 99.65 (as labelled in the sheet)"
    }
   ],
   "alerts": [
    {
-    "id": "A171.5",
-    "rule": "weekly close back above 171.50 -> 1/3 of the remaining reserve at the next open"
+    "id": "Alert",
+    "rule": "weekly close above 171.50 -> 1/3 of the reserve left, next session"
    },
    {
     "id": "v3",
-    "rule": "v3 bottom confirmed (3 of 7) -> the rest of the reserve"
+    "rule": "v3 confirmed -> starts the core and buys the rest of the reserve; invalid on a weekly close below the confirming low (pause core buys)"
    }
   ],
-  "status": "Nothing placed (owner, 2026-12-07). Code rework so the fact sheet audits this plan (USD sizing + core rows) is scheduled after the 2026-12-12 run; until then config 'orders' still holds the Nov 22 ladder for the engines."
+  "pre_plan": "30 sh @ $171 outside the plan; its cost sets no level",
+  "correction_2026_12_08": "An earlier note (readings snapshot.owner_plan_note of the 2026-12-07 run, and commit 34ade0f) described the 29 Nov PROPOSAL (core Dec-May; reserve $127/$500, $100/$667, $61/$833), not the approved sheet. The sheet has no $61 level, so the owner's 2026-12-08 approval to move $61 -> $87 has nothing to apply to; pending the owner's word, no $87 level is added.",
+  "status": "Nothing placed (owner, 2026-12-07). Engines keep the Nov 22 orders until the post-12-12 code rework."
  }
 }
