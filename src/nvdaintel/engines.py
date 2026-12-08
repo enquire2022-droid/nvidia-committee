@@ -238,6 +238,7 @@ def ladder_triggers(ladder, as_of, sma200w, atr_daily, thesis_breaks=None, log=T
     # D. shock or thesis-break change: a daily move > 4x its prior 60-day stdev in the last 5 sessions, or a TB status change in 7 days
     dd = json.loads((ROOT / "data/nvda_daily.json").read_text())
     dc = pd.Series(dd["c"], index=pd.to_datetime(dd["t"], unit="s").normalize())
+    dc = dc[dc.index <= asof]                              # only sessions up to the run date (no look-ahead)
     r1 = np.log(dc).diff(); sd = r1.rolling(60).std().shift(1)
     shocks = [f"{d.date()} {100 * (math.exp(x) - 1):+.1f}% ({abs(x) / s:.1f} sd)" for d, x, s in zip(r1.index[-5:], r1.values[-5:], sd.values[-5:]) if abs(x) > 4 * s]
     tb_changes = []
