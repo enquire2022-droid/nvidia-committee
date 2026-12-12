@@ -8,6 +8,7 @@ import pandas as pd
 import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import matplotlib.dates as mdates
+from nvdaintel import ladderplan
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 INK, MUTE, GRID = "#1f2328", "#6e7781", "#e6e8eb"
 UP, RNG, DN, BLUE = "#1a7f37", "#9a6700", "#cf222e", "#0969da"
@@ -49,12 +50,17 @@ def main(run_id):
         return st.startswith("FIRED")
     fired = [k for k, v in ch.get("tb_rulings", {}).items() if _fired(v)]
     status = "paused" if fired else "proposed"
-    zones = ch.get("ladder_proposed") or lad["orders"]
+    zones = [o for o in (ch.get("ladder_proposed") or lad["orders"]) if ladderplan.has_level(o)]   # v3/core rows have no price
     zlabel = "proposed, dormant" if ch.get("ladder_proposed") else status
     for o in zones:
-        ax.axhspan(o["zone_low"], o["zone_high"], color=BLUE, alpha=0.06, lw=0)
-        ax.text(t[-1] - dt.timedelta(days=4), (o["zone_low"] + o["zone_high"]) / 2, f"{o['id']} {o['zone_low']:g}–{o['zone_high']:g} w{o['weight']:g} ({zlabel})",
-                fontsize=7.5, color=BLUE, ha="right", va="center")
+        zl, zh = ladderplan.zone(o)
+        if zh - zl > 0:
+            ax.axhspan(zl, zh, color=BLUE, alpha=0.06, lw=0)
+        else:
+            ax.axhline(zl, color=BLUE, lw=0.9, alpha=0.5)
+        zz = f"{zl:g}" if zl == zh else f"{zl:g}–{zh:g}"
+        ax.text(t[-1] - dt.timedelta(days=4), (zl + zh) / 2, f"{o['id']} {zz} {ladderplan.label_size(o, lad)} ({zlabel})",
+                fontsize=7.5, color=BLUE, ha="right", va="center" if zh - zl > 0 else "bottom")
     # key levels from chair.json
     shown = []
     for kl in ch.get("key_levels", [])[:10]:
@@ -135,7 +141,7 @@ def main(run_id):
         ax.annotate("Catalysts: " + "  ·  ".join(f"{pd.Timestamp(c_['date']):%b %d} {short(c_['name'])}" for c_ in ch["catalysts"][:7]),
                     (0.01, 0.015), xycoords="axes fraction", fontsize=7.6, color=BLUE)
 
-    lo = min(min(c), dnq * 0.85, min(o["zone_low"] for o in zones)) - 5
+    lo = min(min(c), dnq * 0.85, min(ladderplan.zone(o)[0] for o in zones)) - 5
     hi = max(max(c), upq * 1.15) + 8
     ax.set_xlim(*xr); ax.set_ylim(lo, hi)
     ax.set_ylabel("NVDA price (USD)", color=INK)

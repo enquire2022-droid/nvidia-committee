@@ -28,7 +28,8 @@ def test_stale_ladder_distance_caught():
     fs = json.loads((R / "outputs/fact_sheet.json").read_text())
     o = fs["ladder_audit"]["orders"][0]
     wrong = o["dist_from_price_pct"] + 1.3
-    bad = memo() + f"\n| {o['id']} | {o['zone'][0]:g}–{o['zone'][1]:g} | {o['weight']} | {wrong:+.1f}% |\n"
+    size = f"${o['usd']:,.0f}" if o.get("usd") is not None else o.get("weight")      # 80/20 rows carry their own USD
+    bad = memo() + f"\n| {o['id']} | {o['zone'][0]:g}–{o['zone'][1]:g} | {size} | {wrong:+.1f}% |\n"
     assert f"L1 ladder {o['id']}" in _verify(bad)
 
 

@@ -1,5 +1,6 @@
 {
- "_status": "APPROVED by owner 2026-11-22 18:19 (Qatar): chair ladder addendum of run 2026-11-22-review (dip D1-D3, confirmation C1-C2). DORMANT: nothing is eligible before gate-opening date G (activation conditions); buying paused under TB2 and TB3 (owner rulings pending). Budget = $10,000 NEW MONEY on top of the existing 30 sh @171 (total exposure up to $15,130). Committee audits, never applies changes; no order is placed by the committee. Revised 2026-11-24 (owner 'approved as recommended'): D0 125-129 (w 1.0) added from D3 (2.0 -> 1.0); total weight 7.5. C1/C2 converted to retest buys 2026-11-24.",
+ "_status": "PLAN OF RECORD: owner's 80/20 plan (NVDA Ladder sheet https://claude.ai/artifact/KEUtC8Z6dtTbuRqiZvWh2B; plan of record from 2026-12-08). $10,000 reference budget: reserve $2,000 (R1 $127/$857, R2 $100/$1,143; Alert = weekly close above $171.50 buys 1/3 of the reserve left next session; v3 buys the rest) and core $8,000 in 6 monthly buys that start only after v3 confirms and C2 allows; months 2-6 pause on the uptrend stop. Each order carries its own USD size. Reserve limits and the Alert are paused under any fired thesis break. The committee audits; it never places an order. Nov 22 orders D0-D3, C1, C2 superseded on the switch date (rows kept in superseded_orders).",
+ "switch_date": null,
  "budget_usd": 10000.0,
  "holdings": {
   "shares": 30,
@@ -9,8 +10,114 @@
   "note": "single own order filled at $171 (trade date not stated); not a committee ladder fill",
   "owner_confirmed_2026_12_07": "Owner (chat 2026-12-07 20:36 Qatar): no orders placed since the 30 sh @171 (~$5k); no $127 reserve fill; December 80/20 core tranche not bought; 'waiting for clarity'."
  },
- "earnings_blackout_trading_days": 3,
  "orders": [
+  {
+   "id": "Alert",
+   "type": "alert",
+   "level": 171.5,
+   "zone_low": 171.5,
+   "zone_high": 171.5,
+   "usd": null,
+   "reserve_fraction": 0.3333333333333333,
+   "usd_rule": "1/3 of the reserve left, rounded to $1 (sheet: =ROUND(reserve_left/3,0); $667 while nothing is filled)",
+   "trigger": "Weekly close above $171.50 -> buy next session",
+   "anchors": [],
+   "gate": "thesis-break rules: paused under any fired break (C2)",
+   "source": "owner's NVDA Ladder sheet, row Alert"
+  },
+  {
+   "id": "R1",
+   "type": "reserve",
+   "limit": 127.0,
+   "zone_low": 127.0,
+   "zone_high": 127.0,
+   "usd": 857.0,
+   "anchors": [
+    {
+     "name": "fib_05",
+     "value": 127.09
+    }
+   ],
+   "order": "resting buy-limit $127, good-till-cancelled once the gate is open",
+   "gate": "thesis-break rules: paused under any fired break (C2)",
+   "source": "owner's NVDA Ladder sheet, row R1"
+  },
+  {
+   "id": "R2",
+   "type": "reserve",
+   "limit": 100.0,
+   "zone_low": 100.0,
+   "zone_high": 100.0,
+   "usd": 1143.0,
+   "anchors": [
+    {
+     "name": "fib_0618_as_labelled",
+     "value": 99.65
+    }
+   ],
+   "order": "resting buy-limit $100, good-till-cancelled once the gate is open",
+   "gate": "thesis-break rules: paused under any fired break (C2)",
+   "source": "owner's NVDA Ladder sheet, row R2"
+  },
+  {
+   "id": "v3",
+   "type": "v3_reserve",
+   "usd": null,
+   "usd_rule": "rest of the reserve left",
+   "trigger": "v3 confirmed: 3 of 7 factors, G1 or G2 on, held 2 weeks; invalid on a weekly close below the confirming low",
+   "gate": "thesis-break rules",
+   "source": "owner's NVDA Ladder sheet, row v3"
+  },
+  {
+   "id": "Core-1",
+   "type": "core",
+   "month": 1,
+   "usd": 1333.0,
+   "gate": "v3 confirmed + thesis-break rules (C2)",
+   "source": "owner's NVDA Ladder sheet, Core buys row 1"
+  },
+  {
+   "id": "Core-2",
+   "type": "core",
+   "month": 2,
+   "usd": 1333.0,
+   "gate": "uptrend stop not hit; C2",
+   "source": "owner's NVDA Ladder sheet, Core buys row 2"
+  },
+  {
+   "id": "Core-3",
+   "type": "core",
+   "month": 3,
+   "usd": 1333.0,
+   "gate": "uptrend stop not hit; C2",
+   "source": "owner's NVDA Ladder sheet, Core buys row 3"
+  },
+  {
+   "id": "Core-4",
+   "type": "core",
+   "month": 4,
+   "usd": 1333.0,
+   "gate": "uptrend stop not hit; C2",
+   "source": "owner's NVDA Ladder sheet, Core buys row 4"
+  },
+  {
+   "id": "Core-5",
+   "type": "core",
+   "month": 5,
+   "usd": 1333.0,
+   "gate": "uptrend stop not hit; C2",
+   "source": "owner's NVDA Ladder sheet, Core buys row 5"
+  },
+  {
+   "id": "Core-6",
+   "type": "core",
+   "month": 6,
+   "usd": 1335.0,
+   "gate": "uptrend stop not hit; C2",
+   "source": "owner's NVDA Ladder sheet, Core buys row 6"
+  }
+ ],
+ "superseded_orders": [
   {
    "id": "D0",
    "type": "dip",
@@ -41,8 +148,11 @@
    ],
    "anchor_rule": "Fixed structure: reinstatement-gap bottom 125.53, 200W SMA (124.86 at 2026-11-24), swing low 124.50; fib 0.5 127.09 tie-break. Re-check the 200W SMA at G.",
    "condition": "Resting buy-limit only after G, if zone_high is at least 1 ATR(G) below the close on G, and all activation conditions hold. Counts toward the pre-FOMC/CPI cap. Spacing to D1 is narrow (about 1.06 ATR at 13.22): weight capped at 1.0.",
-   "status": "approved, dormant (before G)",
-   "reach_note": "recomputed each run in fact_sheet.ladder_audit.orders[].reach_now (no stored figures)"
+   "reach_note": "recomputed each run in fact_sheet.ladder_audit.orders[].reach_now (no stored figures)",
+   "status_before_switch": "approved, dormant (before G)",
+   "status": "superseded (never placed, never filled)",
+   "superseded_on": null,
+   "superseded_by": "owner_plan_80_20 (plan of record from 2026-12-08, owner's NVDA Ladder sheet)"
   },
   {
    "id": "D1",
@@ -64,8 +174,11 @@
    "trigger": null,
    "order": null,
    "condition": "Resting buy-limit only after G and only if (a) zone_high is at least 1 ATR(G) below the close on G, (b) NVDA/SOX has made no new low below 14.93 for two consecutive weekly closes (relative_strength gate), (c) all activation conditions hold. Counts toward the pre-FOMC/CPI cap.",
-   "status": "approved, dormant (before G)",
-   "reach_note": "recomputed each run in fact_sheet.ladder_audit.orders[].reach_now (no stored figures)"
+   "reach_note": "recomputed each run in fact_sheet.ladder_audit.orders[].reach_now (no stored figures)",
+   "status_before_switch": "approved, dormant (before G)",
+   "status": "superseded (never placed, never filled)",
+   "superseded_on": null,
+   "superseded_by": "owner_plan_80_20 (plan of record from 2026-12-08, owner's NVDA Ladder sheet)"
   },
   {
    "id": "D2",
@@ -91,8 +204,11 @@
    "trigger": null,
    "order": null,
    "condition": "Resting buy-limit only after G AND after the CPI 2026-12-10 session (pacing cap), if zone_high is at least 1 ATR(G) below the latest close and all activation conditions hold.",
-   "status": "approved, dormant (before G)",
-   "reach_note": "recomputed each run in fact_sheet.ladder_audit.orders[].reach_now (no stored figures)"
+   "reach_note": "recomputed each run in fact_sheet.ladder_audit.orders[].reach_now (no stored figures)",
+   "status_before_switch": "approved, dormant (before G)",
+   "status": "superseded (never placed, never filled)",
+   "superseded_on": null,
+   "superseded_by": "owner_plan_80_20 (plan of record from 2026-12-08, owner's NVDA Ladder sheet)"
   },
   {
    "id": "D3",
@@ -118,8 +234,11 @@
    "trigger": null,
    "order": null,
    "condition": "Resting buy-limit only after G AND after the CPI 2026-12-10 session; all activation conditions hold. Unreachable by 2026-12-31 (90.5: 3.2%), so a next-quarter, tail level; dated to 2027-03-31.",
-   "status": "approved, dormant (before G)",
-   "reach_note": "recomputed each run in fact_sheet.ladder_audit.orders[].reach_now (no stored figures)"
+   "reach_note": "recomputed each run in fact_sheet.ladder_audit.orders[].reach_now (no stored figures)",
+   "status_before_switch": "approved, dormant (before G)",
+   "status": "superseded (never placed, never filled)",
+   "superseded_on": null,
+   "superseded_by": "owner_plan_80_20 (plan of record from 2026-12-08, owner's NVDA Ladder sheet)"
   },
   {
    "id": "C1",
@@ -141,10 +260,13 @@
    "trigger": "Fresh daily close above 145.71 made after G (a close at or below 145.71 first, then a close above it), with the accounting gate met.",
    "order": "RETEST BUY (owner-approved 2026-11-24): after the qualifying close, a resting buy-limit in the retest zone 141.34-145.71 (trigger to -3%), valid 8 weeks (40 sessions). Never bought on the breakout itself. If no retest in the window, the USD moves to the dip pool (D0-D3, pro rata by weight).",
    "condition": "All activation conditions; counts toward the pre-FOMC/CPI cap. EPS-multiple levels are not used (red team).",
-   "status": "approved, dormant (before G); retest-buy form",
    "reach_note": "recomputed each run in fact_sheet.ladder_audit.orders[].reach_now (no stored figures)",
    "retest_window_weeks": 8,
-   "retest_depth_pct": 3.0
+   "retest_depth_pct": 3.0,
+   "status_before_switch": "approved, dormant (before G); retest-buy form",
+   "status": "superseded (never placed, never filled)",
+   "superseded_on": null,
+   "superseded_by": "owner_plan_80_20 (plan of record from 2026-12-08, owner's NVDA Ladder sheet)"
   },
   {
    "id": "C2",
@@ -166,10 +288,13 @@
    "trigger": "Weekly close above 186 that is also above that week's 100W SMA, with the 179.92-185.22 gap filled, made after G.",
    "order": "RETEST BUY (owner-approved 2026-11-24): after the qualifying weekly close, a resting buy-limit in the retest zone 180.42-186.00 (trigger to -3%), valid 8 weeks. Never bought on the breakout itself. If no retest in the window, the USD moves to the dip pool (D0-D3, pro rata by weight).",
    "condition": "All activation conditions. Unreachable by 2026-12-31 (2.7%); dated to 2027-03-31. The engine measures daily closes, so a weekly close is harder than shown.",
-   "status": "approved, dormant (before G); retest-buy form",
    "reach_note": "recomputed each run in fact_sheet.ladder_audit.orders[].reach_now (no stored figures)",
    "retest_window_weeks": 8,
-   "retest_depth_pct": 3.0
+   "retest_depth_pct": 3.0,
+   "status_before_switch": "approved, dormant (before G); retest-buy form",
+   "status": "superseded (never placed, never filled)",
+   "superseded_on": null,
+   "superseded_by": "owner_plan_80_20 (plan of record from 2026-12-08, owner's NVDA Ladder sheet)"
   }
  ],
  "pre_ladder_fills": [
@@ -241,43 +366,21 @@
  "filled_orders": [],
  "_history_note": "Full ladder history (rule L, owner-approved 15 Nov 2026): rows are never removed once filled or dropped. filled_orders entries: {id, planned_zone, planned_weight, actual_price, actual_shares, actual_usd, date}.",
  "_previous_status": "PROPOSED 2026-11-11 (L1-L4), never approved as a committee ladder; superseded 2026-11-22.",
- "activation_conditions": [
-  "1. Owner approval of levels, weights and a budget (budget_usd is null). Nothing is live until then, and no order is ever placed by the committee.",
-  "2. TB2: owner confirms or rejects the 2026-11-12 ruling; if confirmed, the un-pause test (no credible Nvidia-knew report from the 12-01 to 12-03 sessions or their replacements, no charge or admission naming Nvidia, permanent CEO named or credible timeline) must be met and approved by the owner.",
-  "3. TB3: owner rules the remote-access rule immaterial on evidence (licence grants for the large SG/MY operators or a company quantification of at-risk revenue) before ~2027-02-17, or rules TB3 not fired; never on price.",
-  "4. TB1 and TB4 not fired; TB5 not fired (adopted 2026-11-24). Any thesis break firing later pauses every tranche, and resting dip orders are withdrawn until the owner lifts the pause and G is recomputed.",
-  "5. Accounting gate: the Q3 10-Q is located and read (legal proceedings, any SEC disclosure, guarantee footnote); Nvidia has described the scope of the SEC matter or the 10-Q is silent on it with clean statements; no restatement, non-reliance, material weakness, auditor change or missed filing.",
-  "6. Data gate: sec_filings, the three technicals pages and tv_relative re-read in full; no activation on stale pages.",
-  "7. Gate-opening and re-anchor: nothing is eligible before G; zones recomputed on G per reanchor_rule; no chasing, no instant fills.",
-  "8. Pacing: no more than one third of total weight (2.5 of 7.5) committed before FOMC/CPI 2026-12-09/10. Only D1 (1.0) and C1 (1.0) may be eligible before the CPI 2026-12-10 session (2.0 of 7.5); D2, D3 and C2 only after it.",
-  "9. Earnings blackout: nothing new in the 3 trading days before the late-Feb 2027 print (date not confirmed); resting dip orders are withdrawn for those days and re-anchored after the print.",
-  "10. Invalidation (fundamentals): pause or drop every tranche (D1-D3, C1, C2) if guarantees_paid rises above $0, Q4 revenue lands below $126.1B, or the next-FY growth forecast falls well below 75%.",
-  "11. D1 relative gate: NVDA/SOX no new low below 14.93 for two consecutive weekly closes.",
-  "12. Every order is tagged type 'dip' (resting limit below price) or 'confirmation' (buy-stop-limit after a qualifying close); levels written down before the session they apply to, never changed intraday."
- ],
  "_change_log": [
   "2026-11-22: owner reported 30 sh @171 filled and the other orders cancelled; owner asked to update the complete ladder -> chair's 2026-11-22 replacement (C1, N1-N4, breakout) adopted as dormant; old L1-L4 moved to dropped_orders.",
   "2026-11-22 18:11: owner approved fixes D/E: ladder back to PROPOSED pending chair revision; orders typed dip/confirmation; averages exclude confirmation tranches and blend holdings when a budget exists.",
   "2026-11-22 18:19: owner APPROVED chair ladder addendum (D1 111-115 w1, D2 97-101 w2, D3 86.5-90.5 w2, C1 145.71/150 w1, C2 186/196.71 w1.5) with $10,000 new-money budget; dormant until G; TB2/TB3/TB5 owner rulings still pending.",
   "2026-11-24 11:16: owner approved chair proposal P2 option B: new dip D0 125-129 weight 1.0 (anchors 125.53 gap bottom, 200W SMA 124.86, swing low 124.50; fib 0.5 tie-break); D3 weight 2.0 -> 1.0. Reach blocks recomputed at 165.05 (P3).",
-  "2026-11-24 13:52: owner approved converting C1 and C2 to RETEST BUYS (as committee2's Tranche B, rule U): qualifying close arms a buy-limit in trigger..-3% for 8 weeks; no buying on the breakout; unused USD to the dip pool. Consistent with the owner's 'no buying while price is going up' rule."
+  "2026-11-24 13:52: owner approved converting C1 and C2 to RETEST BUYS (as committee2's Tranche B, rule U): qualifying close arms a buy-limit in trigger..-3% for 8 weeks; no buying on the breakout; unused USD to the dip pool. Consistent with the owner's 'no buying while price is going up' rule.",
+  "ladder-80-20 branch (prepared 2026-12-12, NOT live until the owner approves the merge): 'orders' = owner's 80/20 plan (Alert, R1, R2, v3, Core-1..6) with own USD sizes; Nov 22 D0-D3, C1, C2 moved to superseded_orders (superseded_on = switch date, stamped on merge by `python -m nvdaintel.ladderplan set-switch-date`)."
  ],
  "budget_type": "new money (owner 2026-11-22): existing $5,130 position is NOT deducted; total NVDA exposure up to 5,130 + 10,000 = $15,130",
- "breakout_tranche": {
-  "note": "now C2 inside the 7.5 weights (chair addendum 2026-11-22)",
-  "status": "see C2"
- },
- "reanchor_rule": "G = the date the owner records that activation conditions 1-6 all hold (not before the Q3 10-Q is read, deadline about 2026-12-04, and the 2026-12-01 to 12-03 testimony window has passed). Nothing is eligible before G. On G, after the close: (1) read 200W SMA (last completed weekly bar) and daily ATR(14); recompute D1 center = 200W(G) - ATR(G), zone = center +/- 2.0. D2, D3 (swing anchors) and C1/C2 trigger levels do not move, except C2 also needs the close above that week's 100W SMA. (2) Spacing check: if D1 mid is less than 1 ATR(G) above D2 mid, D1 is not placed this cycle and its weight is held unused (not moved to other levels). (3) Price inside or near a dip zone at G: a dip level is eligible only if its zone_high is at least 1 ATR(G) below the close on G. Otherwise it is DEFERRED and re-arms only after a daily close at least 1 ATR(G) above its zone_high; zones are never raised to meet price. (4) Price below a dip zone at G: that level is recorded 'passed before gates' (not a fill), is not bought at market, and its weight is held unused until the next owner review; the next lower level must itself pass test (3). (5) Price above a confirmation trigger at G: the tranche needs a fresh qualifying close made after G (C1: close at or below 145.71 then a close above it; C2: weekly close below 186 then a weekly close above it). (6) All levels are written down before the session they apply to and never changed intraday. (7) Re-run the same recompute after any thesis-break re-pause is lifted and after the late-Feb 2027 print (post-blackout), and record every recomputed zone in the Ladder Audit next to the zone shown here.",
  "holdings_treatment": {
   "existing_position": "30 shares at $171.00 = $5,130 (owner, chat 2026-11-22; trade date not stated). Recorded in the Ladder Audit as a pre-ladder fill, not a ladder fill; -26.6% at 125.53.",
-  "budget_rule_proposed": "When the owner sets budget_usd = B (total NVDA capital), the existing $5,130 counts against it: ladder budget L = B - 5,130. If B <= 5,130 there is no ladder. If the owner prefers B to mean new money only, he should say so and the audit will label it 'new-money budget'; total exposure is then 5,130 + B.",
-  "tranche_size": "usd_i = L x w_i / 7.5 (D1 1.0, D2 2.0, D3 2.0, C1 1.0, C2 1.5); shares_i = floor(usd_i / fill price_i).",
   "blended_cost_formula": "Blended average cost = (5,130 + sum of actual usd of all fills, dip and confirmation) / (30 + sum of actual shares of all fills). This is the number the Reduce rule uses. Today it is 171.00 (holdings only).",
-  "planning_average": "Dip-ladder planning average (shown in the audit) = (5,130 + sum over filled dip levels of usd_i) / (30 + sum of shares_i), confirmation tranches excluded as approved in the 2026-11-22 18:11 change log; it is a plan statistic, not the cost basis.",
   "note": "No sell/hold recommendation here (separate ruling). The ladder does not try to average down to 171; dip weights are set by anchor quality and reach, not by distance from the owner's cost.",
   "budget_rule_owner": "Owner chose NEW MONEY: ladder budget L = $10,000; existing $5,130 not deducted."
  },
- "gate_opening_date_G": null,
  "owner_plan_80_20": {
   "source": "owner's NVDA Ladder sheet (https://claude.ai/artifact/KEUtC8Z6dtTbuRqiZvWh2B), plan of 29 Nov 2026; plan of record from 2026-12-08 (owner)",
   "budget_usd": 10000,
@@ -321,6 +424,39 @@
   ],
   "pre_plan": "30 sh @ $171 outside the plan; its cost sets no level",
   "correction_2026_12_08": "An earlier note (readings snapshot.owner_plan_note of the 2026-12-07 run, and commit 34ade0f) described the 29 Nov PROPOSAL (core Dec-May; reserve $127/$500, $100/$667, $61/$833), not the approved sheet. The sheet has no $61 level, so the owner's 2026-12-08 approval to move $61 -> $87 has nothing to apply to; pending the owner's word, no $87 level is added.",
-  "status": "Nothing placed (owner, 2026-12-07). Engines keep the Nov 22 orders until the post-12-12 code rework."
+  "status": "Engines read this plan through 'orders' from the switch date (ladder-80-20 rework). Nothing placed (owner, 2026-12-07)."
+ },
+ "reserve_usd": 2000.0,
+ "core_usd": 8000.0,
+ "earnings_blackout_trading_days": 3,
+ "earnings_blackout_note": "Display only under the 80/20 plan (the sheet has no blackout rule); kept so the audit still shows the print window.",
+ "superseded_nov22_rules": {
+  "note": "Rules of the Nov 22 ladder (D0-D3, C1, C2), superseded with it on the switch date; kept for history.",
+  "activation_conditions": [
+   "1. Owner approval of levels, weights and a budget (budget_usd is null). Nothing is live until then, and no order is ever placed by the committee.",
+   "2. TB2: owner confirms or rejects the 2026-11-12 ruling; if confirmed, the un-pause test (no credible Nvidia-knew report from the 12-01 to 12-03 sessions or their replacements, no charge or admission naming Nvidia, permanent CEO named or credible timeline) must be met and approved by the owner.",
+   "3. TB3: owner rules the remote-access rule immaterial on evidence (licence grants for the large SG/MY operators or a company quantification of at-risk revenue) before ~2027-02-17, or rules TB3 not fired; never on price.",
+   "4. TB1 and TB4 not fired; TB5 not fired (adopted 2026-11-24). Any thesis break firing later pauses every tranche, and resting dip orders are withdrawn until the owner lifts the pause and G is recomputed.",
+   "5. Accounting gate: the Q3 10-Q is located and read (legal proceedings, any SEC disclosure, guarantee footnote); Nvidia has described the scope of the SEC matter or the 10-Q is silent on it with clean statements; no restatement, non-reliance, material weakness, auditor change or missed filing.",
+   "6. Data gate: sec_filings, the three technicals pages and tv_relative re-read in full; no activation on stale pages.",
+   "7. Gate-opening and re-anchor: nothing is eligible before G; zones recomputed on G per reanchor_rule; no chasing, no instant fills.",
+   "8. Pacing: no more than one third of total weight (2.5 of 7.5) committed before FOMC/CPI 2026-12-09/10. Only D1 (1.0) and C1 (1.0) may be eligible before the CPI 2026-12-10 session (2.0 of 7.5); D2, D3 and C2 only after it.",
+   "9. Earnings blackout: nothing new in the 3 trading days before the late-Feb 2027 print (date not confirmed); resting dip orders are withdrawn for those days and re-anchored after the print.",
+   "10. Invalidation (fundamentals): pause or drop every tranche (D1-D3, C1, C2) if guarantees_paid rises above $0, Q4 revenue lands below $126.1B, or the next-FY growth forecast falls well below 75%.",
+   "11. D1 relative gate: NVDA/SOX no new low below 14.93 for two consecutive weekly closes.",
+   "12. Every order is tagged type 'dip' (resting limit below price) or 'confirmation' (buy-stop-limit after a qualifying close); levels written down before the session they apply to, never changed intraday."
+  ],
+  "reanchor_rule": "G = the date the owner records that activation conditions 1-6 all hold (not before the Q3 10-Q is read, deadline about 2026-12-04, and the 2026-12-01 to 12-03 testimony window has passed). Nothing is eligible before G. On G, after the close: (1) read 200W SMA (last completed weekly bar) and daily ATR(14); recompute D1 center = 200W(G) - ATR(G), zone = center +/- 2.0. D2, D3 (swing anchors) and C1/C2 trigger levels do not move, except C2 also needs the close above that week's 100W SMA. (2) Spacing check: if D1 mid is less than 1 ATR(G) above D2 mid, D1 is not placed this cycle and its weight is held unused (not moved to other levels). (3) Price inside or near a dip zone at G: a dip level is eligible only if its zone_high is at least 1 ATR(G) below the close on G. Otherwise it is DEFERRED and re-arms only after a daily close at least 1 ATR(G) above its zone_high; zones are never raised to meet price. (4) Price below a dip zone at G: that level is recorded 'passed before gates' (not a fill), is not bought at market, and its weight is held unused until the next owner review; the next lower level must itself pass test (3). (5) Price above a confirmation trigger at G: the tranche needs a fresh qualifying close made after G (C1: close at or below 145.71 then a close above it; C2: weekly close below 186 then a weekly close above it). (6) All levels are written down before the session they apply to and never changed intraday. (7) Re-run the same recompute after any thesis-break re-pause is lifted and after the late-Feb 2027 print (post-blackout), and record every recomputed zone in the Ladder Audit next to the zone shown here.",
+  "breakout_tranche": {
+   "note": "now C2 inside the 7.5 weights (chair addendum 2026-11-22)",
+   "status": "see C2"
+  },
+  "gate_opening_date_G": null,
+  "earnings_blackout_trading_days": 3,
+  "holdings_treatment_tranche_rules": {
+   "tranche_size": "usd_i = L x w_i / 7.5 (D1 1.0, D2 2.0, D3 2.0, C1 1.0, C2 1.5); shares_i = floor(usd_i / fill price_i).",
+   "planning_average": "Dip-ladder planning average (shown in the audit) = (5,130 + sum over filled dip levels of usd_i) / (30 + sum of shares_i), confirmation tranches excluded as approved in the 2026-11-22 18:11 change log; it is a plan statistic, not the cost basis.",
+   "budget_rule_proposed": "When the owner sets budget_usd = B (total NVDA capital), the existing $5,130 counts against it: ladder budget L = B - 5,130. If B <= 5,130 there is no ladder. If the owner prefers B to mean new money only, he should say so and the audit will label it 'new-money budget'; total exposure is then 5,130 + B."
+  }
  }
 }

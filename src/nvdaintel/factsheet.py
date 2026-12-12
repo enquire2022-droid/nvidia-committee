@@ -5,7 +5,7 @@ python -m nvdaintel.factsheet
 import json, math, pathlib
 import numpy as np
 import pandas as pd
-from nvdaintel import engines
+from nvdaintel import engines, ladderplan
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 
@@ -150,57 +150,80 @@ def build():
     fibv = pg["tv_chart_owner"]["values"]
     sma200w = pg["tv_technicals_1w"]["values"]["sma200"]
     resolve = {"tv_chart_owner.fib_065": fibv["fib_065"], "tv_chart_owner.fib_0618": fibv["fib_0618"], "tv_chart_owner.fib_05": fibv["fib_05"], "tv_technicals_1w.sma200": sma200w}
+    # 80/20 rework (branch ladder-80-20): each order carries its own USD; non-priced rows (v3, core) carry a status only
+    asof = pd.Timestamp(rd["as_of"])
+    q_end = (asof + pd.offsets.QuarterEnd(0)).strftime("%Y-%m-%d")
+    nq_end = (asof + pd.offsets.QuarterEnd(0) + pd.offsets.QuarterEnd(1)).strftime("%Y-%m-%d")
+    plan = ladderplan.plan_rows(ladder, tb, rd.get("v3"), engines._weekly_full(), rd["as_of"],
+                                next_filing=pg["tv_fundamentals"]["values"].get("next_earnings"))
+    pstat = {r["id"]: r for r in plan["rows"]}
+    budget = ladder.get("budget_usd")
     orders, prev_mid = [], None
     for o in ladder["orders"]:
-        mid = round((o["zone_low"] + o["zone_high"]) / 2, 2)
+        otype = ladderplan.otype(o); st = pstat.get(o["id"], {})
+        row = {"id": o["id"], "type": otype, "usd": st.get("usd", o.get("usd")), "status": st.get("status", o.get("status")),
+               "share_of_budget_pct": round(st["usd"] / budget * 100, 1) if (budget and st.get("usd") is not None) else None}
+        if "weight" in o:
+            row["weight"] = o["weight"]
+        for k in ("c2_if_v3_confirmed", "uptrend_stop_now"):
+            if k in st:
+                row[k] = st[k]
+        if not ladderplan.has_level(o):
+            row.update({"zone": None, "mid": None, "dist_from_price_pct": None, "reach_now": None, "gate": o.get("gate"),
+                        "trigger": o.get("trigger"), "usd_rule": o.get("usd_rule"), "flags": []})
+            orders.append(row); continue
+        zl, zh = ladderplan.zone(o)
+        mid = round((zl + zh) / 2, 2)
         anchors = []
-        for a in o["anchors"]:
+        for a in o.get("anchors", []):
             v = a.get("value", resolve.get(a.get("ref")))
             anchors.append({"name": a["name"], "value": v, "drift_pct_vs_mid": round((mid / v - 1) * 100, 1)})
-        otype = o.get("type", "dip")
-        # spacing and anchor drift are dip-ladder checks; confirmation tranches are triggers, not zones
-        gap = None if (prev_mid is None or otype != "dip") else round((prev_mid / mid - 1) * 100, 1)
+        below = otype in ladderplan.BELOW
+        # spacing and anchor drift are resting-limit checks; alert/confirmation rows are triggers, not zones
+        gap = None if (prev_mid is None or not below) else round((prev_mid / mid - 1) * 100, 1)
         flags = []
-        if otype == "dip" and any(abs(a["drift_pct_vs_mid"]) > 2 for a in anchors):
+        if below and any(abs(a["drift_pct_vs_mid"]) > 2 for a in anchors):
             flags.append("anchor drift >2%")
         if gap is not None and gap < 3:
             flags.append("<3% from previous order")
-        # "dip" = limit below price; "confirmation" = buy-stop above price after a close
-        if otype == "dip" and mid > price:
-            flags.append("dip order above price")
-        if otype == "dip" and o["zone_low"] <= price <= o["zone_high"]:
+        if below and mid > price:
+            flags.append("limit above price")
+        if below and zl <= price <= zh:
             flags.append("price inside zone")
+        if not below and mid < price:
+            flags.append("trigger below price")
         # reachability recomputed at THIS run's price (owner-approved 2026-11-24, chair proposal P3); never stored in config
-        asof = pd.Timestamp(rd["as_of"])
-        q_end = (asof + pd.offsets.QuarterEnd(0)).strftime("%Y-%m-%d")
-        nq_end = (asof + pd.offsets.QuarterEnd(0) + pd.offsets.QuarterEnd(1)).strftime("%Y-%m-%d")
-        lvl = o["zone_high"] if otype == "dip" else o["zone_low"]
+        lvl = ladderplan.touch_level(o)
         reach_now = {d: engines.reach_trigger(lvl, d, price, rd["as_of"]) for d in (q_end, nq_end)}
-        orders.append({"id": o["id"], "type": otype, "zone": [o["zone_low"], o["zone_high"]], "mid": mid, "weight": o["weight"],
-                       "reach_now": {d: {"level": r["level"], "freq_pct": r["freq_pct"], "verdict": r["verdict"]} for d, r in reach_now.items()},
-                       "dist_from_price_pct": round((mid / price - 1) * 100, 1), "gap_from_prev_pct": gap,
-                       "anchors": anchors, "flags": flags})
-        prev_mid = mid if otype == "dip" else prev_mid
-    # cumulative average for equal-dollar-per-weight sizing (shares = usd/price), DIP orders only, walking down from price.
-    # Confirmation tranches can only fill on a rally, so they never enter a fill-on-the-way-down average.
-    dips = sorted([o for o in orders if o["type"] == "dip"], key=lambda o: -o["mid"])
-    tot_w = sum(o["weight"] for o in orders) or 1.0
-    w = np.array([o["weight"] for o in dips]); m = np.array([o["mid"] for o in dips])
+        usd = row["usd"]
+        row.update({"zone": [zl, zh], "mid": mid, "level": lvl,
+                    "est_shares": round(usd / lvl, 2) if usd else None, "usd_rule": o.get("usd_rule"),
+                    "reach_now": {d: {"level": r["level"], "freq_pct": r["freq_pct"], "verdict": r["verdict"]} for d, r in reach_now.items()},
+                    "reach_basis": ("daily closes; the rule needs a WEEKLY close, so the real odds are lower" if otype == "alert" else "daily closes touching the level"),
+                    "dist_from_price_pct": round((mid / price - 1) * 100, 1), "gap_from_prev_pct": gap,
+                    "anchors": anchors, "flags": flags})
+        orders.append(row)
+        prev_mid = mid if below else prev_mid
+    # cumulative average walking DOWN the resting limits with each order's own USD (no weight split); alert/v3/core excluded
+    dips = sorted([o for o in orders if o["type"] in ladderplan.BELOW and o.get("usd")], key=lambda o: -o["mid"])
     hold = ladder.get("holdings") or {}
-    budget = ladder.get("budget_usd")
-    cum = []
-    for k in range(1, len(dips) + 1):
-        usd = w[:k]; sh = (usd / m[:k]).sum()
-        row = {"through": dips[k - 1]["id"], "weight_used": float(usd.sum()), "share_of_budget_pct": round(float(usd.sum() / tot_w * 100), 1),
-               "avg_price_if_filled": round(float(usd.sum() / sh), 2)}
-        if budget and hold.get("shares"):      # blended with the existing position only when dollars are known
-            new_usd = budget * usd.sum() / tot_w; new_sh = new_usd / (usd.sum() / sh)
-            row["avg_cost_incl_holdings"] = round((hold["shares"] * hold["avg_cost"] + new_usd) / (hold["shares"] + new_sh), 2)
+    cum, cu, cs = [], 0.0, 0.0
+    for o in dips:
+        cu += o["usd"]; cs += o["usd"] / o["level"]
+        row = {"through": o["id"], "usd_used": round(cu, 2), "share_of_budget_pct": round(cu / budget * 100, 1) if budget else None,
+               "avg_price_if_filled": round(cu / cs, 2)}
+        if hold.get("shares"):
+            row["avg_cost_incl_holdings"] = round((hold["shares"] * hold["avg_cost"] + cu) / (hold["shares"] + cs), 2)
         cum.append(row)
-    ladder_audit = {"status": ladder["_status"], "budget_usd": ladder["budget_usd"], "orders": orders, "cumulative": cum,
-                    "earnings_blackout": {"earnings": pg["tv_fundamentals"]["values"]["next_earnings"], "blackout_trading_days": ladder["earnings_blackout_trading_days"], "blackout_window": rd["snapshot"].get("blackout_window", "2026-11-12 to 2026-11-17"), "orders_touched_today_intraday": [o["id"] for o in ladder["orders"] if o.get("type", "dip") == "dip" and rd["snapshot"]["today_low"] <= o["zone_high"]]},
-                    "breakout_tranche": ladder["breakout_tranche"],
-                    "confirmation_tranches": [o["id"] for o in orders if o["type"] == "confirmation"],
+    usd_sum = round(sum(o.get("usd") or 0 for o in ladder["orders"] if ladderplan.otype(o) in ("reserve", "core")), 2)
+    ladder_audit = {"status": ladder["_status"], "budget_usd": budget, "switch_date": ladder.get("switch_date"), "orders": orders, "cumulative": cum,
+                    "plan_check": {"reserve_limits_plus_core_usd": usd_sum, "budget_usd": budget,
+                                   "matches_budget": abs(usd_sum - (budget or 0)) < 0.5,
+                                   "note": "Alert and v3 spend from the same reserve as R1/R2 (what is left), so they add nothing to the total."},
+                    "gates": {"fired_breaks": plan["fired"], "c2": plan["c2"], "v3": plan["v3"], "reserve_left_usd": plan["reserve_left_usd"],
+                              "uptrend_stop": plan["uptrend_stop"]},
+                    "earnings_blackout": {"earnings": pg["tv_fundamentals"]["values"]["next_earnings"], "blackout_trading_days": ladder.get("earnings_blackout_trading_days"), "blackout_window": rd["snapshot"].get("blackout_window", "2026-11-12 to 2026-11-17"), "orders_touched_today_intraday": [o["id"] for o in orders if o["type"] in ladderplan.BELOW and rd["snapshot"]["today_low"] <= o["zone"][1]]},
+                    "confirmation_tranches": [o["id"] for o in orders if o["type"] in ("alert", "confirmation")],
                     "holdings": hold or None,
                     "holdings_vs_price_pct": round((price / hold["avg_cost"] - 1) * 100, 1) if hold.get("avg_cost") else None,
                     "blend_note": None if budget else "budget not set: average cost including existing holdings cannot be computed",

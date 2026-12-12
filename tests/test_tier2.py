@@ -18,6 +18,8 @@ def test_drift_needs_two_weeks(tmp_path, monkeypatch):
     from nvdaintel import engines
     monkeypatch.setattr(engines, "DRIFT_LOG", tmp_path / "drift.jsonl")
     lad = json.loads((R / "config/ladder.json").read_text())
+    # the 80/20 plan has only fixed anchors, so the drift check is exercised on the superseded Nov 22 rows (D0 has a 200W anchor)
+    lad["orders"] = lad["superseded_orders"]
     t1 = engines.ladder_triggers(lad, "2026-11-24", 120.0, 13.22, {"breaks": []})   # D0 mid 127: -5.5% drift, first week
     assert "A" not in t1["fired"]
     t2 = engines.ladder_triggers(lad, "2026-12-01", 120.0, 13.22, {"breaks": []})   # second completed week, same direction

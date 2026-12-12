@@ -14,6 +14,7 @@ chair are flagged as questions for the next run, not corrections.
 import json, math, sys, pathlib
 import numpy as np
 import pandas as pd
+from nvdaintel import ladderplan
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 OUT = ROOT / "outputs/shadow"
@@ -108,9 +109,11 @@ def history_check(run_id):
             if abs(hist[k] - chair[k]) > 10:
                 out["flags"].append(f"{key} {k}: chair {chair[k]} vs history {hist[k]} (gap > 10): question for the next run")
     for o in lad["orders"]:
-        lvl = o["zone_high"] if o.get("type", "dip") == "dip" else o["zone_low"]
+        if not ladderplan.has_level(o):                      # v3 / core rows have no price level
+            continue
+        lvl = ladderplan.touch_level(o)
         below = lvl < p0
-        row = {"order": o["id"], "type": o.get("type", "dip"), "level": lvl}
+        row = {"order": o["id"], "type": ladderplan.otype(o), "level": lvl}
         for hw in (1, 4):
             if below:
                 ext = l[::-1].rolling(hw, min_periods=hw).min()[::-1].shift(-1)

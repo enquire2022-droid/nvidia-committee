@@ -7,6 +7,7 @@ Superseded submissions in sub-folders are ignored.
 
 Labelled checks (fail the memo):
   L1 ladder table: each L-row's distance must equal fact_sheet.ladder_audit (current price)
+  L1b ladder table: a row that shows dollar amounts must include the order's own USD (no weight split of the budget)
   L2 outlook: the Chair row must equal chair.json probabilities
   L3 coverage line: the memo states fact_sheet.coverage.line verbatim; every stale/failed/missing page is named in Sources
   L4 decision box: has an "Expected" line and "What would change it"; every chair trigger carries a reachability verdict
@@ -80,6 +81,14 @@ def labelled(text, run_id):
     errs = []
     # L1 ladder distances
     for o in fs["ladder_audit"]["orders"]:
+        # L1b own-USD size (80/20 rework): a ladder row that shows dollar amounts must show the order's own USD from the fact sheet
+        mu = re.search(rf"^\|\s*{re.escape(o['id'])}\s*\|[^\n]*", text, re.M)
+        if mu and o.get("usd") is not None:
+            dollars = [float(x.replace(",", "")) for x in re.findall(r"\$\s?(\d[\d,]*(?:\.\d+)?)", mu.group(0))]
+            if dollars and not any(abs(x - o["usd"]) < 0.51 for x in dollars):
+                errs.append(f"L1b ladder {o['id']}: USD in memo {dollars} != fact sheet usd {o['usd']}")
+        if o.get("dist_from_price_pct") is None:              # v3 / core rows: no price level, no distance to check
+            continue
         m = re.search(rf"^\|\s*{o['id']}\s*\|[^\n]*", text, re.M)
         if m:
             nums = [float(x.replace("−", "-")) for x in re.findall(r"[−-]?\d+\.\d+(?=%)", m.group(0))]

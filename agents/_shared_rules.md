@@ -58,8 +58,11 @@ current: never quote its numbers as today's, say so, and lower your confidence. 
    Under 5% of past windows = unreachable (drop it); over 95% = near-certain (it belongs on an "Expected" line with its effect, not a trigger).
 2. A scheduled event that will happen (an earnings date, a weekly close) is Expected; what matters is its outcome, so phrase the
    trigger as the outcome (e.g. "guide below X"), not the event.
-3. The Ladder Audit shows every order from the plan — pre-ladder fills, dropped, filled (planned zone and weight next to actual
-   price, shares, USD and date) and resting — from `ladder_audit.history`. Rows are never removed once filled or dropped.
+3. The Ladder Audit shows every order from the plan — pre-ladder fills, dropped, superseded, filled (planned zone and size next to
+   actual price, shares, USD and date) and resting — from `ladder_audit.history`. Rows are never removed once filled, dropped or
+   superseded. Under the owner's 80/20 plan every order carries its own USD (`ladder_audit.orders[].usd`): never split the
+   budget by weight. Core rows (Core-1..6) and the v3 row have no price level; show their status (waiting for v3 / paused by C2 /
+   scheduled) from `ladder_audit.orders[].status` and `ladder_audit.gates`.
 
 **TB4 monitor.** `hyperscaler_capex` gives MSFT / GOOGL / AMZN / META capex (last quarter, TTM, last FY, run-rate vs TTM).
 Two or more with run-rate more than 10% below TTM = TB4 WATCH (narrative member checks guidance). TB4 fires only on capex
@@ -82,7 +85,7 @@ guidance cuts by two or more of the four.
 ## Added 24 Nov 2026 (owner-approved, adapted from BTC committee2)
 **Ladder change triggers.** A ladder level changes only when what it is tied to changes, never because the expected path
 failed (a broken path redraws the path, not the ladder). A review opens only when `ladder_triggers.fired` lists one:
-A anchor drift above 2% on two consecutive completed weeks, same direction (dynamic anchors: 200W SMA, D1's 200W-minus-ATR);
+A anchor drift above 2% on two consecutive completed weeks, same direction (dynamic anchors: 200W SMA, D1's 200W-minus-ATR; the 80/20 plan's R1/R2 Fib anchors are fixed, so A does not fire on them);
 B weekly close below the established drawdown low (a low 4+ weeks old; newer lows are bottoming);
 C regime change (two consecutive weekly closes back above the 100W SMA within the last 8 weeks);
 D shock (a daily move above 4 standard deviations in the last 5 sessions) or a thesis-break status change within 7 days.

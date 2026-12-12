@@ -103,19 +103,33 @@ def relative(run_id, fs, ch):
 
 
 def ladder(run_id, fs, ch):
-    orders = fs["ladder_audit"]["orders"]
-    orders = sorted(orders, key=lambda o: -o["mid"])
+    la = fs["ladder_audit"]; allo = la["orders"]
+    orders = sorted([o for o in allo if o.get("mid") is not None], key=lambda o: -o["mid"])
+    other = [o for o in allo if o.get("mid") is None]          # v3 / core rows: no price level, status only
     dates = sorted(orders[0]["reach_now"])
-    fig, (a1, a2) = plt.subplots(1, 2, figsize=(13, 6.2), dpi=150, gridspec_kw={"width_ratios": [1, 1.25]})
-    fig.subplots_adjust(top=0.84, bottom=0.11, left=0.21, right=0.97, wspace=0.12)
+    fig, (a1, a2) = plt.subplots(1, 2, figsize=(13, 6.2 + (0.9 if other else 0)), dpi=150, gridspec_kw={"width_ratios": [1, 1.25]})
+    # group the no-level rows that share a status into one line (6 core rows -> 1-2 lines)
+    groups = []
+    for o in other:
+        key = (o["type"], o["status"], o.get("c2_if_v3_confirmed"), o.get("uptrend_stop_now"))
+        if groups and groups[-1][0] == key:
+            groups[-1][1].append(o)
+        else:
+            groups.append((key, [o]))
+    bot = 0.13 + (0.04 * (len(groups) + 1) if other else 0)
+    fig.subplots_adjust(top=0.84, bottom=bot, left=0.21, right=0.97, wspace=0.12)
     y = np.arange(len(orders))[::-1]
-    labels = [f"{o['id']}  {o['zone'][0]:g}–{o['zone'][1]:g}  ({o['type']}, w{o['weight']:g})" for o in orders]
+    def _lab(o):
+        z = o["zone"]; zz = f"{z[0]:g}" if z[0] == z[1] else f"{z[0]:g}–{z[1]:g}"
+        size = f"${o['usd']:,.0f}" if o.get("usd") is not None else f"w{o['weight']:g}" if o.get("weight") is not None else "$?"
+        return f"{o['id']}  {zz}  ({o['type']}, {size})"
+    labels = [_lab(o) for o in orders]
     d = [o["dist_from_price_pct"] for o in orders]
     a1.barh(y, d, color=[UPC if v > 0 else DNC for v in d], height=0.55)
     for yi, v in zip(y, d):
         a1.text(v + (1 if v > 0 else -1), yi, f"{v:+.1f}%", va="center", ha="left" if v > 0 else "right", fontsize=9, color=INK)
     a1.axvline(0, color=INK, lw=1); a1.set_yticks(y); a1.set_yticklabels(labels, fontsize=9)
-    a1.set_xlim(min(d) - 12, max(d) + 12); a1.set_xlabel("distance from 138.81 (%)" if abs(fs["snapshot"]["nvda_price"] - 138.81) < 1e-6 else "distance from price (%)")
+    a1.set_xlim(min(d + [0]) - 12, max(d + [0]) + 12); a1.set_xlabel(f"distance from {fs['snapshot']['nvda_price']:g} (%)")
     a1.set_title("Where each order sits", fontsize=10, color=INK, loc="left")
     a1.grid(axis="x", color=GRID); a1.set_axisbelow(True)
     h = 0.36
@@ -128,9 +142,25 @@ def ladder(run_id, fs, ch):
     a2.legend(loc="lower right", frameon=False, fontsize=9)
     a2.set_title("How often history reached it", fontsize=10, color=INK, loc="left")
     a2.grid(axis="x", color=GRID); a2.set_axisbelow(True)
-    fig.text(0.012, 0.975, "Ladder Audit: dormant, buying paused (TB3, TB5); activation gates not met", fontsize=14, fontweight="bold", color=INK, va="top")
-    fig.text(0.012, 0.935, "Dip orders sit below price (orange), confirmation retests above (blue). Reach = touch of the zone's near edge; dip zone_high, confirmation zone_low.", fontsize=10, color=MUTE, va="top")
-    fig.text(0.012, 0.012, f"Run {run_id}. Source: config/ladder.json, fact_sheet.ladder_audit (reach engine, NVDA daily closes). No order is placed by the committee.", fontsize=8, color=MUTE)
+    g = la.get("gates") or {}
+    fired = g.get("fired_breaks") or []
+    head = (f"Ladder Audit: 80/20 plan; reserve and alert paused ({', '.join(fired)} fired)" if fired else "Ladder Audit: 80/20 plan of record") \
+        if other else ("Ladder Audit: dormant, buying paused (" + ", ".join(fired) + ")" if fired else "Ladder Audit")
+    fig.text(0.012, 0.975, head, fontsize=14, fontweight="bold", color=INK, va="top")
+    sub = ("Limits sit below price (orange), the weekly-close alert above (blue); each order shows its own USD. Reach = a daily close at the level "
+           "(the alert needs a weekly close, so its real odds are lower).") if other else \
+          "Dip orders sit below price (orange), confirmation retests above (blue). Reach = touch of the zone's near edge; dip zone_high, confirmation zone_low."
+    fig.text(0.012, 0.935, sub, fontsize=10, color=MUTE, va="top")
+    if other:
+        yy = bot - 0.075
+        fig.text(0.012, yy, f"No price level ({g.get('v3', '')}; core-pause rule C2: {g.get('c2', {}).get('mode', '').replace('_', ' ')}; reserve left ${g.get('reserve_left_usd', 0):,.0f})",
+                 fontsize=9, color=INK, va="top", fontweight="bold")
+        for k, ((_, st, c2x, ups), grp) in enumerate(groups, 1):
+            ids = grp[0]["id"] if len(grp) == 1 else f"{grp[0]['id']} to {grp[-1]['id']}"
+            usd = " + ".join(f"${o['usd']:,.0f}" for o in grp) if len(grp) <= 2 else f"${sum(o['usd'] for o in grp):,.0f} in {len(grp)} buys"
+            extra = (f"; if v3 confirms: {c2x}" if c2x else "") + (f"; uptrend stop now {ups}" if ups else "")
+            fig.text(0.012, yy - 0.036 * k, f"{ids}  {usd}: {st}{extra}", fontsize=8.6, color=INK, va="top")
+    fig.text(0.012, 0.004, f"Run {run_id}. Source: config/ladder.json, fact_sheet.ladder_audit (reach engine, NVDA daily closes). No order is placed by the committee.", fontsize=8, color=MUTE)
     p = ROOT / f"outputs/charts/{run_id}_ladder.png"; fig.savefig(p, facecolor=SURF); plt.close(fig); print(p)
 
 

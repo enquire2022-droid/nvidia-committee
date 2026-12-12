@@ -6,6 +6,7 @@ python -m nvdaintel.engines reach <level> <YYYY-MM-DD>   # one trigger: how ofte
 import json, math, sys, pathlib, datetime as dt
 import numpy as np
 import pandas as pd
+from nvdaintel import ladderplan
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 UNREACHABLE_PCT = 5.0   # a trigger reached in < 5% of past windows of the same length is not a fair trigger
@@ -144,14 +145,21 @@ def ladder_history(ladder: dict) -> list:
         rows.append({"order": "pre-ladder", "status": "filled", **f})
     for f in ladder.get("dropped_orders", []):
         rows.append({"order": f.get("id"), "status": "dropped", **f})
+    for o in ladder.get("superseded_orders", []):      # Nov 22 ladder, superseded by the 80/20 plan on the switch date
+        rows.append({"order": o["id"], "status": f"superseded on {o.get('superseded_on') or 'the switch date (pending)'}",
+                     "planned_zone": [o.get("zone_low"), o.get("zone_high")], "planned_weight": o.get("weight"),
+                     "planned_usd": o.get("usd"), "superseded_by": o.get("superseded_by"), "status_before_switch": o.get("status_before_switch")})
     for f in ladder.get("filled_orders", []):
         rows.append({"order": f.get("id"), "status": "filled", **f})
     filled_ids = {f.get("id") for f in ladder.get("filled_orders", [])} | {f.get("id") for f in ladder.get("dropped_orders", [])}
     for o in ladder.get("orders", []):
         if o["id"] not in filled_ids:
-            default = "resting (proposed)" if ladder.get("budget_usd") is None else "resting"
-            rows.append({"order": o["id"], "status": o.get("status", default),
-                         "planned_zone": [o["zone_low"], o["zone_high"]], "planned_weight": o["weight"]})
+            default = ("resting (proposed)" if ladder.get("budget_usd") is None else "resting") if ladderplan.otype(o) in ("dip", "confirmation") \
+                else "plan of record (live status in ladder_audit.orders)"
+            zl, zh = ladderplan.zone(o)
+            rows.append({"order": o["id"], "status": o.get("status", default), "type": ladderplan.otype(o),
+                         "planned_zone": None if zl is None else [zl, zh], "planned_usd": o.get("usd"), "usd_rule": o.get("usd_rule"),
+                         **({"planned_weight": o["weight"]} if "weight" in o else {})})
     return rows
 
 
@@ -182,9 +190,9 @@ def ladder_triggers(ladder, as_of, sma200w, atr_daily, thesis_breaks=None, log=T
     # A. anchor drift on two consecutive completed weeks, same direction (dynamic anchors only)
     rows = []
     for o in ladder["orders"]:
-        if o.get("type", "dip") != "dip":
+        if ladderplan.otype(o) not in ladderplan.BELOW:
             continue
-        mid = (o["zone_low"] + o["zone_high"]) / 2
+        mid = sum(ladderplan.zone(o)) / 2
         for a in o.get("anchors", []):
             name = a["name"]; val = None
             if "sma200w" in name:
