@@ -1,6 +1,6 @@
 {
  "label": "SHADOW, context only, LOW CONFIDENCE (few episodes; NVDA's business changed a lot since 1999)",
- "sample": "NVDA weekly closes 1999-01-18 to 2026-11-30 (last bar may be forming)",
+ "sample": "NVDA weekly closes 1999-01-18 to 2026-12-07 (last bar may be forming)",
  "threshold": "drawdown of 30% or more from an all-time-high weekly close",
  "completed_episodes": [
   {
@@ -119,13 +119,13 @@
   "peak_close": 233.95,
   "trough_week_close": "2026-11-16",
   "depth_close_pct": -46.3,
-  "depth_low_pct": -46.8,
+  "depth_low_pct": -47.0,
   "weeks_top_to_low": 7,
   "recovered_week": null,
   "weeks_low_to_new_high": null,
   "ongoing": true
  },
- "weeks_since_peak": 9,
+ "weeks_since_peak": 10,
  "completed_stats": {
   "depth_close_pct": {
    "min": -88.3,

@@ -1,0 +1,594 @@
+{
+ "as_of": "2026-12-07",
+ "event_cutoff_utc": null,
+ "price_note": "INTRADAY run (owner asked to run now, Mon 2026-12-07 ~16:40-17:10 UTC; US regular session open, closes 21:00 UTC). price_at_call = 131.12, the live TradingView price read on the owner's chart at 16:57 UTC (TradingView technicals at ~16:44 UTC showed 130.77). Today's bar is OPEN: open 129.68, high 132.46, low 126.54 so far, about -5.5% vs Friday's 138.81 close. The weekly bar of 2026-12-07 is forming (day 1 of 5); all weekly oscillators are on the forming bar. No new company filing since the NT 10-Q of 2026-12-04; the 10-Q extended deadline is Wed 2026-12-09. The TradingView MCP data feed hit its daily quota during this run (after the OHLCV and technicals reads): Purple List, SOX and SPX were read in Chrome; peers from a web report.",
+ "snapshot": {
+  "nvda_price": 131.12,
+  "nvda_last_close": 138.81,
+  "nvda_prev_week_close": 138.81,
+  "nvda_ath": 243.37,
+  "nvda_ath_date": "2026-10 (weekly high 243.37; record close 239.24 on 2026-10-06)",
+  "nvda_week_open": 129.68,
+  "nvda_week_high": 132.46,
+  "nvda_week_low_so_far": 126.54,
+  "nvda_week_volume": 185737799,
+  "today_open": 129.68,
+  "today_high": 132.46,
+  "today_low": 126.54,
+  "today_volume_so_far": 185737799,
+  "today_note": "'today' = Mon 2026-12-07 session, OPEN (intraday, ~16:57 UTC)",
+  "nvda_close_2w_ago_weekly": 150.49,
+  "nvda_market_cap_usd": 3190000000000,
+  "nvda_market_cap_note": "approx: 3.38T at 138.81 (2026-12-04 note) scaled to 131.12",
+  "nvda_daily_closes_last10": [
+   165.05,
+   155.38,
+   149.3,
+   150.49,
+   152.55,
+   156.67,
+   151.72,
+   150.57,
+   138.81
+  ],
+  "daily_dates_last9": [
+   "2026-11-23",
+   "2026-11-24",
+   "2026-11-25",
+   "2026-11-27 (half day)",
+   "2026-11-30",
+   "2026-12-01",
+   "2026-12-02",
+   "2026-12-03",
+   "2026-12-04"
+  ],
+  "prev_session_close": 138.81,
+  "weekly_bar_status": "weekly bar of 2026-12-07 is FORMING (Mon only); last completed weekly close 2026-12-04 138.81; 2026-11-27 150.49",
+  "today_bar_status": "open (intraday, streaming); the 126.54 low and the bounce are unconfirmed until the 21:00 UTC close",
+  "gap_zone": [
+   179.92,
+   185.22
+  ],
+  "gap_zones_open": [
+   [
+    125.53,
+    126.54
+   ],
+   [
+    132.46,
+    136.51
+   ],
+   [
+    141.18,
+    146.1
+   ],
+   [
+    179.92,
+    185.22
+   ]
+  ],
+  "gap_note": "reinstatement gap 125.53-156.93 now filled down to today's low 126.54 (125.53-126.54 still open); new down gap today 132.46 (Mon high so far) to 136.51 (Fri low); 141.18-146.10 and 179.92-185.22 open",
+  "blackout_window": "3 trading days before the late-Feb 2027 Q4 FY27 print (date not confirmed)",
+  "atr14_daily_wilder_engine": 11.56,
+  "daily_avg_volume_60d_shares": 200974057,
+  "after_hours_note": "WSJ 2026-12-04 ~22:05 UTC: shares -1% after hours following the NT 10-Q (not a regular-session price)",
+  "owner_plan_note": "Owner context (owner chat, approved 2026-11-29/30, recorded in his NVDA TA memo, NOT yet in config/ladder.json): the owner approved replacing the Nov 22 ladder with an 80/20 buy-only plan for the extra $10k: CORE 80% = $8,000 staged over 6 months (~$1,333/month, Dec-May); RESERVE 20% = $2,000: limit $127 for $500, $100 for $667, $61 for $833 (wick Fibonacci 10.81->243.37); special alert: buy 1/3 of the reserve on a weekly close above $171.50; v3 bottom confirmation (3 of 7): buy the rest. The committee's thesis-break rules stay on top: any active break pauses ALL buying, core included. Today's low 126.54 traded through the $127 reserve level and the old D0 zone 125-129."
+ },
+ "pages": {
+  "tv_technicals_1w": {
+   "status": "ok",
+   "read_utc": "2026-12-07T16:44:00Z",
+   "data_time": "FORMING weekly bar of 2026-12-07 (Mon only)",
+   "source": "TradingView MCP get-technicals-rating 1W",
+   "values": {
+    "rsi14": 31.74,
+    "macd": -16.61,
+    "macd_signal": -5.91,
+    "adx": 28.14,
+    "cci20": -168.91,
+    "ao": -55.69,
+    "momentum": -103.18,
+    "stoch_k": 13.06,
+    "stoch_d": 12.39,
+    "sma10": 175.41,
+    "sma20": 198.31,
+    "sma50": 196.18,
+    "sma100": 175.0,
+    "sma200": 125.93,
+    "ema10": 165.97,
+    "ema20": 183.71,
+    "ema50": 189.33,
+    "ema100": 172.98,
+    "ema200": 137.21,
+    "hullma9": 120.87,
+    "vwma": 183.27,
+    "summary": "SELL (MA STRONG_SELL, oscillators SELL)",
+    "note": "forming bar; last completed bar 2026-12-04 RSI 33.32; price 131.12 is 4.1% above the weekly SMA200 125.93 and 4.4% below the weekly EMA200 137.21"
+   }
+  },
+  "tv_technicals_1d": {
+   "status": "ok",
+   "read_utc": "2026-12-07T16:44:00Z",
+   "data_time": "open daily bar 2026-12-07",
+   "source": "TradingView MCP get-technicals-rating 1D",
+   "values": {
+    "rsi14": 31.78,
+    "macd": -14.31,
+    "macd_signal": -14.6,
+    "adx": 43.74,
+    "cci20": -178.21,
+    "ao": -31.53,
+    "momentum": 5.24,
+    "stoch_k": 33.09,
+    "stoch_d": 46.35,
+    "sma10": 150.13,
+    "sma20": 154.29,
+    "sma50": 192.83,
+    "sma100": 204.4,
+    "sma200": 201.48,
+    "ema10": 147.42,
+    "ema20": 157.72,
+    "ema50": 180.52,
+    "ema100": 193.7,
+    "ema200": 195.8,
+    "hullma9": 139.7,
+    "vwma": 155.64,
+    "atr14": 11.56,
+    "summary": "SELL (MA STRONG_SELL, oscillators NEUTRAL)",
+    "note": "MACD still a hair above its signal (bullish cross nearly undone); ATR14 from engine on completed bars"
+   }
+  },
+  "tv_technicals_4h": {
+   "status": "ok",
+   "read_utc": "2026-12-07T16:44:00Z",
+   "data_time": "open 4h bar 2026-12-07",
+   "source": "TradingView MCP get-technicals-rating 4h",
+   "values": {
+    "rsi14": 31.08,
+    "macd": -6.69,
+    "macd_signal": -5.93,
+    "adx": 29.08,
+    "cci20": -172.5,
+    "ao": -11.97,
+    "stoch_k": 10.79,
+    "stoch_d": 18.14,
+    "sma10": 147.87,
+    "sma20": 148.91,
+    "sma50": 165.38,
+    "sma100": 194.76,
+    "sma200": 205.27,
+    "ema20": 149.42,
+    "ema50": 164.84,
+    "hullma9": 134.63,
+    "summary": "STRONG_SELL (MA STRONG_SELL, oscillators SELL)",
+    "note": "MACD crossed back below its signal"
+   }
+  },
+  "nvda_ohlcv": {
+   "status": "ok",
+   "read_utc": "2026-12-07T16:44:00Z",
+   "data_time": "open bar 2026-12-07 (completed bars to 2026-12-04)",
+   "source": "TradingView MCP get-ohlcv 1D (append to data/nvda_daily.json) and 1W",
+   "values": {
+    "last_daily": {
+     "date": "2026-12-07 (open)",
+     "o": 129.68,
+     "h": 132.46,
+     "l": 126.54,
+     "c": 130.795,
+     "v": 179166385
+    },
+    "dailies": {
+     "2026-11-24": [
+      159.1,
+      159.92,
+      150.5,
+      155.38
+     ],
+     "2026-11-25": [
+      144.06,
+      150.37,
+      141.17,
+      149.3
+     ],
+     "2026-11-27": [
+      151.895,
+      151.98,
+      145.39,
+      150.49
+     ],
+     "2026-11-30": [
+      147.32,
+      153.467,
+      146.875,
+      152.55
+     ],
+     "2026-12-01": [
+      157.035,
+      159.98,
+      155.5701,
+      156.67
+     ],
+     "2026-12-02": [
+      153.1,
+      153.43,
+      149.22,
+      151.72
+     ],
+     "2026-12-03": [
+      146.17,
+      152.33,
+      146.1,
+      150.57
+     ],
+     "2026-12-04": [
+      140.05,
+      141.18,
+      136.51,
+      138.81
+     ],
+     "2026-12-07 (open)": [
+      129.68,
+      132.46,
+      126.54,
+      130.795
+     ]
+    },
+    "week_2026_11_30": {
+     "o": 147.32,
+     "h": 159.98,
+     "l": 136.51,
+     "c": 138.81,
+     "v": 1558402551,
+     "chg_pct": -7.76
+    },
+    "note": "2026-12-04 bar revised by TradingView: volume 345.83M (was 337.56M at the 12-04 read). Data files keep completed bars only (to 2026-12-04)."
+   }
+  },
+  "tv_chart_owner": {
+   "status": "ok",
+   "read_utc": "2026-12-07T16:57:00Z",
+   "data_time": "live 2026-12-07 ~16:57 UTC",
+   "source": "Owner's TradingView layout in Chrome: 1W, 1D, 4H, drawn levels, labels, every oscillator; restore timeframe; never save, never trade",
+   "values": {
+    "fib_anchor_low": 10.81,
+    "fib_anchor_high": 243.37,
+    "fib_scale": "linear",
+    "fib_0786": 193.6,
+    "fib_065": 161.98,
+    "fib_0618": 154.53,
+    "fib_05": 127.09,
+    "fib_0382": 99.65,
+    "fib_0236": 65.7,
+    "swing_labels": [
+     236.54,
+     212.19,
+     189.8,
+     164.27,
+     153.13,
+     140.76,
+     97.4,
+     90.69,
+     86.62
+    ],
+    "volume_mon_tue_shares": [
+     337564904
+    ],
+    "daily_avg_volume_60d_shares": 200974057,
+    "read_note": "Read in Chrome 16:56-16:58 UTC (layout opened on BTCUSD 1W; switched to NASDAQ:NVDA 1W/1D/4H, then restored to BTCUSD 1W; layout NOT saved; the tab could not close because TradingView reports unsaved changes - left open for the owner to discard).",
+    "weekly": "price 131.28 sitting just above the thick red long MA (the 200W SMA ~126) after a low of 126.54; drawn fibs unchanged (0.5 = 127.09 at the low, 0.382 = 99.65); swing labels 124.50/86.62/97.40; WaveTrend last dot RED (no new green dot); MACD histogram deepening red; bottom oscillator printed a small teal up-arrow on the forming bar",
+    "daily": "lower low structure: 243.37 -> 124.50 low (Nov) -> bounce to 171.50 -> 159.98 lower high -> 126.54 today; owner's Sell flag at the Oct top still active; WaveTrend last dot RED; MACD histogram ~flat/slightly green; RSI panes near their lows",
+    "h4": "Sell flag printed near 150 (early Dec); price below all 4h MAs; earlier Buy flag at 124.51 (Nov low); WaveTrend near the bottom band",
+    "volume_today_so_far": 185737799
+   }
+  },
+  "tv_purple_list": {
+   "status": "ok",
+   "read_utc": "2026-12-07T17:06:00Z",
+   "data_time": "live 2026-12-07 ~17:06 UTC (FRED series at their latest release)",
+   "source": "TradingView MCP watchlist 345068655 quotes incl. AMEX:RSP/AMEX:SPY; FRED items from the owner's watchlist panel or screenshot",
+   "values": {
+    "dxy": 104.641,
+    "ism_new_orders": 56.9,
+    "ism_pmi": 55.4,
+    "hy_oas": 3.48,
+    "hy_oas_date": "2026-12-02",
+    "hy_oas_chg_vs_2026_11_23": -0.28,
+    "us10y": 5.016,
+    "us10y_chg_pct_day": 0.0,
+    "us30y": 5.378,
+    "t10y3m": 0.67,
+    "t10y2y": 0.22,
+    "t10y2y_note": "2026-12-03 value from the committee2 TradingView import of 2026-12-04 (FRED:T10Y2Y), not re-read here",
+    "tlt": 80.46,
+    "cpi_yoy": 3.7,
+    "fed_funds": 4.0,
+    "fomc_2026_12_09_forecast": 4.25,
+    "sp500_div_yield": 1.08,
+    "sp500_div_yield_note": "monthly series, last 2026-11",
+    "gbpusd": 1.30018,
+    "eurusd": 1.08714,
+    "usdjpy": 160.325,
+    "nfci": -0.41,
+    "real_10y": 2.95,
+    "ic4wsa": 194000,
+    "s5th_pct_above_200d": 60.27,
+    "s5th_chg": -1.48,
+    "vix": 23.66,
+    "vix_chg_pct": 9.23,
+    "sox": 8960.65,
+    "sox_chg_pct": -4.29,
+    "spx": 7235.33,
+    "spx_chg_pct": -0.85,
+    "nasdaq_comp_chg_pct": -1.2,
+    "nfp_nov": "-6K vs forecast +90K (prev +144K); unemployment 4.0% (fcst 4.1)",
+    "umich_dec_prelim": 55.7,
+    "fed_context": "FOMC 2026-12-09: TradingView consensus 4.25 (a 25bp HIKE from 4.0); CPI 2026-12-10 forecast 3.7 YoY, core 2.9",
+    "dxy_chg_pct": -0.29,
+    "spx_note": "TradingView SPX page, 10-min delayed, as of 16:57 UTC",
+    "nasdaq_comp_note": "web report (aroundprague, 10:13 ET)",
+    "rsp_spy_note": "RSP/SPY not read this run (TradingView MCP daily quota exhausted); last read 2026-12-04 ratio 0.3019",
+    "read_note": "Purple List read in Chrome via the watchlist panel at 17:06 UTC (panel restored to Red list). Rows with no quote shown in the panel: SP500_DIV_YIELD_MONTH, the owner formula SPX/UNRATE/..., IC4WSA, S5TH value shown as 60.27."
+   }
+  },
+  "tv_relative": {
+   "status": "partial",
+   "read_utc": "2026-12-07T17:06:00Z",
+   "data_time": "intraday 2026-12-07",
+   "source": "TradingView MCP quotes: NVDA, SOX, SMH, AMD, AVGO, NYSE:TSM, SPX, NDX (Perf.W/1M/3M/YTD)",
+   "values": {
+    "nvda_perf_d": -5.54,
+    "sox_d": -4.29,
+    "spx_d": -0.85,
+    "nasdaq_comp_d": -1.2,
+    "peers_d_note": "web report (tickeron, ~10:47 ET): MU about -9%, AMD about -6%, ARM -5.5%, TSM -5.4%, AVGO nearly -4%, iShares Semiconductor ETF -4.7%, QQQ -1.4%, SPY -0.7%",
+    "closes_live": {
+     "NVDA": 131.12,
+     "SOX": 8960.65,
+     "SPX": 7235.33
+    },
+    "nvda_wtd_pct": -5.54,
+    "sox_wtd_pct": -4.29,
+    "spx_wtd_pct": -0.85,
+    "prior_week": {
+     "perf_w_note": "TradingView Perf.W (rolling); week-over-week on weekly closes: NVDA -7.76% (150.49->138.81), SOX +1.91% (9186.71->9362.48), SPX -0.01% (7297.49->7297.07)",
+     "nvda_perf_1m": -31.79,
+     "sox_perf_1m": -10.71,
+     "smh_perf_1m": -13.77,
+     "spx_perf_1m": -4.44,
+     "nvda_perf_3m": -39.93,
+     "sox_perf_3m": -18.65,
+     "nvda_perf_ytd": -26.88,
+     "sox_perf_ytd": 28.45,
+     "amd_perf_ytd": 106.09,
+     "avgo_perf_ytd": -10.09,
+     "tsm_perf_ytd": 14.88,
+     "smh_perf_ytd": 19.47
+    },
+    "closes": {
+     "NVDA": 138.81,
+     "SOX": 9362.48,
+     "SMH": 440.79,
+     "AMD": 451.14,
+     "AVGO": 317.18,
+     "TSM": 358.41,
+     "SPX": 7297.07,
+     "NDX": 26895.39
+    },
+    "nvda_perf_w": -5.54,
+    "sox_perf_w": -4.29,
+    "spx_perf_w": -0.85,
+    "perf_w_note": "THIS RUN: week-to-date vs the 2026-12-04 weekly close (Monday only), not TradingView rolling Perf.W: NVDA 138.81->131.12, SOX 9362.48->8960.65, SPX 7297.07->7235.33"
+   },
+   "reason": "TradingView MCP daily quota exhausted: SMH, AMD, AVGO, TSM, NDX not read as quotes; 1M/3M/YTD performance is as of 2026-12-04"
+  },
+  "tv_fundamentals": {
+   "status": "partial",
+   "read_utc": "2026-12-07T17:00:00Z",
+   "data_time": "Q3 FY27 (unchanged since 2026-11-17); no 10-Q yet",
+   "source": "TradingView MCP financials, forecasts, financial-history, earnings calendar",
+   "values": {
+    "last_q_revenue": 115840000000,
+    "last_q_revenue_yoy_pct": 103,
+    "last_q_revenue_qoq_pct": 20,
+    "data_center_revenue": 107600000000,
+    "data_center_yoy_pct": 110,
+    "eps_adj": 2.68,
+    "eps_est": 2.47,
+    "eps_gaap": 2.7,
+    "revenue_est": 108730000000,
+    "gaap_net_income": 65300000000,
+    "gross_margin_gaap_pct": 74.8,
+    "gross_margin_adj_pct": 74.9,
+    "operating_margin_pct": 66.9,
+    "q4_guide_revenue": 130000000000,
+    "q4_guide_range_pct": 3,
+    "q4_guide_vs_consensus": 124800000000,
+    "q4_gm_guide": "71% to 72% (Vera Rubin ramp)",
+    "q4_guide_china_dc": "assumes zero China data-center compute revenue",
+    "china_hopper_shipped_last_q": 2400000000,
+    "next_fy_growth_forecast_pct": 75,
+    "buyback": "boost to buyback program announced (Bloomberg)",
+    "guarantees_total": 118000000000,
+    "guarantees_prev": 108500000000,
+    "guarantee_openai_ohio_campus": 105000000000,
+    "guarantees_paid": 0,
+    "cash_and_securities": 53500000000,
+    "pe_ttm": 17.34,
+    "fwd_pe": 7.06,
+    "fwd_pe_note": "8.4 at 165.05 rescaled to 138.81 (estimates not re-read)",
+    "pt_avg": 242.79,
+    "pt_avg_reuters_nov18": 251.74,
+    "pt_avg_prev": 286.12,
+    "pt_median_post_q3": 222.5,
+    "analyst_rating": "Buy (TradingView)",
+    "downgrades_post_print": "Summit Insights to Hold (2026-11-18); Wells Fargo PT 300->250 (Overweight)",
+    "dividend_ex_date": "2026-12-02",
+    "next_earnings": "late Feb 2027 (Q4 FY27; date not confirmed)",
+    "fy_china_hq_revenue_fy26": 19700000000,
+    "hugging_face": "DOJ reviewing planned $12.9B purchase of Hugging Face (Reuters)",
+    "analysts_2026_11_23": "Oppenheimer upgrade to Outperform PT 250; StoneX upgrade to Buy PT 270; Citi PT 225->240; BMO Outperform PT 240; Bernstein upgrade to Outperform PT 200; Goldman Buy; Baird Neutral PT 200 (Motley Fool)",
+    "pe_ttm_note": "20.62 at 165.05 rescaled to 138.81",
+    "analysts_2026_12_04": "Wedbush (Ives) still bullish after the hearings: 'road is bumpy, thesis does not change' (Benzinga headline); no other analyst action read",
+    "ten_q_status": "NOT filed by the 2026-12-04 deadline; NT 10-Q (12b-25) filed 2026-12-04 after the close; company intends to file within the 5-day extension (deadline about 2026-12-09)",
+    "analyst_changes_2026_12_07": "Citigroup (Atif Malik) cut its price target to $190 from $240 (Archyde/web report, 2026-12-07), citing governance and possible export restrictions"
+   },
+   "reason": "carried from 2026-12-04 (no new quarter; TradingView MCP quota exhausted); price-based ratios not rescaled"
+  },
+  "economic_calendar": {
+   "status": "partial",
+   "read_utc": "2026-12-07T17:00:00Z",
+   "data_time": "2026-12-07 to 2027-01-03",
+   "source": "TradingView MCP economic calendar, high importance, next 30 days",
+   "values": {
+    "events": [
+     "2026-12-09 (Wed): Nvidia 10-Q extended deadline (12b-25)",
+     "2026-12-10 (Thu): Huang closed-door testimony before the House Intelligence Committee (tickeron web report)",
+     "about 2026-12-09: 12b-25 extended deadline for the Q3 FY27 10-Q (5 calendar days after 2026-12-04)",
+     "2026-12-09 FOMC decision (consensus 4.25, i.e. +25bp from 4.0)",
+     "2026-12-10 CPI Nov (YoY fcst 3.7, core 2.9; MoM -0.1)",
+     "2026-12-15 PPI",
+     "2026-12-16 retail sales",
+     "2026-12-17 Lutnick (Commerce) voluntary appearance before Senate Banking (reported, Seeking Alpha)",
+     "2026-12-21 BIS savings clause: in-transit orders must complete",
+     "2026-12-23 core PCE, GDP Q3 final, durables",
+     "2026-12-31 BIS foundry/OSAT deadline (authorized IC designer route)",
+     "2027-01-10 US-China trade truce expires (Mayer Brown)",
+     "2027-01-19 BIS rule comment deadline",
+     "~2027-02-17 remote-access licence deadline (90 days)",
+     "late Feb 2027 NVDA Q4 FY27 results"
+    ]
+   },
+   "reason": "carried from the 2026-12-04 read (TradingView economic calendar not re-read: MCP quota) plus two dated additions from today's news"
+  },
+  "news_governance": {
+   "status": "ok",
+   "read_utc": "2026-12-07T16:30:00Z",
+   "data_time": "2026-12-04 22:30 UTC to 2026-12-07 16:30 UTC",
+   "source": "TradingView NVDA news feed + web search on governance / export-control story",
+   "values": {
+    "items": [
+     "PRICE DRIVER 2026-12-07: NVDA fell about 4% premarket (Irish Times/Reuters) and as much as ~12% early premarket (Benzinga, GuruFocus), opened 129.68, low 126.54; reports tie the drop to the NT 10-Q material weaknesses, the delayed 10-Q, renewed scrutiny of Huang and the congressional export probe; the chip complex fell with it (MU ~-9%, AMD ~-6%, TSM -5.4%, semi ETF -4.7%) while SPY was ~-0.7%.",
+     "10-Q: due by Wed 2026-12-09 under the 12b-25 extension (tickeron; Seeking Alpha 'due Wednesday'). No 10-Q, 8-K or Form 4 found filed since 2026-12-04 (web search; EDGAR not fetched directly).",
+     "Huang is scheduled for a closed-door appearance before the House Intelligence Committee on Thursday 2026-12-10 (tickeron); the committee had been excluded from the Dec 1 interview and its ranking member said it would pursue the issues.",
+     "Taiwan's economy ministry said it is cooperating with US authorities on suspected illegal transshipment of AI servers to China; Nvidia says it is re-evaluating certain controlled-product shipments in Taiwan (from the NT 10-Q).",
+     "Citigroup cut its NVDA price target to $190 from $240 (web report).",
+     "Benzinga 2026-12-07: a US official (Blanche) told CBS 'NVIDIA up to this point today is a good corporate citizen'; Westwood Capital's Dan Alpert questioned whether Nvidia could reconcile its disclosures with Huang's testimony (snippet only; page failed to load).",
+     "Export (TB3): no BIS licence decisions or company quantification found since 2026-12-04; the FT-reported halt of AI-server shipments to MY/SG/TH/ID (2026-11-26) has no reported end.",
+     "Carried context from 2026-12-04: House interviews Dec 1-2, Senate Banking Dec 3, NT 10-Q with material weaknesses and non-reliance on prior ICFR conclusions, board investigation widened (Puri / Super Micro relationship), Trump 'nothing criminal' (Dec 4)."
+    ]
+   }
+  },
+  "sec_filings": {
+   "status": "partial",
+   "read_utc": "2026-12-07T16:35:00Z",
+   "data_time": "NT 10-Q 2026-12-04 latest",
+   "source": "Web: latest NVDA 8-K / 10-Q / Form 4 on sec.gov (fetch the filing page)",
+   "values": {
+    "nt_10q": {
+     "filed": "2026-12-04 (after the close; Reuters flash ~21:47 UTC)",
+     "part_ii_b_checked": true,
+     "intends_to_file_within_extension": true,
+     "extended_deadline": "about 2026-12-09",
+     "reason": "board's independent investigation (commenced 2026-11-08) of Jen-Hsun Huang re his relationship with a former Megaspeed executive and possible violations of US law or company policy; also Huang's relationships with employees and Ajay Puri (former EVP) re a relationship with a former Super Micro sales leader; the investigation 'is reviewing whether there have been violations of export control rules'",
+     "additional_reviews": [
+      "re-evaluating certain shipments of controlled products in Taiwan for compliance with U.S. rules and regulations",
+      "re-evaluating and reviewing its disclosures following recent hearings before U.S. Congressional committees"
+     ],
+     "material_weaknesses": "YES: 'NVIDIA did not design and maintain an effective control environment' - 'senior management failed to set an appropriate tone at the top'; senior management failed to report relationships as required by the Code of Conduct and Conflict of Interest Policy; controls over communicating relationship information to financial-reporting and Disclosure Committee personnel (related-party disclosures may be required); controls over escalation of Speak Up Hotline reports ('outcomes of prior reports involving the former executive officer were not escalated')",
+     "non_reliance": "Determined 2026-12-03: management's ICFR effectiveness conclusion as of 2026-01-25 (FY26 10-K Item 9A), PwC's ICFR report in the FY26 10-K, and the disclosure-controls conclusions in the FY26 10-K and the Q1/Q2 FY27 10-Qs 'should no longer be relied upon'",
+     "restatement": "none stated: 'These material weaknesses did not result in a misstatement of NVIDIA's previously issued historical consolidated financial statements'",
+     "sec_doj_wells": "no SEC investigation, DOJ matter, subpoena or Wells notice mentioned (SEC appears only in boilerplate)",
+     "auditor": "PwC remains auditor (no resignation or change stated)",
+     "signed": "Colette M. Kress, EVP and CFO"
+    },
+    "q3_fy27_10q": "NOT filed (deadline 2026-12-04 missed under a 12b-25 notice; extended deadline about 2026-12-09)",
+    "legal_proceedings_guarantees_china": "10-Q not available, so legal-proceedings section, guarantee footnote and China/export revenue-at-risk figures CANNOT be read this run",
+    "latest_8k": "no 8-K after the 2026-11-23 reinstatement 8-K found (search only)",
+    "form4_recent": "not checked",
+    "check_2026_12_07": "No new Nvidia filing found since the NT 10-Q of 2026-12-04 (web search of filing trackers; EDGAR not read directly). 10-Q due by 2026-12-09."
+   },
+   "reason": "EDGAR not fetched directly this run; tracker search only"
+  },
+  "hyperscaler_capex": {
+   "status": "partial",
+   "read_utc": "2026-12-07T17:00:00Z",
+   "data_time": "latest reported quarters (no hyperscaler has reported since 2026-11-15)",
+   "source": "TradingView MCP financial-history for MSFT, GOOGL, AMZN, META (capex_latest) -> data/capex_snapshots.json",
+   "values": {
+    "MSFT": {
+     "last_quarter": -39367000000,
+     "ttm": -135921000000,
+     "last_fiscal_year": -115948000000
+    },
+    "GOOGL": {
+     "last_quarter": -51355000000,
+     "ttm": -159804000000,
+     "last_fiscal_year": -91447000000
+    },
+    "AMZN": {
+     "last_quarter": -77259000000,
+     "ttm": -215192000000,
+     "last_fiscal_year": -131819000000
+    },
+    "META": {
+     "last_quarter": -33942000000,
+     "ttm": -104438000000,
+     "last_fiscal_year": -69691000000
+    }
+   },
+   "reason": "carried; no new quarterly reports until late Jan 2027; TradingView MCP quota exhausted"
+  },
+  "sentiment_aaii": {
+   "status": "ok",
+   "read_utc": "2026-12-07T16:35:00Z",
+   "data_time": "week ending 2026-12-02 (next release Thu 2026-12-10)",
+   "source": "Web: AAII sentiment survey (latest weekly)",
+   "values": {
+    "bullish": 42.7,
+    "neutral": 22.6,
+    "bearish": 34.7,
+    "week_ending": "2026-12-02",
+    "bull_bear_spread": 8.0,
+    "hist_avg_bullish": 37.5,
+    "hist_avg_neutral": 31.0,
+    "hist_avg_bearish": 31.5,
+    "prior_weeks": {
+     "2026-11-25": [
+      37.1,
+      17.5,
+      45.4
+     ],
+     "2026-11-18": [
+      33.3,
+      24.4,
+      42.2
+     ],
+     "2026-11-11": [
+      30.8,
+      17.8,
+      51.4
+     ]
+    },
+    "one_year_bearish_high": 53.3
+   }
+  },
+  "sentiment_cnn_fg": {
+   "status": "partial",
+   "read_utc": "2026-12-07T16:36:00Z",
+   "data_time": "2026-12-02 (latest dated reading found)",
+   "source": "Web: CNN Fear & Greed (value and date)",
+   "values": {
+    "latest_value": 32,
+    "label": "Fear",
+    "date": "2026-12-02",
+    "source": "Benzinga (dated reading); CNN page itself not read"
+   },
+   "reason": "CNN page not read; latest dated third-party reading is 2026-12-02"
+  },
+  "options_positioning": {
+   "status": "failed",
+   "reason": "deferred by owner (paid data)"
+  }
+ }
+}

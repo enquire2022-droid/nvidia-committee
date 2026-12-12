@@ -1,67 +1,67 @@
 {
- "built_utc": "2026-12-07T16:59:13+00:00",
- "last_close": "2026-12-04",
- "n_forecasts": 120,
- "n_resolved": 16,
- "n_pending": 104,
+ "built_utc": "2026-12-12T06:25:19+00:00",
+ "last_close": "2026-12-11",
+ "n_forecasts": 144,
+ "n_resolved": 32,
+ "n_pending": 112,
  "by_agent": {
   "chair": {
-   "n": 2,
-   "mean_brier": 0.6246,
-   "mean_brier_base": 0.9109,
-   "skill": 0.314,
+   "n": 4,
+   "mean_brier": 0.6351,
+   "mean_brier_base": 0.8453,
+   "skill": 0.249,
    "weight_proposal_eligible": false
   },
   "fundamentals": {
-   "n": 2,
-   "mean_brier": 0.6772,
-   "mean_brier_base": 0.9109,
-   "skill": 0.257,
+   "n": 4,
+   "mean_brier": 0.6561,
+   "mean_brier_base": 0.8453,
+   "skill": 0.224,
    "weight_proposal_eligible": false
   },
   "macro": {
-   "n": 2,
-   "mean_brier": 0.6645,
-   "mean_brier_base": 0.9109,
-   "skill": 0.271,
+   "n": 4,
+   "mean_brier": 0.6599,
+   "mean_brier_base": 0.8453,
+   "skill": 0.219,
    "weight_proposal_eligible": false
   },
   "narrative": {
-   "n": 2,
-   "mean_brier": 0.598,
-   "mean_brier_base": 0.9109,
-   "skill": 0.344,
+   "n": 4,
+   "mean_brier": 0.6025,
+   "mean_brier_base": 0.8453,
+   "skill": 0.287,
    "weight_proposal_eligible": false
   },
   "red_team": {
-   "n": 2,
-   "mean_brier": 0.6452,
-   "mean_brier_base": 0.9109,
-   "skill": 0.292,
+   "n": 4,
+   "mean_brier": 0.6408,
+   "mean_brier_base": 0.8453,
+   "skill": 0.242,
    "weight_proposal_eligible": false
   },
   "relative_strength": {
-   "n": 2,
-   "mean_brier": 0.6646,
-   "mean_brier_base": 0.9109,
-   "skill": 0.27,
+   "n": 4,
+   "mean_brier": 0.6472,
+   "mean_brier_base": 0.8453,
+   "skill": 0.234,
    "weight_proposal_eligible": false
   },
   "sentiment": {
-   "n": 2,
-   "mean_brier": 0.5596,
-   "mean_brier_base": 0.9109,
-   "skill": 0.386,
+   "n": 4,
+   "mean_brier": 0.6056,
+   "mean_brier_base": 0.8453,
+   "skill": 0.284,
    "weight_proposal_eligible": false
   },
   "technical": {
-   "n": 2,
-   "mean_brier": 0.5968,
-   "mean_brier_base": 0.9109,
-   "skill": 0.345,
+   "n": 4,
+   "mean_brier": 0.6317,
+   "mean_brier_base": 0.8453,
+   "skill": 0.253,
    "weight_proposal_eligible": false
   }
  },
- "calibration_note": "uncalibrated: fewer than 20 resolved forecasts",
+ "calibration_note": "",
  "min_n_for_weights": 10
 }

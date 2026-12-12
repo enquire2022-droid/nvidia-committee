@@ -176,7 +176,7 @@ def _weekly_full():
 def ladder_triggers(ladder, as_of, sma200w, atr_daily, thesis_breaks=None, log=True, max_drift_pct=2.0):
     wk = _weekly_full()
     asof = pd.Timestamp(as_of)
-    comp = wk[wk.index <= asof - pd.Timedelta(days=7)]          # completed weeks only
+    comp = wk[wk.index <= asof - pd.Timedelta(days=5)]          # completed weeks only (Monday-indexed week is complete by Saturday; fixed 2026-12-12, was days=7 which dropped the just-completed week on weekend runs)
     last_week = str(comp.index[-1].date())
     fired, notes = [], {}
     # A. anchor drift on two consecutive completed weeks, same direction (dynamic anchors only)
